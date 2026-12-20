@@ -463,7 +463,7 @@
                 {
                   "part": "{{dict:i:0004.word}}",
                   "role": "root",
-                  "meaning": "it / this / that"
+                  "meaning": "this / that"
                 }
               ]
             }
@@ -522,7 +522,7 @@
             },
             {
               "shavian": "{{dict:i:0004.word}}",
-              "english": "it / this / that"
+              "english": "this / that"
             },
             {
               "shavian": "{{dict:i:0087.word}}",
@@ -1371,7 +1371,7 @@
                 {
                   "part": "{{dict:i:0020.word}}",
                   "role": "word",
-                  "meaning": "condition / must"
+                  "meaning": "must / need"
                 },
                 {
                   "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}",
@@ -1404,7 +1404,7 @@
             },
             {
               "shavian": "{{dict:i:0020.word}}",
-              "english": "condition / must"
+              "english": "must / need"
             }
           ],
           "options": []
@@ -1420,7 +1420,7 @@
             "none / nothing"
           ],
           "correctIndex": 1,
-          "explanation": "{{dict:i:0111.word}} means because, since, or for — it introduces a reason."
+          "explanation": "{{dict:i:0111.word}} means because or for — it introduces a reason."
         },
         {
           "id": "l09-p3",
@@ -1433,7 +1433,7 @@
             "condition"
           ],
           "correctIndex": 2,
-          "explanation": "{{dict:i:0168.word}} means then, next, or but — it marks sequence or contrast."
+          "explanation": "{{dict:i:0168.word}} means then, next, or rather — it marks sequence or an alternative."
         },
         {
           "id": "l09-p4",
@@ -2081,7 +2081,7 @@
             "fair / equal / just"
           ],
           "correctIndex": 3,
-          "explanation": "{{dict:i:0166.word}} = fair, equal, just — balanced evaluation."
+          "explanation": "{{dict:i:0166.word}} = equal, balanced, the same — balance and equality."
         },
         {
           "id": "l14-p5",
@@ -2529,7 +2529,7 @@
         {
           "id": "g-place-family",
           "title": "Place words — two families",
-          "body": "Place concepts come from two suffix families:\n\n𐑐𐑑 (Axes & Reference): {{dict:i:0030.word}} here · {{dict:i:0041.word}} toward · {{dict:i:0084.word}} X-axis/left-right · {{dict:i:0797.word}} Y-axis/depth\n\n𐑣' (Place & Dwelling): {{dict:i:0075.word}} room/space · {{dict:i:0088.word}} place/location · {{dict:i:0285.word}} home/dwelling",
+          "body": "Place concepts come from two suffix families:\n\n𐑐𐑑 (Axes & Reference): {{dict:i:0030.word}} here · {{dict:i:0041.word}} facing · {{dict:i:0084.word}} X-axis/left-right · {{dict:i:0797.word}} Y-axis/depth\n\n𐑣' (Place & Dwelling): {{dict:i:0075.word}} room/space · {{dict:i:0088.word}} place/location · {{dict:i:0285.word}} home/dwelling",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0109.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0030.word}}",
@@ -2583,7 +2583,7 @@
             },
             {
               "shavian": "{{dict:i:0041.word}}",
-              "english": "toward / facing"
+              "english": "facing / oriented"
             },
             {
               "shavian": "{{dict:i:0088.word}}",
@@ -3148,7 +3148,7 @@
             "Earth"
           ],
           "correctIndex": 2,
-          "explanation": "{{dict:i:0326.word}} = float, fluid — covers water and liquids broadly."
+          "explanation": "{{dict:i:0326.word}} = float, fluid, flow — floating or fluid movement."
         },
         {
           "id": "l22-p3",

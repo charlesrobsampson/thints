@@ -21,7 +21,6 @@
         "frequency": 3452,
         "definition": "Anaphora — a pronoun or referential word that substitutes for a noun or noun phrase already mentioned, pointing to a prior entity in the discourse. Covers 'it', 'this', 'that', 'the aforementioned'. Operates at the level of noun replacement. Distinct from 𐑻 which navigates to a named alias or defined concept.",
         "translations": [
-          "it",
           "this",
           "that",
           "the one",
@@ -29,7 +28,7 @@
           "said",
           "such"
         ],
-        "vowel": "𐑹𐑐"
+        "vowel": "𐑹"
       },
       {
         "id": "i:0095",
@@ -109,7 +108,7 @@
   },
   "knowledge_mind": {
     "label": "Knowledge & Mind",
-    "count": 9,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0014",
@@ -204,20 +203,6 @@
           "assumption"
         ],
         "vowel": "𐑪"
-      },
-      {
-        "id": "i:0507",
-        "frequency": 15,
-        "definition": "A mental construct; an idea or image formed in the mind, real or imagined.",
-        "translations": [
-          "idea",
-          "concept",
-          "imagination",
-          "image",
-          "thought",
-          "fantasy"
-        ],
-        "vowel": "𐑰"
       },
       {
         "id": "i:1547",
@@ -680,10 +665,10 @@
           "parent",
           "caregiver",
           "guardian",
-          "raise",
+          "rear",
           "parenting"
         ],
-        "vowel": "𐑸𐑒"
+        "vowel": "𐑸"
       },
       {
         "id": "i:0256",
@@ -848,19 +833,20 @@
           "regard",
           "honor"
         ],
-        "vowel": "𐑱"
+        "vowel": "𐑫"
       },
       {
         "id": "i:0244",
         "frequency": 51,
-        "definition": "A communicative gesture acknowledging someone's presence; a greeting.",
+        "definition": "A greeting; acknowledging or welcoming someone's presence — hello.",
         "translations": [
           "greet",
           "hello",
           "acknowledge",
           "welcome",
           "salute",
-          "wave"
+          "wave",
+          "hi"
         ],
         "vowel": "𐑲"
       },
@@ -935,14 +921,12 @@
       {
         "id": "i:0334",
         "frequency": 30,
-        "definition": "The concept of two; a pair or dual quantity.",
+        "definition": "A pair; two things taken together — a couple, both.",
         "translations": [
-          "two",
           "pair",
           "dual",
           "both",
-          "couple",
-          "twice"
+          "couple"
         ],
         "vowel": "𐑪"
       },
@@ -953,18 +937,17 @@
         "translations": [
           "2",
           "two",
-          "pair",
           "double",
-          "both"
+          "digit"
         ],
-        "vowel": "𐑫"
+        "vowel": "𐑱"
       }
     ],
     "sound": "𐑯𐑡"
   },
   "power_authority": {
     "label": "Power & Authority",
-    "count": 9,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0107",
@@ -1011,14 +994,15 @@
       {
         "id": "i:0321",
         "frequency": 31,
-        "definition": "The capacity for strength, influence, or control; the ability to act or cause change.",
+        "definition": "Power and strength; the capacity to act, influence, or control.",
         "translations": [
           "power",
           "strength",
           "force",
           "influence",
           "capacity",
-          "ability"
+          "ability",
+          "control"
         ],
         "vowel": "𐑨"
       },
@@ -1048,20 +1032,6 @@
           "authorization"
         ],
         "vowel": "𐑲"
-      },
-      {
-        "id": "i:1059",
-        "frequency": 3,
-        "definition": "Strength and capacity to maintain control, stability, and authority.",
-        "translations": [
-          "strength",
-          "power",
-          "control",
-          "authority",
-          "influence",
-          "dominance"
-        ],
-        "vowel": "𐑪"
       },
       {
         "id": "i:1531",
@@ -1120,7 +1090,8 @@
           "right",
           "justified",
           "equity",
-          "fairness"
+          "fairness",
+          "rights"
         ],
         "vowel": "𐑦"
       },
@@ -1141,14 +1112,15 @@
       {
         "id": "i:0619",
         "frequency": 10,
-        "definition": "Accountability for one's actions; moral and legal responsibility.",
+        "definition": "Responsibility and accountability: a duty or obligation one is expected to fulfil, and answerability for one's actions, morally or legally.",
         "translations": [
           "responsible",
           "accountable",
           "liable",
           "culpable",
           "duty",
-          "obligation"
+          "obligation",
+          "own"
         ],
         "vowel": "𐑨"
       },
@@ -1367,7 +1339,7 @@
   },
   "belief_spirit": {
     "label": "Belief, Spirit & Meaning",
-    "count": 14,
+    "count": 13,
     "ideas": [
       {
         "id": "i:0191",
@@ -1405,8 +1377,6 @@
           "good",
           "divine",
           "righteous",
-          "holy",
-          "sacred",
           "god"
         ],
         "vowel": "𐑨"
@@ -1436,7 +1406,7 @@
           "mass",
           "prayer"
         ],
-        "vowel": "𐑲"
+        "vowel": "𐑶"
       },
       {
         "id": "i:0910",
@@ -1469,14 +1439,17 @@
       {
         "id": "i:1047",
         "frequency": 4,
-        "definition": "Derived from a non-material or spiritual source; relating to worship.",
+        "definition": "Sacred, holy, or spiritual; set apart, blessed, or relating to worship and the non-material.",
         "translations": [
           "spiritual",
           "sacred",
           "divine",
           "transcendent",
           "religious",
-          "holy"
+          "holy",
+          "blessed",
+          "consecrated",
+          "hallowed"
         ],
         "vowel": "𐑴"
       },
@@ -1492,20 +1465,6 @@
           "bliss"
         ],
         "vowel": "𐑵"
-      },
-      {
-        "id": "i:1137",
-        "frequency": 3,
-        "definition": "Sacred; consecrated or honored as holy.",
-        "translations": [
-          "holy",
-          "sacred",
-          "blessed",
-          "consecrated",
-          "divine",
-          "hallowed"
-        ],
-        "vowel": "𐑷"
       },
       {
         "id": "i:1191",
@@ -1540,7 +1499,6 @@
         "definition": "The totality of all existence; everything that is.",
         "translations": [
           "everything",
-          "all",
           "universe",
           "totality",
           "existence",
@@ -1554,9 +1512,10 @@
         "definition": "The digit seven; the numeric value 7.",
         "translations": [
           "7",
-          "seven"
+          "seven",
+          "digit"
         ],
-        "vowel": "𐑶"
+        "vowel": "𐑲"
       }
     ],
     "sound": "𐑥"
@@ -1695,7 +1654,7 @@
   },
   "work_outcome": {
     "label": "Work, Effort & Outcome",
-    "count": 11,
+    "count": 10,
     "ideas": [
       {
         "id": "i:0044",
@@ -1796,20 +1755,6 @@
         "vowel": "𐑴"
       },
       {
-        "id": "i:0575",
-        "frequency": 11,
-        "definition": "Accountability for fulfilling obligations; being responsible for a task.",
-        "translations": [
-          "responsible",
-          "accountable",
-          "duty",
-          "obligation",
-          "liable",
-          "own"
-        ],
-        "vowel": "𐑵"
-      },
-      {
         "id": "i:0827",
         "frequency": 6,
         "definition": "A worker; one who performs labor for the benefit of others.",
@@ -1825,14 +1770,16 @@
       {
         "id": "i:0175",
         "frequency": 87,
-        "definition": "Achieving or bringing into existence a goal through effort.",
+        "definition": "To achieve or succeed; bringing a goal into existence through effort.",
         "translations": [
           "achieve",
           "accomplish",
           "succeed",
           "realize",
           "complete",
-          "attain"
+          "attain",
+          "effective",
+          "successful"
         ],
         "vowel": "𐑨"
       },
@@ -1855,35 +1802,24 @@
   },
   "play_competition": {
     "label": "Play & Competition",
-    "count": 13,
+    "count": 11,
     "ideas": [
       {
         "id": "i:0092",
         "frequency": 198,
-        "definition": "An activity involving engagement, cooperation, and interaction; a game.",
+        "definition": "Play; any activity done for fun, recreation, or sport. With a noun prefix: a game.",
         "translations": [
           "game",
           "play",
           "activity",
           "sport",
           "engage",
-          "participate"
-        ],
-        "vowel": "𐑩"
-      },
-      {
-        "id": "i:0245",
-        "frequency": 50,
-        "definition": "Lighthearted, imaginative activity for fun or competition.",
-        "translations": [
-          "play",
-          "game",
+          "participate",
           "fun",
           "recreation",
-          "sport",
           "frolic"
         ],
-        "vowel": "𐑦"
+        "vowel": "𐑩"
       },
       {
         "id": "i:0264",
@@ -1926,20 +1862,6 @@
           "lucky break"
         ],
         "vowel": "𐑱"
-      },
-      {
-        "id": "i:0373",
-        "frequency": 26,
-        "definition": "Resulting in the attainment of objectives; successful.",
-        "translations": [
-          "succeed",
-          "achieve",
-          "accomplish",
-          "win",
-          "effective",
-          "successful"
-        ],
-        "vowel": "𐑲"
       },
       {
         "id": "i:0400",
@@ -2386,8 +2308,7 @@
           "between",
           "relating",
           "concerning",
-          "linking",
-          "to"
+          "linking"
         ],
         "vowel": "𐑩"
       },
@@ -2399,7 +2320,6 @@
           "yet",
           "still",
           "nevertheless",
-          "however",
           "even so",
           "but still"
         ],
@@ -2421,8 +2341,6 @@
         "frequency": 1013,
         "definition": "A condition or requirement that must be met for a result to occur.",
         "translations": [
-          "condition",
-          "requirement",
           "must",
           "need",
           "necessary",
@@ -2437,7 +2355,6 @@
         "translations": [
           "none",
           "nothing",
-          "zero",
           "never"
         ],
         "vowel": "𐑱"
@@ -2448,7 +2365,6 @@
         "definition": "The reason or cause behind an event; expressing purpose or causation.",
         "translations": [
           "because",
-          "since",
           "for",
           "due to"
         ],
@@ -2461,7 +2377,6 @@
         "translations": [
           "then",
           "next",
-          "but",
           "rather",
           "alternatively",
           "instead"
@@ -2485,11 +2400,9 @@
         "frequency": 30,
         "definition": "Any single item chosen from a set of alternatives.",
         "translations": [
-          "either",
           "any one",
           "whichever",
-          "one of",
-          "a choice"
+          "one of"
         ],
         "vowel": "𐑫"
       },
@@ -2567,7 +2480,6 @@
           "base",
           "basis",
           "root",
-          "origin",
           "ground"
         ],
         "vowel": "𐑩"
@@ -2713,7 +2625,6 @@
           "of",
           "belonging to",
           "caused by",
-          "from",
           "related to",
           "by"
         ],
@@ -2926,8 +2837,6 @@
         "definition": "Completely accurate and true; an exact reflection of reality.",
         "translations": [
           "true",
-          "accurate",
-          "exact",
           "correct",
           "real",
           "factual"
@@ -2942,7 +2851,6 @@
           "precise",
           "exact",
           "accurate",
-          "correct",
           "faithful",
           "rigorous"
         ],
@@ -2967,7 +2875,7 @@
   },
   "quantity_degree": {
     "label": "Quantity & Degree",
-    "count": 7,
+    "count": 6,
     "ideas": [
       {
         "id": "i:0008",
@@ -2981,7 +2889,7 @@
           "level",
           "how much"
         ],
-        "vowel": "𐑸𐑑"
+        "vowel": "𐑹"
       },
       {
         "id": "i:0065",
@@ -3013,7 +2921,7 @@
       {
         "id": "i:0116",
         "frequency": 149,
-        "definition": "A relational or proportional connection between terms.",
+        "definition": "A ratio, rate, or proportion; the relation of one quantity to another.",
         "translations": [
           "ratio",
           "proportion",
@@ -3022,7 +2930,7 @@
           "rate",
           "comparative"
         ],
-        "vowel": "𐑽𐑛"
+        "vowel": "𐑽"
       },
       {
         "id": "i:0144",
@@ -3039,20 +2947,6 @@
         "vowel": "𐑸𐑛"
       },
       {
-        "id": "i:0164",
-        "frequency": 97,
-        "definition": "A complete whole formed by combining all constituent parts.",
-        "translations": [
-          "total",
-          "whole",
-          "all",
-          "sum",
-          "entire",
-          "complete count"
-        ],
-        "vowel": "𐑺𐑛"
-      },
-      {
         "id": "i:d3",
         "frequency": 0,
         "definition": "The digit three; the numeric value 3.",
@@ -3060,9 +2954,10 @@
           "3",
           "three",
           "triple",
-          "trio"
+          "trio",
+          "digit"
         ],
-        "vowel": "𐑹𐑑"
+        "vowel": "𐑸"
       }
     ],
     "sound": "𐑮𐑑 𐑮𐑛"
@@ -3150,7 +3045,7 @@
           "month",
           "monthly"
         ],
-        "vowel": "𐑦"
+        "vowel": "𐑵"
       },
       {
         "id": "i:1431",
@@ -3169,9 +3064,10 @@
         "translations": [
           "4",
           "four",
-          "quartet"
+          "quartet",
+          "digit"
         ],
-        "vowel": "𐑵"
+        "vowel": "𐑦"
       }
     ],
     "sound": "𐑯𐑔"
@@ -3241,14 +3137,13 @@
         "frequency": 22,
         "definition": "The moment or point of creation or origin.",
         "translations": [
-          "origin",
           "birth",
           "creation",
           "beginning",
           "founding",
           "start point"
         ],
-        "vowel": "𐑺𐑯"
+        "vowel": "𐑺"
       },
       {
         "id": "i:0440",
@@ -3282,21 +3177,21 @@
   },
   "change_process": {
     "label": "Change & Process",
-    "count": 10,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0090",
         "frequency": 203,
-        "definition": "The degree or intensity of change; how much something changes.",
+        "definition": "Fast; happening quickly or suddenly — high speed or abrupt change.",
         "translations": [
-          "change",
-          "shift",
-          "degree",
-          "intensity",
-          "abrupt",
-          "sudden"
+          "fast",
+          "quick",
+          "sudden",
+          "rapid",
+          "swift",
+          "abrupt"
         ],
-        "vowel": "𐑩"
+        "vowel": "𐑵"
       },
       {
         "id": "i:0154",
@@ -3315,30 +3210,19 @@
       {
         "id": "i:0217",
         "frequency": 62,
-        "definition": "A transition from one state to another; change or exchange.",
+        "definition": "Change; a transition or transformation from one state or form to another.",
         "translations": [
           "change",
           "shift",
           "transition",
           "transform",
           "switch",
-          "alter"
-        ],
-        "vowel": "𐑧"
-      },
-      {
-        "id": "i:0345",
-        "frequency": 29,
-        "definition": "Relating to transformation; the alteration of form or appearance.",
-        "translations": [
-          "transform",
-          "change",
           "alter",
           "modify",
           "reshape",
           "metamorphose"
         ],
-        "vowel": "𐑨"
+        "vowel": "𐑧"
       },
       {
         "id": "i:0369",
@@ -3367,20 +3251,6 @@
           "refine"
         ],
         "vowel": "𐑲"
-      },
-      {
-        "id": "i:0453",
-        "frequency": 18,
-        "definition": "A relative degree or proportion between states; a ratio or rate.",
-        "translations": [
-          "rate",
-          "ratio",
-          "proportion",
-          "degree",
-          "per",
-          "relative"
-        ],
-        "vowel": "𐑪"
       },
       {
         "id": "i:0574",
@@ -3415,9 +3285,10 @@
         "definition": "The digit eight; the numeric value 8.",
         "translations": [
           "8",
-          "eight"
+          "eight",
+          "digit"
         ],
-        "vowel": "𐑵"
+        "vowel": "𐑩"
       }
     ],
     "sound": "𐑯𐑗"
@@ -3432,11 +3303,9 @@
         "definition": "Actively existing and functioning; alive and operational.",
         "translations": [
           "alive",
-          "active",
           "live",
           "existing",
-          "functioning",
-          "on"
+          "functioning"
         ],
         "vowel": "𐑩"
       },
@@ -3518,8 +3387,7 @@
           "position",
           "status",
           "stance",
-          "state",
-          "condition"
+          "state"
         ],
         "vowel": "𐑵"
       },
@@ -3558,10 +3426,8 @@
         "translations": [
           "belong",
           "part of",
-          "within",
           "member",
-          "included",
-          "inside"
+          "included"
         ],
         "vowel": "𐑱"
       },
@@ -3751,7 +3617,6 @@
         "translations": [
           "float",
           "fluid",
-          "water",
           "flow",
           "liquid",
           "buoyant"
@@ -4014,9 +3879,7 @@
         "definition": "A seed-bearing product of a flowering plant; the result of plant reproduction.",
         "translations": [
           "fruit",
-          "produce",
           "yield",
-          "harvest",
           "result"
         ],
         "vowel": "𐑩"
@@ -4114,14 +3977,12 @@
       {
         "id": "i:0166",
         "frequency": 94,
-        "definition": "Reciprocal support and fairness; what is mutually just and balanced.",
+        "definition": "Equality and balance; being equal, the same, or mutual.",
         "translations": [
-          "fair",
           "equal",
-          "just",
           "balanced",
-          "equity",
-          "mutual"
+          "mutual",
+          "same"
         ],
         "vowel": "𐑱"
       },
@@ -4151,7 +4012,7 @@
           "poor",
           "disagreeable"
         ],
-        "vowel": "𐑪"
+        "vowel": "𐑬"
       },
       {
         "id": "i:0222",
@@ -4215,16 +4076,17 @@
         "definition": "The digit six; the numeric value 6.",
         "translations": [
           "6",
-          "six"
+          "six",
+          "digit"
         ],
-        "vowel": "𐑬"
+        "vowel": "𐑪"
       }
     ],
     "sound": "𐑑𐑕"
   },
   "language_expression": {
     "label": "Language & Expression",
-    "count": 9,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0040",
@@ -4260,26 +4122,12 @@
         "definition": "A direct address or interjection used to get someone's attention.",
         "translations": [
           "hey",
-          "hi",
           "call out",
           "address",
           "hail",
           "yo"
         ],
         "vowel": "𐑨"
-      },
-      {
-        "id": "i:0129",
-        "frequency": 137,
-        "definition": "An informal friendly acknowledgment of another's presence.",
-        "translations": [
-          "hello",
-          "hi",
-          "hey",
-          "greet",
-          "acknowledge"
-        ],
-        "vowel": "𐑱"
       },
       {
         "id": "i:0218",
@@ -4356,7 +4204,7 @@
   },
   "narrative_creativity": {
     "label": "Narrative, Story & Creativity",
-    "count": 11,
+    "count": 10,
     "ideas": [
       {
         "id": "i:0145",
@@ -4365,7 +4213,6 @@
         "translations": [
           "account",
           "record",
-          "source",
           "explanation",
           "report",
           "history"
@@ -4403,30 +4250,17 @@
       {
         "id": "i:0449",
         "frequency": 19,
-        "definition": "An internal mental image or concept; visualization.",
+        "definition": "Imagination; forming a mental image of something real or imagined — to imagine, envision, or fantasize.",
         "translations": [
           "image",
           "vision",
           "picture",
-          "concept",
-          "idea",
-          "mental image"
+          "mental image",
+          "imagination",
+          "fantasy",
+          "imagine"
         ],
         "vowel": "𐑴"
-      },
-      {
-        "id": "i:0645",
-        "frequency": 9,
-        "definition": "The ability to retain and recall information; memory storage.",
-        "translations": [
-          "memory",
-          "remember",
-          "recall",
-          "store",
-          "retain",
-          "record"
-        ],
-        "vowel": "𐑵"
       },
       {
         "id": "i:1033",
@@ -4460,8 +4294,6 @@
         "frequency": 30,
         "definition": "Creative imagination and skill in devising and executing ideas.",
         "translations": [
-          "creativity",
-          "imagination",
           "creativity",
           "craft",
           "invention",
@@ -4821,7 +4653,6 @@
         "definition": "The outer body covering; the largest organ.",
         "translations": [
           "skin",
-          "surface",
           "covering",
           "hide",
           "epidermis"
@@ -4975,7 +4806,7 @@
   },
   "food_eating": {
     "label": "Food & Eating",
-    "count": 11,
+    "count": 9,
     "ideas": [
       {
         "id": "i:0268",
@@ -4993,14 +4824,15 @@
       {
         "id": "i:0332",
         "frequency": 30,
-        "definition": "A social gathering centered on shared eating.",
+        "definition": "A meal; an occasion of eating, from an everyday main meal to a shared feast.",
         "translations": [
           "meal",
           "lunch",
           "dinner",
           "feast",
           "gathering",
-          "eat together"
+          "eat together",
+          "dine"
         ],
         "vowel": "𐑦"
       },
@@ -5020,30 +4852,17 @@
       {
         "id": "i:0410",
         "frequency": 23,
-        "definition": "Cultivated plant matter for consumption; produce.",
+        "definition": "Cultivated plant food — vegetables, crops, and produce grown for eating.",
         "translations": [
           "produce",
           "vegetable",
-          "fruit",
           "crop",
           "harvest",
-          "food"
+          "food",
+          "plant food",
+          "greens"
         ],
         "vowel": "𐑨"
-      },
-      {
-        "id": "i:0471",
-        "frequency": 17,
-        "definition": "The primary daily eating occasion; a main meal.",
-        "translations": [
-          "meal",
-          "dinner",
-          "lunch",
-          "main meal",
-          "eat",
-          "dine"
-        ],
-        "vowel": "𐑱"
       },
       {
         "id": "i:0492",
@@ -5110,19 +4929,6 @@
           "hydrate"
         ],
         "vowel": "𐑵"
-      },
-      {
-        "id": "i:0717",
-        "frequency": 8,
-        "definition": "Cultivated plant parts grown for eating; vegetables.",
-        "translations": [
-          "vegetable",
-          "plant food",
-          "produce",
-          "crop",
-          "greens"
-        ],
-        "vowel": "𐑷"
       }
     ],
     "sound": "𐑔𐑕"
@@ -5346,7 +5152,7 @@
           "taste",
           "detect"
         ],
-        "vowel": "𐑰"
+        "vowel": "𐑶"
       },
       {
         "id": "i:0614",
@@ -5468,9 +5274,10 @@
           "5",
           "five",
           "mid",
-          "midpoint"
+          "midpoint",
+          "digit"
         ],
-        "vowel": "𐑶"
+        "vowel": "𐑰"
       }
     ],
     "sound": "𐑠"
@@ -5488,7 +5295,6 @@
           "at the time",
           "timing",
           "temporal",
-          "at",
           "schedule"
         ],
         "vowel": "𐑩"
@@ -6001,7 +5807,6 @@
           "extra",
           "additional",
           "surplus",
-          "plus",
           "added"
         ],
         "vowel": "𐑨"
@@ -6009,14 +5814,15 @@
       {
         "id": "i:0074",
         "frequency": 266,
-        "definition": "Including every member; complete coverage of a group.",
+        "definition": "All; the whole or total of something — every member, every part, the complete sum.",
         "translations": [
           "all",
           "every",
           "whole",
           "entire",
           "complete",
-          "total"
+          "total",
+          "sum"
         ],
         "vowel": "𐑧"
       },
@@ -6093,7 +5899,7 @@
   },
   "negative_contractive": {
     "label": "Negative & Contractive",
-    "count": 11,
+    "count": 10,
     "ideas": [
       {
         "id": "i:0186",
@@ -6213,20 +6019,6 @@
           "rim"
         ],
         "vowel": "𐑷"
-      },
-      {
-        "id": "i:0009",
-        "frequency": 2118,
-        "definition": "Relating to interior position, internal composition, or close proximity.",
-        "translations": [
-          "in",
-          "inside",
-          "internal",
-          "within",
-          "inner",
-          "close"
-        ],
-        "vowel": "𐑩"
       },
       {
         "id": "i:0100",
@@ -6400,7 +6192,6 @@
         "frequency": 538,
         "definition": "Orientation or alignment; facing toward a shared direction or purpose.",
         "translations": [
-          "toward",
           "facing",
           "oriented",
           "aligned"
@@ -6412,7 +6203,6 @@
         "frequency": 171,
         "definition": "Positional equality; being at the same level or extent.",
         "translations": [
-          "at",
           "level with",
           "equal position",
           "same as"
@@ -6431,7 +6221,16 @@
         "id": "sv:𐑰",
         "symbol": "𐑰",
         "frequency": 0,
-        "definition": "I / me — first person pronoun; subject of a clause. Object/reflexive handled by prefix system."
+        "definition": "I / me — first person pronoun; subject of a clause. Object/reflexive handled by prefix system. When plural, it means we or us.",
+        "translations": [
+          "I",
+          "me",
+          "myself",
+          "my",
+          "we",
+          "us",
+          "ourselves"
+        ]
       },
       {
         "id": "sv:𐑴",
@@ -6485,7 +6284,15 @@
         "id": "sv:𐑫",
         "symbol": "𐑫",
         "frequency": 0,
-        "definition": "In / enter / contain — locative; marks interior position or entry. As verb: to enter, to contain. As noun: interior, content. As modifier: inner, internal."
+        "definition": "In / enter / contain — locative; marks interior position or entry. As verb: to enter, to contain. As noun: interior, content. As modifier: inner, internal.",
+        "translations": [
+          "in",
+          "inside",
+          "enter",
+          "within",
+          "inner",
+          "internal"
+        ]
       },
       {
         "id": "sv:𐑷",
@@ -6695,7 +6502,7 @@
   },
   "alias_roots": {
     "alias:1": {
-      "suffix": "𐑕𐑒𐑑",
+      "suffix": "𐑐𐑕",
       "name": "alias 1",
       "definition": "Alias root 1. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
       "translations": [
@@ -6705,10 +6512,10 @@
       "frequency": 0,
       "type": "alias_root",
       "vowel": "𐑩",
-      "word": "𐑩𐑕𐑒𐑑"
+      "word": "𐑩𐑐𐑕"
     },
     "alias:2": {
-      "suffix": "𐑯𐑡𐑛",
+      "suffix": "𐑤",
       "name": "alias 2",
       "definition": "Alias root 2. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
       "translations": [
@@ -6718,10 +6525,10 @@
       "frequency": 0,
       "type": "alias_root",
       "vowel": "𐑦",
-      "word": "𐑦𐑯𐑡𐑛"
+      "word": "𐑦𐑤"
     },
     "alias:3": {
-      "suffix": "𐑓𐑑𐑕",
+      "suffix": "𐑗𐑑",
       "name": "alias 3",
       "definition": "Alias root 3. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
       "translations": [
@@ -6731,10 +6538,10 @@
       "frequency": 0,
       "type": "alias_root",
       "vowel": "𐑧",
-      "word": "𐑧𐑓𐑑𐑕"
+      "word": "𐑧𐑗𐑑"
     },
     "alias:4": {
-      "suffix": "𐑛𐑔",
+      "suffix": "𐑖",
       "name": "alias 4",
       "definition": "Alias root 4. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
       "translations": [
@@ -6744,10 +6551,10 @@
       "frequency": 0,
       "type": "alias_root",
       "vowel": "𐑨",
-      "word": "𐑨𐑛𐑔"
+      "word": "𐑨𐑖"
     },
     "alias:5": {
-      "suffix": "𐑞𐑟",
+      "suffix": "𐑞",
       "name": "alias 5",
       "definition": "Alias root 5. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
       "translations": [
@@ -6757,7 +6564,7 @@
       "frequency": 0,
       "type": "alias_root",
       "vowel": "𐑱",
-      "word": "𐑱𐑞𐑟"
+      "word": "𐑱𐑞"
     }
   }
 }

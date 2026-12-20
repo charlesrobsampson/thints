@@ -297,7 +297,7 @@
         {
           "id": "numbers-digits",
           "title": "The ten digits",
-          "body": "Each digit 0–9 is its own root word, chosen because its meaning resonates with the number's character:\n\n0 = {{dict:i:0083.word}} (zero/null)\n1 = {{dict:i:d1.word}} (one/single)\n2 = {{dict:i:d2.word}} (two/pair)\n3 = {{dict:i:d3.word}} (three/triple)\n4 = {{dict:i:d4.word}} (four/quartet)\n5 = {{dict:i:d5.word}} (five/mid)\n6 = {{dict:i:d6.word}} (six)\n7 = {{dict:i:d7.word}} (seven)\n8 = {{dict:i:d8.word}} (eight)\n9 = {{dict:i:d9.word}} (nine/maximum)\n\nIn numeric expressions, digits are spoken bare — no prefix. Only boundary points are marked."
+          "body": "Each digit 0–9 is its own root word, chosen because its meaning resonates with the number's character:\n\n0 = {{dict:i:0083.word}} (zero/null)\n1 = {{dict:i:d1.word}} (one/single)\n2 = {{dict:i:d2.word}} (two/double)\n3 = {{dict:i:d3.word}} (three/triple)\n4 = {{dict:i:d4.word}} (four/quartet)\n5 = {{dict:i:d5.word}} (five/mid)\n6 = {{dict:i:d6.word}} (six)\n7 = {{dict:i:d7.word}} (seven)\n8 = {{dict:i:d8.word}} (eight)\n9 = {{dict:i:d9.word}} (nine/maximum)\n\nIn numeric expressions, digits are spoken bare — no prefix. Only boundary points are marked."
         },
         {
           "id": "numbers-markers",

@@ -6,11 +6,9 @@
     "rank": 1,
     "translations": [
       "alive",
-      "active",
       "live",
       "existing",
-      "functioning",
-      "on"
+      "functioning"
     ],
     "vowel": "𐑩",
     "suffix": "𐑯𐑑"
@@ -56,7 +54,7 @@
       "my",
       "we",
       "us",
-      "oureselves"
+      "ourselves"
     ],
     "vowel": "𐑰",
     "suffix": ""
@@ -109,7 +107,6 @@
     "group": "Person, Self & Reference",
     "rank": 8,
     "translations": [
-      "it",
       "this",
       "that",
       "the one",
@@ -158,8 +155,7 @@
       "between",
       "relating",
       "concerning",
-      "linking",
-      "to"
+      "linking"
     ],
     "vowel": "𐑩",
     "suffix": "𐑯𐑟"
@@ -174,7 +170,6 @@
       "at the time",
       "timing",
       "temporal",
-      "at",
       "schedule"
     ],
     "vowel": "𐑩",
@@ -219,7 +214,9 @@
       "in",
       "inside",
       "enter",
-      "within"
+      "within",
+      "inner",
+      "internal"
     ],
     "vowel": "𐑫",
     "suffix": ""
@@ -237,24 +234,8 @@
       "level",
       "how much"
     ],
-    "vowel": "𐑸",
+    "vowel": "𐑹",
     "suffix": "𐑮𐑑 𐑮𐑛"
-  },
-  "i:0009": {
-    "word": "𐑩𐑯𐑕",
-    "definition": "Relating to interior position, internal composition, or close proximity.",
-    "group": "Negative & Contractive",
-    "rank": 17,
-    "translations": [
-      "in",
-      "inside",
-      "internal",
-      "within",
-      "inner",
-      "close"
-    ],
-    "vowel": "𐑩",
-    "suffix": "𐑯𐑕"
   },
   "sv:𐑵": {
     "word": "𐑵",
@@ -295,7 +276,6 @@
       "yet",
       "still",
       "nevertheless",
-      "however",
       "even so",
       "but still"
     ],
@@ -441,8 +421,6 @@
     "group": "Logic & Connectives",
     "rank": 30,
     "translations": [
-      "condition",
-      "requirement",
       "must",
       "need",
       "necessary",
@@ -540,7 +518,6 @@
       "of",
       "belonging to",
       "caused by",
-      "from",
       "related to",
       "by"
     ],
@@ -646,14 +623,12 @@
     "rank": 43,
     "translations": [
       "true",
-      "accurate",
-      "exact",
       "correct",
       "real",
       "factual"
     ],
     "vowel": "𐑩",
-    "suffix": "𐑯𐑕𐑑"
+    "suffix": "𐑟"
   },
   "i:0040": {
     "word": "𐑦𐑯𐑑𐑕",
@@ -677,7 +652,6 @@
     "group": "Axes, Dimensions & Reference",
     "rank": 45,
     "translations": [
-      "toward",
       "facing",
       "oriented",
       "aligned"
@@ -928,7 +902,6 @@
     "translations": [
       "none",
       "nothing",
-      "zero",
       "never"
     ],
     "vowel": "𐑱",
@@ -1013,7 +986,7 @@
   },
   "i:0074": {
     "word": "𐑧𐑥𐑟",
-    "definition": "Including every member; complete coverage of a group.",
+    "definition": "All; the whole or total of something — every member, every part, the complete sum.",
     "group": "Positive & Expansive",
     "rank": 67,
     "translations": [
@@ -1022,7 +995,8 @@
       "whole",
       "entire",
       "complete",
-      "total"
+      "total",
+      "sum"
     ],
     "vowel": "𐑧",
     "suffix": "𐑥𐑟"
@@ -1165,7 +1139,6 @@
       "base",
       "basis",
       "root",
-      "origin",
       "ground"
     ],
     "vowel": "𐑩",
@@ -1220,18 +1193,18 @@
   },
   "i:0090": {
     "word": "𐑵𐑯𐑗",
-    "definition": "The degree or intensity of change; how much something changes.",
+    "definition": "Fast; happening quickly or suddenly — high speed or abrupt change.",
     "group": "Change & Process",
     "rank": 80,
     "translations": [
-      "change",
-      "shift",
-      "degree",
-      "intensity",
-      "abrupt",
-      "sudden"
+      "fast",
+      "quick",
+      "sudden",
+      "rapid",
+      "swift",
+      "abrupt"
     ],
-    "vowel": "𐑩",
+    "vowel": "𐑵",
     "suffix": "𐑯𐑗"
   },
   "i:0091": {
@@ -1287,7 +1260,7 @@
     "suffix": "𐑗𐑑"
   },
   "alias:4": {
-    "word": "𐑨𐑔𐑕",
+    "word": "𐑨𐑖",
     "definition": "Alias root 4. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
     "group": "Alias Roots",
     "rank": 85,
@@ -1296,10 +1269,10 @@
       "A4"
     ],
     "vowel": "𐑨",
-    "suffix": "𐑔𐑕"
+    "suffix": "𐑖"
   },
   "alias:5": {
-    "word": "𐑱𐑤",
+    "word": "𐑱𐑞",
     "definition": "Alias root 5. A reusable conversational handle assigned by a borrow (𐑽) or phrase-alias (𐑸) span. Closes the open span and simultaneously becomes the word that represents that borrowed or aliased content for the rest of the conversation. Takes any prefix for grammatical role. Can be reassigned.",
     "group": "Alias Roots",
     "rank": 86,
@@ -1308,11 +1281,11 @@
       "A5"
     ],
     "vowel": "𐑱",
-    "suffix": "𐑤"
+    "suffix": "𐑞"
   },
   "i:0092": {
     "word": "𐑩𐑓𐑑",
-    "definition": "An activity involving engagement, cooperation, and interaction; a game.",
+    "definition": "Play; any activity done for fun, recreation, or sport. With a noun prefix: a game.",
     "group": "Play & Competition",
     "rank": 87,
     "translations": [
@@ -1321,7 +1294,10 @@
       "activity",
       "sport",
       "engage",
-      "participate"
+      "participate",
+      "fun",
+      "recreation",
+      "frolic"
     ],
     "vowel": "𐑩",
     "suffix": "𐑓𐑑"
@@ -1456,7 +1432,6 @@
     "group": "Axes, Dimensions & Reference",
     "rank": 96,
     "translations": [
-      "at",
       "level with",
       "equal position",
       "same as"
@@ -1487,7 +1462,6 @@
     "rank": 98,
     "translations": [
       "hey",
-      "hi",
       "call out",
       "address",
       "hail",
@@ -1534,7 +1508,7 @@
       "parent",
       "caregiver",
       "guardian",
-      "raise",
+      "rear",
       "parenting"
     ],
     "vowel": "𐑸",
@@ -1547,7 +1521,6 @@
     "rank": 102,
     "translations": [
       "because",
-      "since",
       "for",
       "due to"
     ],
@@ -1564,7 +1537,6 @@
       "extra",
       "additional",
       "surplus",
-      "plus",
       "added"
     ],
     "vowel": "𐑨",
@@ -1572,7 +1544,7 @@
   },
   "i:0116": {
     "word": "𐑽𐑛",
-    "definition": "A relational or proportional connection between terms.",
+    "definition": "A ratio, rate, or proportion; the relation of one quantity to another.",
     "group": "Quantity & Degree",
     "rank": 104,
     "translations": [
@@ -1697,21 +1669,6 @@
     "vowel": "𐑨",
     "suffix": "𐑑𐑕"
   },
-  "i:0129": {
-    "word": "𐑱𐑯𐑑𐑕",
-    "definition": "An informal friendly acknowledgment of another's presence.",
-    "group": "Language & Expression",
-    "rank": 112,
-    "translations": [
-      "hello",
-      "hi",
-      "hey",
-      "greet",
-      "acknowledge"
-    ],
-    "vowel": "𐑱",
-    "suffix": "𐑯𐑑𐑕"
-  },
   "i:0131": {
     "word": "𐑦𐑟𐑛",
     "definition": "The state of being completely full or saturated.",
@@ -1767,9 +1724,7 @@
     "rank": 116,
     "translations": [
       "fruit",
-      "produce",
       "yield",
-      "harvest",
       "result"
     ],
     "vowel": "𐑩",
@@ -1813,7 +1768,6 @@
       "precise",
       "exact",
       "accurate",
-      "correct",
       "faithful",
       "rigorous"
     ],
@@ -1876,7 +1830,6 @@
     "translations": [
       "account",
       "record",
-      "source",
       "explanation",
       "report",
       "history"
@@ -1908,10 +1861,8 @@
     "translations": [
       "belong",
       "part of",
-      "within",
       "member",
-      "included",
-      "inside"
+      "included"
     ],
     "vowel": "𐑱",
     "suffix": "𐑯𐑑"
@@ -2043,34 +1994,16 @@
     "vowel": "𐑨",
     "suffix": "𐑯𐑡"
   },
-  "i:0164": {
-    "word": "𐑺𐑛",
-    "definition": "A complete whole formed by combining all constituent parts.",
-    "group": "Quantity & Degree",
-    "rank": 134,
-    "translations": [
-      "total",
-      "whole",
-      "all",
-      "sum",
-      "entire",
-      "complete count"
-    ],
-    "vowel": "𐑺",
-    "suffix": "𐑮𐑑 𐑮𐑛"
-  },
   "i:0166": {
     "word": "𐑱𐑑𐑕",
-    "definition": "Reciprocal support and fairness; what is mutually just and balanced.",
+    "definition": "Equality and balance; being equal, the same, or mutual.",
     "group": "Evaluation, Quality & Morality",
     "rank": 135,
     "translations": [
-      "fair",
       "equal",
-      "just",
       "balanced",
-      "equity",
-      "mutual"
+      "mutual",
+      "same"
     ],
     "vowel": "𐑱",
     "suffix": "𐑑𐑕"
@@ -2083,7 +2016,6 @@
     "translations": [
       "then",
       "next",
-      "but",
       "rather",
       "alternatively",
       "instead"
@@ -2157,7 +2089,7 @@
   },
   "i:0175": {
     "word": "𐑨𐑜𐑟",
-    "definition": "Achieving or bringing into existence a goal through effort.",
+    "definition": "To achieve or succeed; bringing a goal into existence through effort.",
     "group": "Work, Effort & Outcome",
     "rank": 141,
     "translations": [
@@ -2166,7 +2098,9 @@
       "succeed",
       "realize",
       "complete",
-      "attain"
+      "attain",
+      "effective",
+      "successful"
     ],
     "vowel": "𐑨",
     "suffix": "𐑜𐑟"
@@ -2475,7 +2409,6 @@
     "rank": 161,
     "translations": [
       "everything",
-      "all",
       "universe",
       "totality",
       "existence",
@@ -2497,7 +2430,7 @@
       "poor",
       "disagreeable"
     ],
-    "vowel": "𐑪",
+    "vowel": "𐑬",
     "suffix": "𐑑𐑕"
   },
   "i:0215": {
@@ -2518,7 +2451,7 @@
   },
   "i:0217": {
     "word": "𐑧𐑯𐑗",
-    "definition": "A transition from one state to another; change or exchange.",
+    "definition": "Change; a transition or transformation from one state or form to another.",
     "group": "Change & Process",
     "rank": 164,
     "translations": [
@@ -2527,7 +2460,10 @@
       "transition",
       "transform",
       "switch",
-      "alter"
+      "alter",
+      "modify",
+      "reshape",
+      "metamorphose"
     ],
     "vowel": "𐑧",
     "suffix": "𐑯𐑗"
@@ -2593,7 +2529,7 @@
       "regard",
       "honor"
     ],
-    "vowel": "𐑱",
+    "vowel": "𐑫",
     "suffix": "𐑯𐑡"
   },
   "i:0228": {
@@ -2708,7 +2644,7 @@
   },
   "i:0244": {
     "word": "𐑲𐑯𐑡",
-    "definition": "A communicative gesture acknowledging someone's presence; a greeting.",
+    "definition": "A greeting; acknowledging or welcoming someone's presence — hello.",
     "group": "Social Interaction",
     "rank": 177,
     "translations": [
@@ -2717,26 +2653,11 @@
       "acknowledge",
       "welcome",
       "salute",
-      "wave"
+      "wave",
+      "hi"
     ],
     "vowel": "𐑲",
     "suffix": "𐑯𐑡"
-  },
-  "i:0245": {
-    "word": "𐑦𐑓𐑑",
-    "definition": "Lighthearted, imaginative activity for fun or competition.",
-    "group": "Play & Competition",
-    "rank": 178,
-    "translations": [
-      "play",
-      "game",
-      "fun",
-      "recreation",
-      "sport",
-      "frolic"
-    ],
-    "vowel": "𐑦",
-    "suffix": "𐑓𐑑"
   },
   "i:0248": {
     "word": "𐑦𐑥𐑛",
@@ -3047,8 +2968,7 @@
       "position",
       "status",
       "stance",
-      "state",
-      "condition"
+      "state"
     ],
     "vowel": "𐑵",
     "suffix": "𐑯𐑑"
@@ -3347,7 +3267,7 @@
   },
   "i:0321": {
     "word": "𐑨𐑓𐑕",
-    "definition": "The capacity for strength, influence, or control; the ability to act or cause change.",
+    "definition": "Power and strength; the capacity to act, influence, or control.",
     "group": "Power & Authority",
     "rank": 218,
     "translations": [
@@ -3356,7 +3276,8 @@
       "force",
       "influence",
       "capacity",
-      "ability"
+      "ability",
+      "control"
     ],
     "vowel": "𐑨",
     "suffix": "𐑓𐑕"
@@ -3397,7 +3318,6 @@
     "translations": [
       "float",
       "fluid",
-      "water",
       "flow",
       "liquid",
       "buoyant"
@@ -3407,16 +3327,14 @@
   },
   "i:0334": {
     "word": "𐑪𐑯𐑡",
-    "definition": "The concept of two; a pair or dual quantity.",
+    "definition": "A pair; two things taken together — a couple, both.",
     "group": "Social Interaction",
     "rank": 222,
     "translations": [
-      "two",
       "pair",
       "dual",
       "both",
-      "couple",
-      "twice"
+      "couple"
     ],
     "vowel": "𐑪",
     "suffix": "𐑯𐑡"
@@ -3443,11 +3361,9 @@
     "group": "Logic & Connectives",
     "rank": 224,
     "translations": [
-      "either",
       "any one",
       "whichever",
-      "one of",
-      "a choice"
+      "one of"
     ],
     "vowel": "𐑫",
     "suffix": "𐑯𐑟"
@@ -3459,7 +3375,6 @@
     "rank": 225,
     "translations": [
       "creativity",
-      "imagination",
       "craft",
       "invention",
       "artistry"
@@ -3469,7 +3384,7 @@
   },
   "i:0332": {
     "word": "𐑦𐑔𐑕",
-    "definition": "A social gathering centered on shared eating.",
+    "definition": "A meal; an occasion of eating, from an everyday main meal to a shared feast.",
     "group": "Food & Eating",
     "rank": 226,
     "translations": [
@@ -3478,7 +3393,8 @@
       "dinner",
       "feast",
       "gathering",
-      "eat together"
+      "eat together",
+      "dine"
     ],
     "vowel": "𐑦",
     "suffix": "𐑔𐑕"
@@ -3540,22 +3456,6 @@
     ],
     "vowel": "𐑱",
     "suffix": "𐑯𐑔"
-  },
-  "i:0345": {
-    "word": "𐑨𐑯𐑗",
-    "definition": "Relating to transformation; the alteration of form or appearance.",
-    "group": "Change & Process",
-    "rank": 231,
-    "translations": [
-      "transform",
-      "change",
-      "alter",
-      "modify",
-      "reshape",
-      "metamorphose"
-    ],
-    "vowel": "𐑨",
-    "suffix": "𐑯𐑗"
   },
   "i:0337": {
     "word": "𐑲𐑣'",
@@ -3662,7 +3562,8 @@
       "right",
       "justified",
       "equity",
-      "fairness"
+      "fairness",
+      "rights"
     ],
     "vowel": "𐑦",
     "suffix": "𐑓"
@@ -3745,22 +3646,6 @@
     ],
     "vowel": "𐑨",
     "suffix": "𐑖𐑑"
-  },
-  "i:0373": {
-    "word": "𐑲𐑓𐑑",
-    "definition": "Resulting in the attainment of objectives; successful.",
-    "group": "Play & Competition",
-    "rank": 244,
-    "translations": [
-      "succeed",
-      "achieve",
-      "accomplish",
-      "win",
-      "effective",
-      "successful"
-    ],
-    "vowel": "𐑲",
-    "suffix": "𐑓𐑑"
   },
   "i:0374": {
     "word": "𐑪𐑙𐑒",
@@ -4033,16 +3918,17 @@
   },
   "i:0410": {
     "word": "𐑨𐑔𐑕",
-    "definition": "Cultivated plant matter for consumption; produce.",
+    "definition": "Cultivated plant food — vegetables, crops, and produce grown for eating.",
     "group": "Food & Eating",
     "rank": 262,
     "translations": [
       "produce",
       "vegetable",
-      "fruit",
       "crop",
       "harvest",
-      "food"
+      "food",
+      "plant food",
+      "greens"
     ],
     "vowel": "𐑨",
     "suffix": "𐑔𐑕"
@@ -4085,7 +3971,6 @@
     "group": "Beginning & Ending",
     "rank": 265,
     "translations": [
-      "origin",
       "birth",
       "creation",
       "beginning",
@@ -4237,16 +4122,17 @@
   },
   "i:0449": {
     "word": "𐑴𐑝𐑛",
-    "definition": "An internal mental image or concept; visualization.",
+    "definition": "Imagination; forming a mental image of something real or imagined — to imagine, envision, or fantasize.",
     "group": "Narrative, Story & Creativity",
     "rank": 275,
     "translations": [
       "image",
       "vision",
       "picture",
-      "concept",
-      "idea",
-      "mental image"
+      "mental image",
+      "imagination",
+      "fantasy",
+      "imagine"
     ],
     "vowel": "𐑴",
     "suffix": "𐑝𐑛"
@@ -4294,22 +4180,6 @@
     ],
     "vowel": "𐑱",
     "suffix": "𐑓𐑕"
-  },
-  "i:0453": {
-    "word": "𐑪𐑯𐑗",
-    "definition": "A relative degree or proportion between states; a ratio or rate.",
-    "group": "Change & Process",
-    "rank": 279,
-    "translations": [
-      "rate",
-      "ratio",
-      "proportion",
-      "degree",
-      "per",
-      "relative"
-    ],
-    "vowel": "𐑪",
-    "suffix": "𐑯𐑗"
   },
   "i:0461": {
     "word": "𐑲𐑡𐑛",
@@ -4433,22 +4303,6 @@
     "vowel": "𐑷",
     "suffix": "𐑯"
   },
-  "i:0471": {
-    "word": "𐑱𐑔𐑕",
-    "definition": "The primary daily eating occasion; a main meal.",
-    "group": "Food & Eating",
-    "rank": 288,
-    "translations": [
-      "meal",
-      "dinner",
-      "lunch",
-      "main meal",
-      "eat",
-      "dine"
-    ],
-    "vowel": "𐑱",
-    "suffix": "𐑔𐑕"
-  },
   "i:0493": {
     "word": "𐑧𐑥",
     "definition": "Profound devotion and reverence; deeply pious and morally earnest.",
@@ -4534,12 +4388,10 @@
     "translations": [
       "2",
       "two",
-      "pair",
       "double",
-      "both",
       "digit"
     ],
-    "vowel": "𐑫",
+    "vowel": "𐑱",
     "suffix": "𐑯𐑡"
   },
   "i:0492": {
@@ -4556,22 +4408,6 @@
     ],
     "vowel": "𐑲",
     "suffix": "𐑔𐑕"
-  },
-  "i:0507": {
-    "word": "𐑰𐑒𐑑",
-    "definition": "A mental construct; an idea or image formed in the mind, real or imagined.",
-    "group": "Knowledge & Mind",
-    "rank": 296,
-    "translations": [
-      "idea",
-      "concept",
-      "imagination",
-      "image",
-      "thought",
-      "fantasy"
-    ],
-    "vowel": "𐑰",
-    "suffix": "𐑒𐑑"
   },
   "i:0510": {
     "word": "𐑪𐑔𐑕",
@@ -4935,28 +4771,10 @@
       "good",
       "divine",
       "righteous",
-      "holy",
-      "sacred",
       "god"
     ],
     "vowel": "𐑨",
     "suffix": "𐑥"
-  },
-  "i:0575": {
-    "word": "𐑵𐑜𐑟",
-    "definition": "Accountability for fulfilling obligations; being responsible for a task.",
-    "group": "Work, Effort & Outcome",
-    "rank": 321,
-    "translations": [
-      "responsible",
-      "accountable",
-      "duty",
-      "obligation",
-      "liable",
-      "own"
-    ],
-    "vowel": "𐑵",
-    "suffix": "𐑜𐑟"
   },
   "i:0577": {
     "word": "𐑲𐑯𐑔",
@@ -5081,7 +4899,7 @@
   },
   "i:0619": {
     "word": "𐑨𐑓",
-    "definition": "Accountability for one's actions; moral and legal responsibility.",
+    "definition": "Responsibility and accountability: a duty or obligation one is expected to fulfil, and answerability for one's actions, morally or legally.",
     "group": "Law & Justice",
     "rank": 330,
     "translations": [
@@ -5090,7 +4908,8 @@
       "liable",
       "culpable",
       "duty",
-      "obligation"
+      "obligation",
+      "own"
     ],
     "vowel": "𐑨",
     "suffix": "𐑓"
@@ -5170,7 +4989,7 @@
       "taste",
       "detect"
     ],
-    "vowel": "𐑰",
+    "vowel": "𐑶",
     "suffix": "𐑠"
   },
   "i:0614": {
@@ -5300,22 +5119,6 @@
     ],
     "vowel": "𐑰",
     "suffix": "𐑚𐑟"
-  },
-  "i:0645": {
-    "word": "𐑵𐑝𐑛",
-    "definition": "The ability to retain and recall information; memory storage.",
-    "group": "Narrative, Story & Creativity",
-    "rank": 344,
-    "translations": [
-      "memory",
-      "remember",
-      "recall",
-      "store",
-      "retain",
-      "record"
-    ],
-    "vowel": "𐑵",
-    "suffix": "𐑝𐑛"
   },
   "i:0632": {
     "word": "𐑰𐑥𐑛",
@@ -5468,7 +5271,7 @@
       "midpoint",
       "digit"
     ],
-    "vowel": "𐑶",
+    "vowel": "𐑰",
     "suffix": "𐑠"
   },
   "i:0700": {
@@ -5498,21 +5301,6 @@
     ],
     "vowel": "𐑵",
     "suffix": "𐑒𐑕"
-  },
-  "i:0717": {
-    "word": "𐑷𐑔𐑕",
-    "definition": "Cultivated plant parts grown for eating; vegetables.",
-    "group": "Food & Eating",
-    "rank": 357,
-    "translations": [
-      "vegetable",
-      "plant food",
-      "produce",
-      "crop",
-      "greens"
-    ],
-    "vowel": "𐑷",
-    "suffix": "𐑔𐑕"
   },
   "i:0687": {
     "word": "𐑰𐑥𐑟",
@@ -5774,7 +5562,7 @@
       "mass",
       "prayer"
     ],
-    "vowel": "𐑲",
+    "vowel": "𐑶",
     "suffix": "𐑥"
   },
   "i:0910": {
@@ -5869,7 +5657,7 @@
       "trio",
       "digit"
     ],
-    "vowel": "𐑹",
+    "vowel": "𐑸",
     "suffix": "𐑮𐑑 𐑮𐑛"
   },
   "i:0915": {
@@ -5966,7 +5754,7 @@
   },
   "i:1047": {
     "word": "𐑴𐑥",
-    "definition": "Derived from a non-material or spiritual source; relating to worship.",
+    "definition": "Sacred, holy, or spiritual; set apart, blessed, or relating to worship and the non-material.",
     "group": "Belief, Spirit & Meaning",
     "rank": 387,
     "translations": [
@@ -5975,7 +5763,10 @@
       "divine",
       "transcendent",
       "religious",
-      "holy"
+      "holy",
+      "blessed",
+      "consecrated",
+      "hallowed"
     ],
     "vowel": "𐑴",
     "suffix": "𐑥"
@@ -6007,7 +5798,7 @@
       "quartet",
       "digit"
     ],
-    "vowel": "𐑵",
+    "vowel": "𐑦",
     "suffix": "𐑯𐑔"
   },
   "i:1036": {
@@ -6117,22 +5908,6 @@
     "vowel": "𐑷",
     "suffix": "𐑜"
   },
-  "i:1059": {
-    "word": "𐑪𐑓𐑕",
-    "definition": "Strength and capacity to maintain control, stability, and authority.",
-    "group": "Power & Authority",
-    "rank": 397,
-    "translations": [
-      "strength",
-      "power",
-      "control",
-      "authority",
-      "influence",
-      "dominance"
-    ],
-    "vowel": "𐑪",
-    "suffix": "𐑓𐑕"
-  },
   "i:1068": {
     "word": "𐑰𐑓",
     "definition": "Relating to punishment imposed for unlawful conduct.",
@@ -6161,22 +5936,6 @@
       "bliss"
     ],
     "vowel": "𐑵",
-    "suffix": "𐑥"
-  },
-  "i:1137": {
-    "word": "𐑷𐑥",
-    "definition": "Sacred; consecrated or honored as holy.",
-    "group": "Belief, Spirit & Meaning",
-    "rank": 400,
-    "translations": [
-      "holy",
-      "sacred",
-      "blessed",
-      "consecrated",
-      "divine",
-      "hallowed"
-    ],
-    "vowel": "𐑷",
     "suffix": "𐑥"
   },
   "i:1191": {
@@ -6532,7 +6291,7 @@
       "six",
       "digit"
     ],
-    "vowel": "𐑬",
+    "vowel": "𐑪",
     "suffix": "𐑑𐑕"
   },
   "i:1547": {
@@ -6623,7 +6382,7 @@
       "occult"
     ],
     "vowel": "𐑫",
-    "suffix": "𐑡"
+    "suffix": "𐑥"
   },
   "i:1617": {
     "word": "𐑴𐑖𐑑",
@@ -6683,7 +6442,7 @@
       "seven",
       "digit"
     ],
-    "vowel": "𐑶",
+    "vowel": "𐑲",
     "suffix": "𐑥"
   },
   "i:1471": {
@@ -6806,7 +6565,7 @@
       "eight",
       "digit"
     ],
-    "vowel": "𐑵",
+    "vowel": "𐑩",
     "suffix": "𐑯𐑗"
   },
   "i:1919": {
@@ -6886,7 +6645,7 @@
       "month",
       "monthly"
     ],
-    "vowel": "𐑦",
+    "vowel": "𐑵",
     "suffix": "𐑯𐑔"
   },
   "i:1929": {
@@ -7091,7 +6850,6 @@
     "rank": 464,
     "translations": [
       "skin",
-      "surface",
       "covering",
       "hide",
       "epidermis"

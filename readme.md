@@ -37,7 +37,7 @@ For example, all words about motion end in **𐑖𐑑**. All words about time cy
 | 𐑯𐑑 | Existence, State & Absence | alive, life, now, zero, be |
 | 𐑯𐑛 | Time — Abstract & Sequence | when, future, duration, soon |
 | 𐑯𐑟 | Logic & Connectives | of, yet, not, because, with, that |
-| 𐑯𐑕 | Negative & Contractive | in/inside, near, small, gap, left |
+| 𐑯𐑕 | Negative & Contractive | near, small, gap, left |
 | 𐑒𐑕 | Quantity & Degree | amount, some, each, total |
 | 𐑒𐑑 | Knowledge & Mind | know, understand, belief, memory |
 | 𐑑𐑕 | Evaluation, Quality & Morality | ok, yes, great, bad, value |
@@ -49,8 +49,8 @@ For example, all words about motion end in **𐑖𐑑**. All words about time cy
 | 𐑐𐑑 | Axes, Dimensions & Reference | X axis, direction, here, midpoint |
 | 𐑜𐑟 | Work, Effort & Outcome | skill, method, job, achieve, lose |
 | 𐑯𐑡 | Social Interaction | smile, bond, group, greet, farewell |
-| 𐑙𐑟 | Learning & Education | learn, school, teach, student |
-| 𐑯𐑕𐑑 | Truth & Certainty | true, exact, fact, certain, false |
+| 𐑒𐑕 | Learning & Education | learn, school, teach, student |
+| 𐑟 | Truth & Certainty | true, exact, fact, certain, false |
 | 𐑙𐑒 | Structure & Order | foundation, rank, system, list |
 | 𐑯𐑛𐑟 | Beginning & Ending | end, first, before, final, origin |
 | 𐑟𐑛 | Containment & Connection | carry, full, together, chain, bag |
@@ -58,24 +58,24 @@ For example, all words about motion end in **𐑖𐑑**. All words about time cy
 | 𐑝𐑟 | Negative Emotions | sorry, fear, flaw, jealousy, hate |
 | 𐑯𐑗 | Change & Process | change, break, transition, improve |
 | 𐑓𐑑 | Play & Competition | game, compete, win, hobby |
-| 𐑒𐑕𐑑 | Commerce & Money | economy, money, pay, profit, rent |
-| 𐑒𐑑𐑕 | Perception & Senses | see, aware, color, sound, smell |
-| 𐑝𐑛 | Narrative, Story & Creativity | story, name, art, dance, memory |
+| 𐑡 | Commerce & Money | economy, money, pay, profit, rent |
+| 𐑠 | Perception & Senses | see, aware, color, sound, smell |
+| 𐑝𐑛 | Narrative, Story & Creativity | story, name, art, dance, imagination |
 | 𐑚𐑟 | Giving & Taking | ask, give, send, refuse, steal |
 | 𐑖𐑑 | Motion & Movement | move, fall, walk, throw, fly |
 | 𐑗𐑑 | Family & Kinship | parent, child, sibling, spouse |
 | 𐑓𐑕 | Power & Authority | government, leader, power |
-| 𐑥𐑐𐑑 | Nature & Elements | fire, earth, water, cold, weather |
+| 𐑛 | Nature & Elements | fire, earth, water, cold, weather |
 | 𐑥𐑛 | Health & Medicine | sick, pain, doctor, treat, death |
-| 𐑥𐑐𐑕 | Food & Eating | satisfy, meal, hungry, water |
-| 𐑙𐑒𐑕 | Belief, Spirit & Meaning | promise, devotion, religion, everything |
+| 𐑔𐑕 | Food & Eating | satisfy, meal, hungry, water |
+| 𐑥 | Belief, Spirit & Meaning | promise, devotion, religion, everything |
 | 𐑡𐑛 | Living Things | dog, cat, bird, life stage, fruit |
-| 𐑥𐑓 | Danger & Protection | risk, protect, block, alarm, weapon |
-| 𐑕𐑒𐑕 | Law & Justice | illegal, fair, guilty, punishment |
+| 𐑚 | Danger & Protection | risk, protect, block, alarm, weapon |
+| 𐑓 | Law & Justice | illegal, fair, guilty, punishment |
 | 𐑯𐑔 | Time — Measurement & Cycles | minute, month, day, night, year |
-| 𐑐𐑑𐑕 | Measurement — Physical Dimensions | length, mass, temperature, speed |
-| 𐑜𐑛 | Body — Basic Parts | head, eye, hand, leg, skin, bone |
-| 𐑔𐑕 | Body — Internal, Organs & Reproduction | brain, heart, lung, blood |
+| 𐑜 | Measurement — Physical Dimensions | length, mass, temperature, speed |
+| 𐑯 | Body — Basic Parts | head, eye, hand, leg, skin, bone |
+| 𐑙 | Body — Internal, Organs & Reproduction | brain, heart, lung, blood |
 | 𐑚𐑛 | Particles & Markers | when, where, how, about, than, only |
 
 ---
@@ -120,9 +120,9 @@ Within each family, the most commonly used idea gets the most common vowel (𐑩
 | [𐑩𐑯𐑟](i:0005) | of / between / relating |
 | [𐑦𐑯𐑟](i:0011) | yet / still / nevertheless |
 | [𐑧𐑯𐑟](i:0013) | not / negation |
-| [𐑨𐑯𐑟](i:0020) | condition / if-then / must |
-| [𐑱𐑯𐑟](i:0062) | none / nothing / zero |
-| [𐑲𐑯𐑟](i:0111) | because / since / for |
+| [𐑨𐑯𐑟](i:0020) | must / need / necessary |
+| [𐑱𐑯𐑟](i:0062) | none / nothing / never |
+| [𐑲𐑯𐑟](i:0111) | because / for |
 | [𐑪𐑯𐑟](i:1919) | with / together with |
 | [𐑴𐑯𐑟](i:1927) | while / during |
 | [𐑵𐑯𐑟](i:1921) | until / up to |
@@ -187,7 +187,7 @@ Tense verbs share a family of voiced sounds (𐑥 𐑯 𐑛 𐑚 𐑓). Misheari
 
 > **Example:** "I am not sleeping."
 > - 𐑐[𐑰](sv:𐑰) = I (subject)
-> - 𐑚𐑮[𐑩𐑯𐑑](i:0241) = am not resting/still
+> - 𐑚𐑮[𐑰𐑯𐑑](i:0241) = am not resting/still
 
 ---
 
@@ -229,7 +229,7 @@ Modifiers cover both adjectives (describing a noun) and adverbs (describing a ve
 | 𐑠 | Negated modifier | 𐑠[𐑦𐑥𐑟](i:0027) = not big / small / un- |
 
 > **Example:** "A very happy dog."
-> - 𐑖[𐑩𐑒𐑕](i:0008) 𐑖[𐑦𐑛𐑟](i:0051) = very happy (quantity/degree modifier + happy modifier)
+> - 𐑖[𐑹𐑑](i:0008) 𐑖[𐑦𐑛𐑟](i:0051) = very happy (quantity/degree modifier + happy modifier)
 > - 𐑔[𐑱𐑡𐑛](i:0356) = dog (generic noun)
 
 ---
@@ -299,19 +299,19 @@ All words are **gender-neutral by default**. You only specify gender when it mat
 
 | Word | Meaning |
 |------|---------|
-| [𐑲𐑙](i:0108) | Male modifier |
-| [𐑪𐑙](i:0139) | Female modifier |
+| [𐑽𐑐](i:0108) | Male modifier |
+| [𐑸𐑚](i:0139) | Female modifier |
 
 Apply them before any noun to specify:
 
 | Expression | Meaning |
 |------------|---------|
-| [𐑩𐑗𐑑](i:0110) | parent (neutral) |
-| [𐑲𐑙](i:0108) [𐑩𐑗𐑑](i:0110) | father |
-| [𐑪𐑙](i:0139) [𐑩𐑗𐑑](i:0110) | mother |
-| [𐑨𐑗𐑑](i:0368) | child (neutral) |
-| [𐑲𐑙](i:0108) [𐑨𐑗𐑑](i:0368) | boy / son |
-| [𐑪𐑙](i:0139) [𐑨𐑗𐑑](i:0368) | girl / daughter |
+| [𐑸𐑒](i:0110) | parent (neutral) |
+| [𐑽𐑐](i:0108) [𐑸𐑒](i:0110) | father |
+| [𐑸𐑚](i:0139) [𐑸𐑒](i:0110) | mother |
+| [𐑹𐑒](i:0368) | child (neutral) |
+| [𐑽𐑐](i:0108) [𐑹𐑒](i:0368) | boy / son |
+| [𐑸𐑚](i:0139) [𐑹𐑒](i:0368) | girl / daughter |
 | 𐑔[doctor word] | doctor (neutral — no gender assumed) |
 
 ---
@@ -323,14 +323,14 @@ Numbers use base 10. Each digit 0–9 is its own root word, belonging to the sem
 | Digit | Word | Group |
 |-------|------|-------|
 | 0 | [𐑨𐑯𐑑](i:0083) | Existence, State & Absence |
-| 1 | [𐑰𐑙](i:d1) | Person, Self & Reference |
-| 2 | [𐑫𐑯𐑡](i:d2) | Social Interaction |
-| 3 | [𐑪𐑒𐑕](i:d3) | Quantity & Degree |
-| 4 | [𐑵𐑯𐑔](i:d4) | Time — Measurement & Cycles |
-| 5 | [𐑶𐑒𐑑𐑕](i:d5) | Perception & Senses |
-| 6 | [𐑬𐑑𐑕](i:d6) | Evaluation, Quality & Morality |
-| 7 | [𐑶𐑙𐑒𐑕](i:d7) | Belief, Spirit & Meaning |
-| 8 | [𐑵𐑯𐑗](i:d8) | Change & Process |
+| 1 | [𐑹𐑚](i:d1) | Person, Self & Reference |
+| 2 | [𐑱𐑯𐑡](i:d2) | Social Interaction |
+| 3 | [𐑸𐑑](i:d3) | Quantity & Degree |
+| 4 | [𐑦𐑯𐑔](i:d4) | Time — Measurement & Cycles |
+| 5 | [𐑰𐑠](i:d5) | Perception & Senses |
+| 6 | [𐑪𐑑𐑕](i:d6) | Evaluation, Quality & Morality |
+| 7 | [𐑲𐑥](i:d7) | Belief, Spirit & Meaning |
+| 8 | [𐑩𐑯𐑗](i:d8) | Change & Process |
 | 9 | [𐑵𐑥𐑟](i:d9) | Positive & Expansive |
 
 In numeric expressions, digits are typically spoken bare (no prefix). Larger numbers are built by speaking digits in order with two special markers placed only where boundaries need to be marked.
@@ -347,18 +347,18 @@ Most digits are spoken **bare** (no prefix). You only mark specific boundary poi
 
 | Written | Number | Notes |
 |---------|--------|-------|
-| [𐑶𐑒𐑑𐑕](i:d5) | 5 | Single digit — no marker needed |
-| [𐑰𐑙](i:d1) 𐑤[𐑨𐑯𐑑](i:0083) | 10 | 𐑤 closes on the last digit |
-| [𐑰𐑙](i:d1) [𐑨𐑯𐑑](i:0083) 𐑤[𐑪𐑒𐑕](i:d3) | 103 | First two digits are bare |
-| [𐑰𐑙](i:d1) [𐑨𐑯𐑑](i:0083) [𐑨𐑯𐑑](i:0083) 𐑤[𐑨𐑯𐑑](i:0083) | 1000 | |
+| [𐑰𐑠](i:d5) | 5 | Single digit — no marker needed |
+| [𐑹𐑚](i:d1) 𐑤[𐑨𐑯𐑑](i:0083) | 10 | 𐑤 closes on the last digit |
+| [𐑹𐑚](i:d1) [𐑨𐑯𐑑](i:0083) 𐑤[𐑸𐑑](i:d3) | 103 | First two digits are bare |
+| [𐑹𐑚](i:d1) [𐑨𐑯𐑑](i:0083) [𐑨𐑯𐑑](i:0083) 𐑤[𐑨𐑯𐑑](i:0083) | 1000 | |
 
 ### Decimal examples
 
 | Written | Number |
 |---------|--------|
-| 𐑘𐑤[𐑶𐑒𐑑𐑕](i:d5) | 0.5 |
-| [𐑰𐑙](i:d1) 𐑘𐑤[𐑶𐑒𐑑𐑕](i:d5) | 1.5 |
-| [𐑰𐑙](i:d1) [𐑨𐑯𐑑](i:0083) [𐑪𐑒𐑕](i:d3) 𐑘[𐑫𐑯𐑡](i:d2) [𐑫𐑯𐑡](i:d2) 𐑤[𐑶𐑒𐑑𐑕](i:d5) | 103.225 |
+| 𐑘𐑤[𐑰𐑠](i:d5) | 0.5 |
+| [𐑹𐑚](i:d1) 𐑘𐑤[𐑰𐑠](i:d5) | 1.5 |
+| [𐑹𐑚](i:d1) [𐑨𐑯𐑑](i:0083) [𐑸𐑑](i:d3) 𐑘[𐑱𐑯𐑡](i:d2) [𐑱𐑯𐑡](i:d2) 𐑤[𐑰𐑠](i:d5) | 103.225 |
 
 ### Scale with [𐑶](sv:𐑶) and [𐑬](sv:𐑬)
 
@@ -366,8 +366,8 @@ Instead of separate words for kilo-, mega-, milli-, etc., use the up/down reserv
 
 | Written | Meaning |
 |---------|---------|
-| [𐑴𐑐𐑑𐑕](i:0812) 𐑶𐑤3 | kilometer (length × 10³) |
-| [𐑴𐑐𐑑𐑕](i:0812) 𐑬𐑤2 | centimeter (length ÷ 10²) |
+| [𐑴𐑜](i:0812) 𐑶𐑤3 | kilometer (length × 10³) |
+| [𐑴𐑜](i:0812) 𐑬𐑤2 | centimeter (length ÷ 10²) |
 | [𐑦𐑥𐑟](i:0027) 𐑶𐑤3 | enormous (big scaled up 3 steps) |
 | [𐑦𐑥𐑟](i:0027) 𐑬𐑤2 | tiny (big scaled down 2 steps) |
 
@@ -397,7 +397,7 @@ Refer to [color-scale](color-scale.html) for a visual representation of how colo
 Color is fully numeric — no separate words for blue, red, green, etc. Three numbers specify any color:
 
 ```
-[𐑱𐑒𐑑𐑕](i:0279) [ hue · lightness · saturation ]
+[𐑱𐑠](i:0279) [ hue · lightness · saturation ]
 ```
 
 ### Hue (0–9, required)
@@ -426,11 +426,11 @@ If you only give a hue, lightness 2 and saturation 9 are assumed. Lightness (0�
 
 | Written | Color |
 |---------|-------|
-| [𐑱𐑒𐑑𐑕](i:0279) 𐑤6 | Blue — hue 6, defaults assumed |
-| [𐑱𐑒𐑑𐑕](i:0279) 𐑤6 𐑤0 𐑤9 | Navy — hue 6, very dark, pure |
-| [𐑱𐑒𐑑𐑕](i:0279) 𐑤6 𐑤4 𐑤6 | Baby blue — hue 6, very light, dull |
-| [𐑱𐑒𐑑𐑕](i:0279) 𐑤1 𐑤0 𐑤7 | Brown — orange hue, very dark |
-| [𐑱𐑒𐑑𐑕](i:0279) 2 𐑕𐑤5 𐑤0 𐑤8 | Dark chartreuse — hue 2.5, lightness 0, saturation 8 |
+| [𐑱𐑠](i:0279) 𐑤6 | Blue — hue 6, defaults assumed |
+| [𐑱𐑠](i:0279) 𐑤6 𐑤0 𐑤9 | Navy — hue 6, very dark, pure |
+| [𐑱𐑠](i:0279) 𐑤6 𐑤4 𐑤6 | Baby blue — hue 6, very light, dull |
+| [𐑱𐑠](i:0279) 𐑤1 𐑤0 𐑤7 | Brown — orange hue, very dark |
+| [𐑱𐑠](i:0279) 2 𐑕𐑤5 𐑤0 𐑤8 | Dark chartreuse — hue 2.5, lightness 0, saturation 8 |
 
 > In `2 𐑕𐑤5`, the 𐑕𐑤 on the 5 means: integer 2 ends here and .5 follows — giving hue 2.5.
 
@@ -446,25 +446,25 @@ Each physical dimension has its own root word. The base value is always a standa
 
 | Word | Dimension | Base unit |
 |------|-----------|-----------|
-| [𐑴𐑐𐑑𐑕](i:0812) | Length | meter |
-| [𐑪𐑐𐑑𐑕](i:0291) | Mass | gram |
+| [𐑴𐑜](i:0812) | Length | meter |
+| [𐑪𐑜](i:0291) | Mass | gram |
 | 𐑲𐑐𐑑𐑕 | Volume | liter |
 | 𐑦𐑐𐑑𐑕 | Area | square meter |
 | 𐑧𐑐𐑑𐑕 | Speed | meter per second |
-| [𐑩𐑐𐑑𐑕](i:1913) | Temperature | degree Celsius |
+| [𐑩𐑜](i:1913) | Temperature | degree Celsius |
 | 𐑨𐑐𐑑𐑕 | Force | newton |
 | 𐑱𐑐𐑑𐑕 | Energy | joule |
 | 𐑲𐑐𐑑𐑕 | Angle | degree |
-| [𐑪𐑐𐑑𐑕](i:0291) | Pressure | pascal |
+| [𐑪𐑜](i:0291) | Pressure | pascal |
 | 𐑰𐑐𐑑𐑕 | Frequency | hertz |
 
 **Examples:**
 
 | Written | Meaning |
 |---------|---------|
-| [𐑴𐑐𐑑𐑕](i:0812) 𐑶𐑤3 | kilometer |
-| [𐑴𐑐𐑑𐑕](i:0812) 𐑬𐑤2 | centimeter |
-| [𐑩𐑐𐑑𐑕](i:1913) 𐑤2 𐑤0 | 20°C |
+| [𐑴𐑜](i:0812) 𐑶𐑤3 | kilometer |
+| [𐑴𐑜](i:0812) 𐑬𐑤2 | centimeter |
+| [𐑩𐑜](i:1913) 𐑤2 𐑤0 | 20°C |
 
 ---
 
@@ -509,7 +509,7 @@ By default all directions are relative to you. When you want to use absolute geo
 | [𐑱𐑯𐑔](i:0338) | Day |
 | [𐑨𐑯𐑔](i:0325) | Night |
 | 𐑰𐑯𐑔 | Week |
-| [𐑦𐑯𐑔](i:1907) | Month |
+| [𐑵𐑯𐑔](i:1907) | Month |
 | [𐑴𐑯𐑔](i:1431) | Year |
 
 ### Days and months
@@ -544,8 +544,8 @@ The life stage root [𐑦𐑡𐑛](i:1930) uses a 0–9 scale to express age for
 | Written | Meaning |
 |---------|---------|
 | [𐑱𐑡𐑛](i:0356) [𐑦𐑡𐑛](i:1930)𐑤0 | puppy (dog at life stage 0) |
-| [𐑪𐑙](i:0139) [𐑨𐑗𐑑](i:0368) | girl (female + child) |
-| [𐑩𐑗𐑑](i:0110) [𐑦𐑡𐑛](i:1930)𐑤8 | elderly parent |
+| [𐑸𐑚](i:0139) [𐑹𐑒](i:0368) | girl (female + child) |
+| [𐑸𐑒](i:0110) [𐑦𐑡𐑛](i:1930)𐑤8 | elderly parent |
 | [𐑪𐑡𐑛](i:0539) [𐑦𐑡𐑛](i:1930)𐑤3 | young cat |
 
 ---
@@ -583,7 +583,7 @@ All five take a prefix to show how the content they introduce is used in the sen
 
 Opens a span of foreign or coined content. The span closes — and an alias is assigned — when an alias word is spoken.
 
-> 𐑽 *bonjour* [𐑩𐑕𐑒𐑑](alias:1) = "the word 'bonjour' is now A1"
+> 𐑽 *bonjour* [𐑩𐑐𐑕](alias:1) = "the word 'bonjour' is now A1"
 
 This is purely about language borrowing. It's different from the economic word for renting/leasing, which is a regular vocabulary word in the Commerce family.
 
@@ -591,7 +591,7 @@ This is purely about language borrowing. It's different from the economic word f
 
 Opens a span of native-language content being given a shorthand. The span closes when an alias word is spoken.
 
-> 𐑸 [the whole plan we discussed yesterday] [𐑦𐑯𐑡𐑛](alias:2) = "that whole plan is now A2"
+> 𐑸 [the whole plan we discussed yesterday] [𐑦𐑤](alias:2) = "that whole plan is now A2"
 
 This is different from naming something (giving it a proper name) or describing something. 𐑸 is a shorthand-assignment operation that only lasts the conversation.
 
@@ -611,9 +611,9 @@ This is different from the word for "literal" in the Truth family, which describ
 
 Points to an alias or concept defined earlier in the conversation. Useful after a gap when the listener might have forgotten what an alias was pointing to.
 
-> 𐑐𐑻[𐑩𐑕𐑒𐑑](alias:1) = "A1 — the thing we defined earlier — as subject"
+> 𐑐𐑻[𐑩𐑐𐑕](alias:1) = "A1 — the thing we defined earlier — as subject"
 
-This is different from pronouns like [𐑦𐑙](i:0004) ("it", "this", "that"), which substitute for a noun just mentioned. 𐑻 navigates at the conversation level, pointing to assigned aliases and defined concepts.
+This is different from pronouns like [𐑹𐑐](i:0004) ("this", "that", "the one"), which substitute for a noun just mentioned. 𐑻 navigates at the conversation level, pointing to assigned aliases and defined concepts.
 
 ---
 
@@ -623,11 +623,11 @@ Because borrowing foreign words or repeatedly saying long phrases gets tedious, 
 
 | Alias | Word |
 |-------|------|
-| A1 | [𐑩𐑕𐑒𐑑](alias:1) |
-| A2 | [𐑦𐑯𐑡𐑛](alias:2) |
-| A3 | [𐑧𐑓𐑑𐑕](alias:3) |
-| A4 | [𐑨𐑛𐑔](alias:4) |
-| A5 | [𐑱𐑞𐑟](alias:5) |
+| A1 | [𐑩𐑐𐑕](alias:1) |
+| A2 | [𐑦𐑤](alias:2) |
+| A3 | [𐑧𐑗𐑑](alias:3) |
+| A4 | [𐑨𐑖](alias:4) |
+| A5 | [𐑱𐑞](alias:5) |
 
 Each alias has a unique vowel and a unique suffix. No two aliases share either component, and none of them sound like any regular vocabulary word.
 
@@ -635,8 +635,8 @@ Each alias has a unique vowel and a unique suffix. No two aliases share either c
 
 Use **𐑽** or **𐑸** to open a span, then close it with an alias word:
 
-> 𐑽 *schadenfreude* [𐑧𐑓𐑑𐑕](alias:3) = "the German word 'schadenfreude' is now A3"
-> 𐑸 [the whole situation with the contract] [𐑩𐑕𐑒𐑑](alias:1) = "that whole situation is now A1"
+> 𐑽 *schadenfreude* [𐑧𐑗𐑑](alias:3) = "the German word 'schadenfreude' is now A3"
+> 𐑸 [the whole situation with the contract] [𐑩𐑐𐑕](alias:1) = "that whole situation is now A1"
 
 ### Using an alias
 
@@ -644,9 +644,9 @@ Once assigned, it takes prefixes like any regular word:
 
 | Written | Meaning |
 |---------|---------|
-| 𐑐[𐑧𐑓𐑑𐑕](alias:3) | A3 as subject |
-| 𐑥[𐑧𐑓𐑑𐑕](alias:3) | to do / feel A3 |
-| 𐑖[𐑧𐑓𐑑𐑕](alias:3) | A3-like / in the manner of A3 |
+| 𐑐[𐑧𐑗𐑑](alias:3) | A3 as subject |
+| 𐑥[𐑧𐑗𐑑](alias:3) | to do / feel A3 |
+| 𐑖[𐑧𐑗𐑑](alias:3) | A3-like / in the manner of A3 |
 
 ### Reassigning
 
@@ -656,7 +656,7 @@ An alias can be reassigned at any time by opening a new span ending with the sam
 
 Use **𐑻** to explicitly re-invoke an alias after a gap:
 
-> 𐑐𐑻[𐑩𐑕𐑒𐑑](alias:1) = "the thing we called A1 earlier, as subject"
+> 𐑐𐑻[𐑩𐑐𐑕](alias:1) = "the thing we called A1 earlier, as subject"
 
 **Five aliases is enough** for any typical conversation — usually one or two borrowed terms, one or two recurring phrases, with a spare.
 
@@ -696,7 +696,7 @@ Here are complete examples showing how the pieces combine.
 | 𐑣𐑤3 | quantity 3 |
 | 𐑔𐑮[𐑱𐑡𐑛](i:0356) | generic noun plural + dog |
 | 𐑖[𐑧𐑯𐑕](i:0052) | modifier + small |
-| 𐑖[𐑱𐑒𐑑𐑕](i:0279)𐑤0 | modifier + color red (hue 0) |
+| 𐑖[𐑱𐑠](i:0279)𐑤0 | modifier + color red (hue 0) |
 
 ### "Apparently it was a good day." *(using evidential)*
 
@@ -727,7 +727,7 @@ Here are complete examples showing how the pieces combine.
 4. **Word order is flexible** because every noun carries its own role tag.
 5. **Everything is POS-neutral.** The same root becomes a noun, verb, or modifier depending only on its prefix.
 6. **Numbers do heavy lifting.** Color, time, measurement, direction, and age are all expressed numerically — one root plus a number replaces dozens of separate words.
-7. **Gender is a modifier.** All words are neutral by default — add [𐑲𐑙](i:0108) or [𐑪𐑙](i:0139) only when it matters.
+7. **Gender is a modifier.** All words are neutral by default — add [𐑽𐑐](i:0108) or [𐑸𐑚](i:0139) only when it matters.
 8. **Egocentric by default.** Directions are relative to the speaker unless marked as global.
 9. **Discourse tools are separate.** The five compound-letter words (𐑽𐑸𐑹𐑺𐑻) handle conversation structure without cluttering the vocabulary.
 10. **Aliases are temporary handles.** Five alias words hold definitions for one conversation, can point to anything, and can be reassigned freely.
