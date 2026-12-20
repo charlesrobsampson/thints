@@ -12,7 +12,8 @@
           "something",
           "one",
           "a person",
-          "anybody"
+          "anybody",
+          "thing"
         ],
         "vowel": "𐑸𐑐"
       },
@@ -39,7 +40,8 @@
           "particular",
           "certain",
           "designated",
-          "the one in question"
+          "the one in question",
+          "especially"
         ],
         "vowel": "𐑺𐑐"
       },
@@ -65,7 +67,8 @@
           "individual",
           "entity",
           "someone",
-          "identity"
+          "identity",
+          "people"
         ],
         "vowel": "𐑺𐑚"
       },
@@ -76,7 +79,8 @@
         "translations": [
           "male",
           "man",
-          "masculine"
+          "masculine",
+          "guy"
         ],
         "vowel": "𐑽𐑐"
       },
@@ -147,7 +151,8 @@
           "belief",
           "principle",
           "notion",
-          "assumption"
+          "assumption",
+          "believe"
         ],
         "vowel": "𐑧"
       },
@@ -160,7 +165,9 @@
           "mental",
           "psychological",
           "cognitive",
-          "psychic"
+          "psychic",
+          "think",
+          "thought"
         ],
         "vowel": "𐑨"
       },
@@ -187,7 +194,8 @@
           "evaluate",
           "conclude",
           "reasoning",
-          "judgment"
+          "judgment",
+          "consider"
         ],
         "vowel": "𐑲"
       },
@@ -200,7 +208,9 @@
           "presume",
           "suppose",
           "take for granted",
-          "assumption"
+          "assumption",
+          "guess",
+          "expect"
         ],
         "vowel": "𐑪"
       },
@@ -249,7 +259,11 @@
           "vigilance",
           "attention",
           "watchfulness",
-          "mindfulness"
+          "mindfulness",
+          "interest",
+          "interested",
+          "interesting",
+          "careful"
         ],
         "vowel": "𐑸𐑟"
       },
@@ -290,7 +304,8 @@
           "long for",
           "desire",
           "hunger",
-          "urge"
+          "urge",
+          "miss"
         ],
         "vowel": "𐑺𐑕"
       },
@@ -352,7 +367,9 @@
           "delight",
           "excitement",
           "enthusiasm",
-          "thrill"
+          "thrill",
+          "oh",
+          "excited"
         ],
         "vowel": "𐑩"
       },
@@ -366,7 +383,8 @@
           "fun",
           "amusement",
           "laughter",
-          "contentment"
+          "contentment",
+          "enjoy"
         ],
         "vowel": "𐑦"
       },
@@ -408,7 +426,8 @@
           "lovely",
           "sweet",
           "pretty",
-          "appealing"
+          "appealing",
+          "beautiful"
         ],
         "vowel": "𐑱"
       },
@@ -504,7 +523,9 @@
           "gratitude",
           "appreciate",
           "thanks",
-          "appreciation"
+          "appreciation",
+          "thank",
+          "thank you"
         ],
         "vowel": "𐑬"
       }
@@ -539,7 +560,10 @@
           "worry",
           "dread",
           "distress",
-          "unease"
+          "unease",
+          "afraid",
+          "scared",
+          "worried"
         ],
         "vowel": "𐑦"
       },
@@ -553,7 +577,12 @@
           "weakness",
           "defect",
           "failure",
-          "shortcoming"
+          "shortcoming",
+          "problem",
+          "trouble",
+          "issue",
+          "mistake",
+          "error"
         ],
         "vowel": "𐑧"
       },
@@ -803,7 +832,8 @@
           "club",
           "team",
           "gathering",
-          "collective"
+          "collective",
+          "party"
         ],
         "vowel": "𐑧"
       },
@@ -846,7 +876,8 @@
           "welcome",
           "salute",
           "wave",
-          "hi"
+          "hi",
+          "invite"
         ],
         "vowel": "𐑲"
       },
@@ -874,7 +905,10 @@
           "together",
           "collective",
           "shared",
-          "group activity"
+          "group activity",
+          "meet",
+          "join",
+          "attend"
         ],
         "vowel": "𐑴"
       },
@@ -1016,7 +1050,8 @@
           "boss",
           "head",
           "director",
-          "commander"
+          "commander",
+          "manager"
         ],
         "vowel": "𐑱"
       },
@@ -1029,7 +1064,9 @@
           "permission",
           "sanction",
           "approval",
-          "authorization"
+          "authorization",
+          "let",
+          "allow"
         ],
         "vowel": "𐑲"
       },
@@ -1235,7 +1272,8 @@
           "sale",
           "purchase",
           "trade",
-          "exchange"
+          "exchange",
+          "buy"
         ],
         "vowel": "𐑧"
       },
@@ -1249,7 +1287,9 @@
           "salary",
           "payment",
           "fee",
-          "compensation"
+          "compensation",
+          "spend",
+          "charge"
         ],
         "vowel": "𐑨"
       },
@@ -1351,7 +1391,9 @@
           "oath",
           "pledge",
           "swear",
-          "commitment"
+          "commitment",
+          "contract",
+          "agreement"
         ],
         "vowel": "𐑩"
       },
@@ -1374,7 +1416,6 @@
         "frequency": 11,
         "definition": "The supreme moral or divine principle; ultimate good opposing evil.",
         "translations": [
-          "good",
           "divine",
           "righteous",
           "god"
@@ -1502,7 +1543,8 @@
           "universe",
           "totality",
           "existence",
-          "whole"
+          "whole",
+          "world"
         ],
         "vowel": "𐑦"
       },
@@ -1631,7 +1673,8 @@
           "close in",
           "arrive",
           "reach",
-          "come"
+          "come",
+          "visit"
         ],
         "vowel": "𐑰"
       },
@@ -1680,7 +1723,8 @@
           "practice",
           "exercise",
           "process",
-          "procedure"
+          "procedure",
+          "style"
         ],
         "vowel": "𐑦"
       },
@@ -1722,7 +1766,8 @@
           "assistant",
           "aid",
           "backup",
-          "enabler"
+          "enabler",
+          "help"
         ],
         "vowel": "𐑪"
       },
@@ -1736,7 +1781,9 @@
           "plan",
           "orchestrate",
           "execute",
-          "organize"
+          "organize",
+          "arrange",
+          "prepare"
         ],
         "vowel": "𐑰"
       },
@@ -1793,7 +1840,8 @@
           "fail",
           "failure",
           "defeat",
-          "deprivation"
+          "deprivation",
+          "miss"
         ],
         "vowel": "𐑱"
       }
@@ -2140,7 +2188,6 @@
           "metallic",
           "steel",
           "iron",
-          "hard",
           "weapon"
         ],
         "vowel": "𐑫"
@@ -2162,21 +2209,23 @@
           "seek",
           "inquire",
           "petition",
-          "solicit"
+          "solicit",
+          "please",
+          "question",
+          "wonder"
         ],
         "vowel": "𐑩"
       },
       {
         "id": "i:0178",
         "frequency": 85,
-        "definition": "Accepting or releasing; letting something go or taking it in.",
+        "definition": "To take, get, or receive; bringing something to oneself — the counterpart of give.",
         "translations": [
-          "accept",
+          "take",
+          "get",
           "receive",
-          "release",
-          "let go",
-          "surrender",
-          "yield"
+          "accept",
+          "obtain"
         ],
         "vowel": "𐑦"
       },
@@ -2204,7 +2253,10 @@
           "offer",
           "gift",
           "donate",
-          "provide"
+          "provide",
+          "recommend",
+          "suggest",
+          "suggestion"
         ],
         "vowel": "𐑨"
       },
@@ -2271,7 +2323,6 @@
         "translations": [
           "steal",
           "theft",
-          "take",
           "rob",
           "swipe",
           "pilfer"
@@ -2281,14 +2332,18 @@
       {
         "id": "i:1277",
         "frequency": 2,
-        "definition": "Abandonment; severing a connection or leaving something behind.",
+        "definition": "Abandonment; severing a connection or leaving something behind; to release, let go, or give up.",
         "translations": [
           "abandon",
           "leave behind",
           "desert",
           "reject",
           "discard",
-          "forsake"
+          "forsake",
+          "release",
+          "let go",
+          "surrender",
+          "yield"
         ],
         "vowel": "𐑵"
       }
@@ -2321,7 +2376,8 @@
           "still",
           "nevertheless",
           "even so",
-          "but still"
+          "but still",
+          "even"
         ],
         "vowel": "𐑦"
       },
@@ -2366,7 +2422,9 @@
         "translations": [
           "because",
           "for",
-          "due to"
+          "due to",
+          "reason",
+          "cause"
         ],
         "vowel": "𐑲"
       },
@@ -2402,7 +2460,8 @@
         "translations": [
           "any one",
           "whichever",
-          "one of"
+          "one of",
+          "any"
         ],
         "vowel": "𐑫"
       },
@@ -2423,7 +2482,8 @@
         "translations": [
           "with",
           "together with",
-          "alongside"
+          "alongside",
+          "along"
         ],
         "vowel": "𐑪"
       },
@@ -2550,7 +2610,10 @@
           "category",
           "benchmark",
           "criterion",
-          "grade"
+          "grade",
+          "kind",
+          "type",
+          "sort"
         ],
         "vowel": "𐑲"
       },
@@ -2564,7 +2627,9 @@
           "sequence",
           "set",
           "order",
-          "arrangement"
+          "arrangement",
+          "line",
+          "queue"
         ],
         "vowel": "𐑪"
       },
@@ -2577,8 +2642,7 @@
           "group",
           "team",
           "institution",
-          "association",
-          "body"
+          "association"
         ],
         "vowel": "𐑰"
       },
@@ -2668,7 +2732,9 @@
           "might",
           "could",
           "perhaps",
-          "probability"
+          "probability",
+          "possible",
+          "probably"
         ],
         "vowel": "𐑱"
       },
@@ -2736,7 +2802,9 @@
           "separate",
           "unique",
           "other",
-          "apart"
+          "apart",
+          "special",
+          "difference"
         ],
         "vowel": "𐑪"
       },
@@ -2839,7 +2907,11 @@
           "true",
           "correct",
           "real",
-          "factual"
+          "factual",
+          "really",
+          "actually",
+          "in fact",
+          "honest"
         ],
         "vowel": "𐑩"
       },
@@ -2852,7 +2924,8 @@
           "exact",
           "accurate",
           "faithful",
-          "rigorous"
+          "rigorous",
+          "exactly"
         ],
         "vowel": "𐑦"
       },
@@ -2866,7 +2939,10 @@
           "reliable",
           "stable",
           "confident",
-          "definite"
+          "definite",
+          "of course",
+          "certainly",
+          "definitely"
         ],
         "vowel": "𐑨"
       }
@@ -2887,7 +2963,8 @@
           "extent",
           "magnitude",
           "level",
-          "how much"
+          "how much",
+          "size"
         ],
         "vowel": "𐑹"
       },
@@ -2901,7 +2978,10 @@
           "somewhat",
           "a little",
           "vague amount",
-          "roughly"
+          "roughly",
+          "bit",
+          "few",
+          "several"
         ],
         "vowel": "𐑹𐑛"
       },
@@ -3086,7 +3166,9 @@
           "stop",
           "conclude",
           "terminate",
-          "final"
+          "final",
+          "cancel",
+          "quit"
         ],
         "vowel": "𐑸𐑥"
       },
@@ -3114,7 +3196,9 @@
           "previous",
           "earlier",
           "preceding",
-          "former"
+          "former",
+          "already",
+          "early"
         ],
         "vowel": "𐑹𐑯"
       },
@@ -3128,7 +3212,8 @@
           "complete",
           "definitive",
           "ultimate",
-          "finished"
+          "finished",
+          "finally"
         ],
         "vowel": "𐑽𐑥"
       },
@@ -3189,7 +3274,8 @@
           "sudden",
           "rapid",
           "swift",
-          "abrupt"
+          "abrupt",
+          "hurry"
         ],
         "vowel": "𐑵"
       },
@@ -3220,7 +3306,8 @@
           "alter",
           "modify",
           "reshape",
-          "metamorphose"
+          "metamorphose",
+          "become"
         ],
         "vowel": "𐑧"
       },
@@ -3374,7 +3461,8 @@
           "last",
           "endure",
           "stay",
-          "continue"
+          "continue",
+          "wait"
         ],
         "vowel": "𐑴"
       },
@@ -3401,7 +3489,8 @@
           "situated",
           "located",
           "set",
-          "fixed"
+          "fixed",
+          "put"
         ],
         "vowel": "𐑷"
       },
@@ -3427,7 +3516,8 @@
           "belong",
           "part of",
           "member",
-          "included"
+          "included",
+          "include"
         ],
         "vowel": "𐑱"
       },
@@ -3488,7 +3578,9 @@
           "region",
           "territory",
           "boundary",
-          "space"
+          "space",
+          "country",
+          "nation"
         ],
         "vowel": "𐑲"
       },
@@ -3592,7 +3684,8 @@
           "heat",
           "burn",
           "light",
-          "energy"
+          "energy",
+          "hot"
         ],
         "vowel": "𐑩"
       },
@@ -3685,7 +3778,8 @@
           "gaseous",
           "vapor",
           "fumes",
-          "air"
+          "air",
+          "smoke"
         ],
         "vowel": "𐑵"
       },
@@ -3921,14 +4015,17 @@
       {
         "id": "i:0018",
         "frequency": 1077,
-        "definition": "Adequate and generally approved; meeting minimum expectations.",
+        "definition": "Good; acceptable, fine, or okay — the everyday positive judgement, the opposite of bad.",
         "translations": [
+          "good",
           "ok",
-          "acceptable",
           "fine",
+          "acceptable",
+          "alright",
           "good enough",
           "adequate",
-          "alright"
+          "well",
+          "enough"
         ],
         "vowel": "𐑩"
       },
@@ -3942,7 +4039,9 @@
           "agree",
           "approved",
           "positive",
-          "affirmative"
+          "affirmative",
+          "yeah",
+          "okay"
         ],
         "vowel": "𐑦"
       },
@@ -3956,7 +4055,10 @@
           "outstanding",
           "superb",
           "remarkable",
-          "impressive"
+          "impressive",
+          "wonderful",
+          "perfect",
+          "cool"
         ],
         "vowel": "𐑧"
       },
@@ -3996,7 +4098,8 @@
           "suitable",
           "right",
           "proper",
-          "relevant"
+          "relevant",
+          "fit"
         ],
         "vowel": "𐑲"
       },
@@ -4010,7 +4113,9 @@
           "unacceptable",
           "offensive",
           "poor",
-          "disagreeable"
+          "disagreeable",
+          "terrible",
+          "awful"
         ],
         "vowel": "𐑬"
       },
@@ -4038,7 +4143,9 @@
           "preferred",
           "elected",
           "pick",
-          "best"
+          "best",
+          "favorite",
+          "prefer"
         ],
         "vowel": "𐑴"
       },
@@ -4052,7 +4159,9 @@
           "significant",
           "esteemed",
           "worthy",
-          "honored"
+          "honored",
+          "serious",
+          "matter"
         ],
         "vowel": "𐑵"
       },
@@ -4066,7 +4175,8 @@
           "simple",
           "easy",
           "basic",
-          "soft"
+          "soft",
+          "convenient"
         ],
         "vowel": "𐑷"
       },
@@ -4098,7 +4208,9 @@
           "talk",
           "speech",
           "language",
-          "verbal"
+          "verbal",
+          "discuss",
+          "mention"
         ],
         "vowel": "𐑦"
       },
@@ -4125,7 +4237,8 @@
           "call out",
           "address",
           "hail",
-          "yo"
+          "yo",
+          "excuse me"
         ],
         "vowel": "𐑨"
       },
@@ -4139,7 +4252,8 @@
           "text",
           "document",
           "letter",
-          "script"
+          "script",
+          "book"
         ],
         "vowel": "𐑲"
       },
@@ -4195,7 +4309,9 @@
           "explain",
           "define",
           "elaborate",
-          "express"
+          "express",
+          "mean",
+          "meaning"
         ],
         "vowel": "𐑩"
       }
@@ -4311,7 +4427,8 @@
           "skill",
           "create",
           "artistic",
-          "make"
+          "make",
+          "build"
         ],
         "vowel": "𐑲"
       },
@@ -4374,7 +4491,8 @@
           "new",
           "experience",
           "perceive",
-          "encounter"
+          "encounter",
+          "find"
         ],
         "vowel": "𐑦"
       },
@@ -4387,7 +4505,9 @@
           "institution",
           "academy",
           "educational",
-          "campus"
+          "campus",
+          "class",
+          "lesson"
         ],
         "vowel": "𐑧"
       },
@@ -4401,7 +4521,9 @@
           "guide",
           "train",
           "educate",
-          "direct"
+          "direct",
+          "advice",
+          "advise"
         ],
         "vowel": "𐑨"
       },
@@ -4456,7 +4578,9 @@
           "study",
           "inquiry",
           "explore",
-          "examine"
+          "examine",
+          "check",
+          "inspect"
         ],
         "vowel": "𐑰"
       },
@@ -4655,7 +4779,8 @@
           "skin",
           "covering",
           "hide",
-          "epidermis"
+          "epidermis",
+          "cover"
         ],
         "vowel": "𐑴"
       },
@@ -4729,19 +4854,22 @@
           "heal",
           "therapy",
           "treatment",
-          "remedy"
+          "remedy",
+          "fix",
+          "repair"
         ],
         "vowel": "𐑨"
       },
       {
         "id": "i:0426",
         "frequency": 22,
-        "definition": "Relating to the body in accordance with medical principles.",
+        "definition": "The body and what relates to it — physical, bodily, or medical.",
         "translations": [
+          "body",
+          "physical",
+          "bodily",
           "medical",
           "clinical",
-          "bodily",
-          "physical",
           "anatomical"
         ],
         "vowel": "𐑱"
@@ -4797,7 +4925,9 @@
           "ease",
           "soothe",
           "alleviate",
-          "better"
+          "better",
+          "relax",
+          "comfortable"
         ],
         "vowel": "𐑴"
       }
@@ -4947,7 +5077,8 @@
           "channel",
           "vehicle",
           "means",
-          "medium"
+          "medium",
+          "bring"
         ],
         "vowel": "𐑩"
       },
@@ -5003,7 +5134,8 @@
           "grasp",
           "handle",
           "embrace",
-          "tangible"
+          "tangible",
+          "catch"
         ],
         "vowel": "𐑰"
       },
@@ -5017,7 +5149,8 @@
           "hold",
           "contain",
           "keep",
-          "preserve"
+          "preserve",
+          "save"
         ],
         "vowel": "𐑴"
       },
@@ -5045,7 +5178,8 @@
           "component",
           "element",
           "section",
-          "slot"
+          "slot",
+          "detail"
         ],
         "vowel": "𐑧"
       },
@@ -5073,7 +5207,8 @@
           "connect",
           "series",
           "sequence",
-          "bind"
+          "bind",
+          "contact"
         ],
         "vowel": "𐑱"
       }
@@ -5094,7 +5229,11 @@
           "observe",
           "sight",
           "visual",
-          "notice"
+          "notice",
+          "seem",
+          "appear",
+          "watch",
+          "view"
         ],
         "vowel": "𐑩"
       },
@@ -5122,7 +5261,8 @@
           "report",
           "convey",
           "share",
-          "communicate"
+          "communicate",
+          "message"
         ],
         "vowel": "𐑲"
       },
@@ -5646,7 +5786,8 @@
           "mass",
           "weight",
           "gram",
-          "kilogram"
+          "kilogram",
+          "heavy"
         ],
         "vowel": "𐑪"
       },
@@ -5703,7 +5844,8 @@
           "force",
           "push",
           "pull",
-          "newton"
+          "newton",
+          "hit"
         ],
         "vowel": "𐑨"
       },
@@ -5726,7 +5868,8 @@
           "angle",
           "degree",
           "rotation",
-          "radian"
+          "radian",
+          "turn"
         ],
         "vowel": "𐑲"
       },
@@ -5794,7 +5937,8 @@
           "large",
           "excellent",
           "outstanding",
-          "major"
+          "major",
+          "very"
         ],
         "vowel": "𐑦"
       },
@@ -5836,7 +5980,8 @@
           "outside",
           "exceed",
           "over",
-          "past"
+          "past",
+          "too"
         ],
         "vowel": "𐑩"
       },
@@ -5850,7 +5995,8 @@
           "maximum",
           "utmost",
           "outermost",
-          "edge"
+          "edge",
+          "most"
         ],
         "vowel": "𐑪"
       },
@@ -5864,7 +6010,8 @@
           "available",
           "accessible",
           "unrestricted",
-          "public"
+          "public",
+          "ready"
         ],
         "vowel": "𐑱"
       },
@@ -5976,7 +6123,8 @@
           "adjacent",
           "next to",
           "nearby",
-          "proximate"
+          "proximate",
+          "around"
         ],
         "vowel": "𐑦"
       },
@@ -6049,7 +6197,8 @@
           "X axis",
           "lateral",
           "left-right",
-          "width dimension"
+          "width dimension",
+          "side"
         ],
         "vowel": "𐑧"
       },
@@ -6172,7 +6321,8 @@
           "curve",
           "curved",
           "bent",
-          "arc"
+          "arc",
+          "round"
         ],
         "vowel": "𐑫"
       },
