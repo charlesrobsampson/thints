@@ -322,7 +322,7 @@ Numbers use base 10. Each digit 0–9 is its own root word, belonging to the sem
 
 | Digit | Word | Group |
 |-------|------|-------|
-| 0 | [𐑬𐑯𐑑](i:d0) | Existence, State & Absence |
+| 0 | [𐑨𐑯𐑑](i:0083) | Existence, State & Absence |
 | 1 | [𐑰𐑙](i:d1) | Person, Self & Reference |
 | 2 | [𐑫𐑯𐑡](i:d2) | Social Interaction |
 | 3 | [𐑪𐑒𐑕](i:d3) | Quantity & Degree |
@@ -348,9 +348,9 @@ Most digits are spoken **bare** (no prefix). You only mark specific boundary poi
 | Written | Number | Notes |
 |---------|--------|-------|
 | [𐑶𐑒𐑑𐑕](i:d5) | 5 | Single digit — no marker needed |
-| [𐑰𐑙](i:d1) 𐑤[𐑬𐑯𐑑](i:d0) | 10 | 𐑤 closes on the last digit |
-| [𐑰𐑙](i:d1) [𐑬𐑯𐑑](i:d0) 𐑤[𐑪𐑒𐑕](i:d3) | 103 | First two digits are bare |
-| [𐑰𐑙](i:d1) [𐑬𐑯𐑑](i:d0) [𐑬𐑯𐑑](i:d0) 𐑤[𐑬𐑯𐑑](i:d0) | 1000 | |
+| [𐑰𐑙](i:d1) 𐑤[𐑨𐑯𐑑](i:0083) | 10 | 𐑤 closes on the last digit |
+| [𐑰𐑙](i:d1) [𐑨𐑯𐑑](i:0083) 𐑤[𐑪𐑒𐑕](i:d3) | 103 | First two digits are bare |
+| [𐑰𐑙](i:d1) [𐑨𐑯𐑑](i:0083) [𐑨𐑯𐑑](i:0083) 𐑤[𐑨𐑯𐑑](i:0083) | 1000 | |
 
 ### Decimal examples
 
@@ -358,7 +358,7 @@ Most digits are spoken **bare** (no prefix). You only mark specific boundary poi
 |---------|--------|
 | 𐑘𐑤[𐑶𐑒𐑑𐑕](i:d5) | 0.5 |
 | [𐑰𐑙](i:d1) 𐑘𐑤[𐑶𐑒𐑑𐑕](i:d5) | 1.5 |
-| [𐑰𐑙](i:d1) [𐑬𐑯𐑑](i:d0) [𐑪𐑒𐑕](i:d3) 𐑘[𐑫𐑯𐑡](i:d2) [𐑫𐑯𐑡](i:d2) 𐑤[𐑶𐑒𐑑𐑕](i:d5) | 103.225 |
+| [𐑰𐑙](i:d1) [𐑨𐑯𐑑](i:0083) [𐑪𐑒𐑕](i:d3) 𐑘[𐑫𐑯𐑡](i:d2) [𐑫𐑯𐑡](i:d2) 𐑤[𐑶𐑒𐑑𐑕](i:d5) | 103.225 |
 
 ### Scale with [𐑶](sv:𐑶) and [𐑬](sv:𐑬)
 

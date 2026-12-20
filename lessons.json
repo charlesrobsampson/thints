@@ -4003,7 +4003,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}",
+              "shavian": "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
               "gloss": "20°C",
               "breakdown": [
                 {
@@ -4027,7 +4027,7 @@
                   "meaning": "end"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0"
                 }
@@ -4105,13 +4105,13 @@
           "type": "multipleChoice",
           "prompt": "How do you say '20°C'?",
           "options": [
-            "{{dict:i:1913.word}} {{dict:i:d2.word}} {{dict:i:d0.word}}",
-            "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}",
-            "{{dict:i:d2.word}} {{dict:i:d0.word}} {{dict:i:1913.word}}",
-            "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}{{dict:i:d0.word}}"
+            "{{dict:i:1913.word}} {{dict:i:d2.word}} {{dict:i:0083.word}}",
+            "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
+            "{{dict:i:d2.word}} {{dict:i:0083.word}} {{dict:i:1913.word}}",
+            "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}{{dict:i:0083.word}}"
           ],
           "correctIndex": 1,
-          "explanation": "Temperature word + digits with end markers. 20 = two digits: {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}} (each marked in a multi-digit sequence)."
+          "explanation": "Temperature word + digits with end markers. 20 = two digits: {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} (each marked in a multi-digit sequence)."
         }
       ]
     },
@@ -4443,7 +4443,7 @@
       "xp": 120,
       "badge": null,
       "wordIds": [
-        "i:d0",
+        "i:0083",
         "i:d1",
         "i:d2",
         "i:d3",
@@ -4458,7 +4458,7 @@
         {
           "id": "g-digits",
           "title": "The ten digit words",
-          "body": "Each digit 0–9 is its own root word from the regular vocabulary, chosen because its meaning resonates with the number's character. Like all roots, digits are POS-neutral — they can be nouns, verbs, or modifiers.\n\n0 = {{dict:i:d0.word}} · 1 = {{dict:i:d1.word}} · 2 = {{dict:i:d2.word}} · 3 = {{dict:i:d3.word}} · 4 = {{dict:i:d4.word}}\n5 = {{dict:i:d5.word}} · 6 = {{dict:i:d6.word}} · 7 = {{dict:i:d7.word}} · 8 = {{dict:i:d8.word}} · 9 = {{dict:i:d9.word}}\n\nIn numeric expressions digits are spoken bare — no prefix. You only mark specific boundary points.",
+          "body": "Each digit 0–9 is its own root word from the regular vocabulary, chosen because its meaning resonates with the number's character. Like all roots, digits are POS-neutral — they can be nouns, verbs, or modifiers.\n\n0 = {{dict:i:0083.word}} · 1 = {{dict:i:d1.word}} · 2 = {{dict:i:d2.word}} · 3 = {{dict:i:d3.word}} · 4 = {{dict:i:d4.word}}\n5 = {{dict:i:d5.word}} · 6 = {{dict:i:d6.word}} · 7 = {{dict:i:d7.word}} · 8 = {{dict:i:d8.word}} · 9 = {{dict:i:d9.word}}\n\nIn numeric expressions digits are spoken bare — no prefix. You only mark specific boundary points.",
           "examples": [
             {
               "shavian": "{{dict:i:d5.word}}",
@@ -4472,7 +4472,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}",
+              "shavian": "{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
               "gloss": "10",
               "breakdown": [
                 {
@@ -4486,14 +4486,14 @@
                   "meaning": "end of integer"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "zero — last digit"
                 }
               ]
             },
             {
-              "shavian": "{{dict:i:d1.word}} {{dict:i:d0.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
+              "shavian": "{{dict:i:d1.word}} {{dict:i:0083.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
               "gloss": "103",
               "breakdown": [
                 {
@@ -4502,7 +4502,7 @@
                   "meaning": "one (bare)"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "zero (bare)"
                 },
@@ -4548,7 +4548,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:d1.word}} {{dict:i:d0.word}} {{dict:i:d3.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d2.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "shavian": "{{dict:i:d1.word}} {{dict:i:0083.word}} {{dict:i:d3.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d2.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
               "gloss": "103.225",
               "breakdown": [
                 {
@@ -4557,7 +4557,7 @@
                   "meaning": "1"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0"
                 },
@@ -4705,7 +4705,7 @@
         {
           "id": "g-quantity",
           "title": "Numbers with {{prefix:quantity-base-symbol}}",
-          "body": "To express a count of something, put {{prefix:quantity-base-symbol}} on the leading digit (or on 0 for decimals). The noun follows directly.\n\n{{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}} {{dict:i:0356.word}} = 3 dogs\n{{prefix:quantity-base-symbol}}{{dict:i:d0.word}} {{prefix:number-decimal-start-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}} {{dict:i:0356.word}} = 0.5 of a dog",
+          "body": "To express a count of something, put {{prefix:quantity-base-symbol}} on the leading digit (or on 0 for decimals). The noun follows directly.\n\n{{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}} {{dict:i:0356.word}} = 3 dogs\n{{prefix:quantity-base-symbol}}{{dict:i:0083.word}} {{prefix:number-decimal-start-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}} {{dict:i:0356.word}} = 0.5 of a dog",
           "examples": [
             {
               "shavian": "{{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d7.word}} {{dict:i:0356.word}}",
@@ -4743,13 +4743,13 @@
           "type": "multipleChoice",
           "prompt": "How do you write the number 10?",
           "options": [
-            "{{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} {{dict:i:d0.word}}",
-            "{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}",
-            "{{dict:i:d1.word}} {{dict:i:d0.word}}",
-            "{{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}"
+            "{{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} {{dict:i:0083.word}}",
+            "{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
+            "{{dict:i:d1.word}} {{dict:i:0083.word}}",
+            "{{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}"
           ],
           "correctIndex": 1,
-          "explanation": "The end marker {{prefix:number-integer-end-base-symbol}} goes on the last digit only. So 10 = {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}."
+          "explanation": "The end marker {{prefix:number-integer-end-base-symbol}} goes on the last digit only. So 10 = {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}."
         },
         {
           "id": "ln-p2",
@@ -4783,7 +4783,7 @@
           "prompt": "Match each digit to its value",
           "pairs": [
             {
-              "shavian": "{{dict:i:d0.word}}",
+              "shavian": "{{dict:i:0083.word}}",
               "english": "0 — zero"
             },
             {
@@ -4805,10 +4805,10 @@
           "type": "multipleChoice",
           "prompt": "How do you say 0.5?",
           "options": [
-            "{{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
-            "{{dict:i:d0.word}} {{dict:i:d5.word}}",
+            "{{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
+            "{{dict:i:0083.word}} {{dict:i:d5.word}}",
             "{{prefix:number-decimal-start-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
-            "{{dict:i:d5.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d0.word}}"
+            "{{dict:i:d5.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:0083.word}}"
           ],
           "correctIndex": 2,
           "explanation": "For 0.5 there is no integer part — go straight to decimal: {{prefix:number-decimal-start-base-symbol}} opens the decimal and {{prefix:number-integer-end-base-symbol}} closes on the last digit."
@@ -4859,7 +4859,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d9.word}}",
+              "shavian": "{{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d9.word}}",
               "gloss": "navy — hue 6, very dark, pure",
               "breakdown": [
                 {
@@ -4883,7 +4883,7 @@
                   "meaning": "digit end"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0 — very dark"
                 },
@@ -4900,7 +4900,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:0279.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d7.word}}",
+              "shavian": "{{dict:i:0279.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d7.word}}",
               "gloss": "brown — orange hue (1), very dark (0), moderate saturation (7)",
               "breakdown": [
                 {
@@ -4919,7 +4919,7 @@
                   "meaning": "digit end"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0 — very dark"
                 },
@@ -4978,7 +4978,7 @@
           "body": "For true grays (no hue), use {{dict:i:0593.word}} (gray/grayscale/black) with a 0–9 value:\n0 = black · 5 = mid gray · 9 = white\n\nThis avoids the hue+lightness+saturation system entirely when you just need a neutral tone.",
           "examples": [
             {
-              "shavian": "{{dict:i:0593.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}",
+              "shavian": "{{dict:i:0593.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
               "gloss": "black",
               "breakdown": [
                 {
@@ -4992,7 +4992,7 @@
                   "meaning": "end"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0 — black"
                 }
@@ -5027,7 +5027,7 @@
         {
           "id": "lc-p1",
           "type": "multipleChoice",
-          "prompt": "What does {{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}} express?",
+          "prompt": "What does {{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} express?",
           "options": [
             "Orange",
             "Red",
@@ -5151,7 +5151,7 @@
           "body": "For absolute compass directions (not relative to you), use the cardinal root {{dict:i:1312.word}} followed by a number:\n\n0 = North · 1 = East · 2 = South · 3 = West\n\nDecimals give in-between directions: 0.5 = northeast · 1.5 = southeast · 2.5 = southwest · 3.5 = northwest",
           "examples": [
             {
-              "shavian": "{{dict:i:1312.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}}",
+              "shavian": "{{dict:i:1312.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
               "gloss": "North",
               "breakdown": [
                 {
@@ -5165,7 +5165,7 @@
                   "meaning": "end"
                 },
                 {
-                  "part": "{{dict:i:d0.word}}",
+                  "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0 — north"
                 }
@@ -5235,7 +5235,7 @@
           "options": [
             "{{dict:i:1312.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
             "{{dict:i:1312.word}} {{dict:i:d3.word}} {{prefix:number-integer-end-decimal-follows-symbol}}{{dict:i:d5.word}}",
-            "{{dict:i:1312.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d0.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
+            "{{dict:i:1312.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
             "{{dict:i:1438.word}} {{dict:i:1312.word}}"
           ],
           "correctIndex": 1,

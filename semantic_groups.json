@@ -3424,7 +3424,7 @@
   },
   "existence_absence": {
     "label": "Existence, State & Absence",
-    "count": 12,
+    "count": 11,
     "ideas": [
       {
         "id": "i:0001",
@@ -3577,19 +3577,6 @@
           "was"
         ],
         "vowel": "𐑲"
-      },
-      {
-        "id": "i:d0",
-        "frequency": 0,
-        "definition": "The digit zero; the numeric value 0. Used in counting, scales, and numeric expressions.",
-        "translations": [
-          "0",
-          "zero",
-          "null",
-          "none",
-          "off"
-        ],
-        "vowel": "𐑬"
       }
     ],
     "sound": "𐑯𐑑"
