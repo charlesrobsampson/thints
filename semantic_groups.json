@@ -217,14 +217,14 @@
       {
         "id": "i:1547",
         "frequency": 1,
-        "definition": "Obscurity; reduced clarity or visibility; concealment; the quality of being hidden or unclear.",
+        "definition": "Hiding and secrecy; keeping something out of sight or out of knowledge — to hide or conceal, a secret, hidden.",
         "translations": [
-          "obscure",
+          "hide",
+          "conceal",
+          "secret",
           "hidden",
-          "unclear",
-          "vague",
           "concealed",
-          "murky"
+          "obscure"
         ],
         "vowel": "𐑴"
       }
@@ -715,14 +715,18 @@
       {
         "id": "i:0368",
         "frequency": 26,
-        "definition": "A young or immature person; a child or youth who is a descendant.",
+        "definition": "A young or immature person; a child or youth who is a descendant. Also the young of an animal — cub, pup, foal.",
         "translations": [
           "child",
           "kid",
           "youth",
           "young",
           "offspring",
-          "juvenile"
+          "juvenile",
+          "baby animal",
+          "cub",
+          "pup",
+          "foal"
         ],
         "vowel": "𐑹𐑒"
       },
@@ -1028,7 +1032,7 @@
       {
         "id": "i:0321",
         "frequency": 31,
-        "definition": "Power and strength; the capacity to act, influence, or control.",
+        "definition": "Power and strength; the capacity to act, influence, or control. Negated modifier (𐑖𐑮): weak, feeble, fragile.",
         "translations": [
           "power",
           "strength",
@@ -1058,7 +1062,7 @@
       {
         "id": "i:0692",
         "frequency": 8,
-        "definition": "Supreme authorization; the ultimate endorsement or approval.",
+        "definition": "Supreme authorization; the ultimate endorsement or approval. Negated (𐑕): to forbid, ban, prohibit.",
         "translations": [
           "authority",
           "permission",
@@ -1101,22 +1105,8 @@
   },
   "law_justice": {
     "label": "Law & Justice",
-    "count": 9,
+    "count": 8,
     "ideas": [
-      {
-        "id": "i:0309",
-        "frequency": 34,
-        "definition": "Prohibited; contrary to established rules or standards.",
-        "translations": [
-          "illegal",
-          "forbidden",
-          "prohibited",
-          "unlawful",
-          "banned",
-          "foul"
-        ],
-        "vowel": "𐑩"
-      },
       {
         "id": "i:0358",
         "frequency": 27,
@@ -1217,7 +1207,7 @@
       {
         "id": "i:1603",
         "frequency": 1,
-        "definition": "The collective body of rules and authorities governing conduct in a community.",
+        "definition": "The collective body of rules and authorities governing conduct in a community. Negated modifier (𐑖𐑮): illegal, unlawful. Forbidding is negated permission (i:0692).",
         "translations": [
           "law",
           "legal system",
@@ -1564,7 +1554,7 @@
   },
   "motion_movement": {
     "label": "Motion & Movement",
-    "count": 9,
+    "count": 7,
     "ideas": [
       {
         "id": "i:0109",
@@ -1637,20 +1627,6 @@
         "vowel": "𐑱"
       },
       {
-        "id": "i:0693",
-        "frequency": 8,
-        "definition": "Departure; leaving a place or condition.",
-        "translations": [
-          "leave",
-          "depart",
-          "go away",
-          "exit",
-          "set off",
-          "departure"
-        ],
-        "vowel": "𐑲"
-      },
-      {
         "id": "i:0821",
         "frequency": 6,
         "definition": "Moving through water; swimming.",
@@ -1662,21 +1638,6 @@
           "stroke"
         ],
         "vowel": "𐑪"
-      },
-      {
-        "id": "i:0848",
-        "frequency": 6,
-        "definition": "Approaching a target; reducing the distance to a destination.",
-        "translations": [
-          "approach",
-          "near",
-          "close in",
-          "arrive",
-          "reach",
-          "come",
-          "visit"
-        ],
-        "vowel": "𐑰"
       },
       {
         "id": "i:1617",
@@ -1841,7 +1802,9 @@
           "failure",
           "defeat",
           "deprivation",
-          "miss"
+          "miss",
+          "missing",
+          "deprived"
         ],
         "vowel": "𐑱"
       }
@@ -2197,7 +2160,7 @@
   },
   "give_take": {
     "label": "Giving & Taking",
-    "count": 10,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0176",
@@ -2219,7 +2182,7 @@
       {
         "id": "i:0178",
         "frequency": 85,
-        "definition": "To take, get, or receive; bringing something to oneself — the counterpart of give.",
+        "definition": "To take, get, or receive; bringing something to oneself — the counterpart of give. Negated (𐑕): to refuse, reject, decline.",
         "translations": [
           "take",
           "get",
@@ -2228,20 +2191,6 @@
           "obtain"
         ],
         "vowel": "𐑦"
-      },
-      {
-        "id": "i:0237",
-        "frequency": 54,
-        "definition": "The absence of something needed or desired; lack.",
-        "translations": [
-          "lack",
-          "without",
-          "absence",
-          "missing",
-          "deprived",
-          "devoid"
-        ],
-        "vowel": "𐑧"
       },
       {
         "id": "i:0261",
@@ -2298,23 +2247,10 @@
           "assign",
           "share out",
           "divide",
-          "portion"
+          "portion",
+          "spread"
         ],
         "vowel": "𐑪"
-      },
-      {
-        "id": "i:0648",
-        "frequency": 9,
-        "definition": "Denial or rejection; refusing or declining.",
-        "translations": [
-          "refuse",
-          "reject",
-          "deny",
-          "decline",
-          "say no",
-          "turn down"
-        ],
-        "vowel": "𐑰"
       },
       {
         "id": "i:0815",
@@ -2352,7 +2288,7 @@
   },
   "logic_connectives": {
     "label": "Logic & Connectives",
-    "count": 14,
+    "count": 13,
     "ideas": [
       {
         "id": "i:0005",
@@ -2391,18 +2327,6 @@
           "negate"
         ],
         "vowel": "𐑧"
-      },
-      {
-        "id": "i:0020",
-        "frequency": 1013,
-        "definition": "A condition or requirement that must be met for a result to occur.",
-        "translations": [
-          "must",
-          "need",
-          "necessary",
-          "prerequisite"
-        ],
-        "vowel": "𐑨"
       },
       {
         "id": "i:0062",
@@ -2478,7 +2402,7 @@
       {
         "id": "i:1919",
         "frequency": 0,
-        "definition": "In the company of; accompanied by; having.",
+        "definition": "In the company of; accompanied by; having. Negated (𐑖𐑮 modifier, 𐑕 verb): without, lacking.",
         "translations": [
           "with",
           "together with",
@@ -2827,7 +2751,7 @@
   },
   "truth_certainty": {
     "label": "Truth & Certainty",
-    "count": 8,
+    "count": 7,
     "ideas": [
       {
         "id": "i:0150",
@@ -2860,7 +2784,7 @@
       {
         "id": "i:0343",
         "frequency": 29,
-        "definition": "Clearly evident and precisely defined; leaving no doubt.",
+        "definition": "Clearly evident and precisely defined; leaving no doubt. Negated modifier (𐑖𐑮): unclear, vague, murky.",
         "translations": [
           "clear",
           "obvious",
@@ -2870,20 +2794,6 @@
           "definite"
         ],
         "vowel": "𐑲"
-      },
-      {
-        "id": "i:0432",
-        "frequency": 21,
-        "definition": "A false statement; deception or lying.",
-        "translations": [
-          "lie",
-          "false",
-          "deceive",
-          "untruth",
-          "deception",
-          "dishonest"
-        ],
-        "vowel": "𐑪"
       },
       {
         "id": "i:0877",
@@ -2902,7 +2812,7 @@
       {
         "id": "i:0036",
         "frequency": 585,
-        "definition": "Completely accurate and true; an exact reflection of reality.",
+        "definition": "Completely accurate and true; an exact reflection of reality. Negated modifier (𐑖𐑮): false, untrue; saying something 𐑖𐑮 true is a lie.",
         "translations": [
           "true",
           "correct",
@@ -3049,20 +2959,30 @@
       {
         "id": "i:0338",
         "frequency": 29,
-        "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle.",
+        "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle. With a whole number: the hour of the day (0–23). With a decimal: the point in daylight (𐑘0 dawn, 𐑘5 noon, 𐑘9 dusk).",
         "translations": [
           "day",
-          "daytime"
+          "daytime",
+          "dawn",
+          "dusk",
+          "twilight",
+          "sunrise",
+          "sunset",
+          "daily",
+          "everyday",
+          "noon",
+          "midday"
         ],
         "vowel": "𐑱"
       },
       {
         "id": "i:0325",
         "frequency": 31,
-        "definition": "The period of darkness from sunset to sunrise.",
+        "definition": "The period of darkness from sunset to sunrise. With a decimal: the point in the night (𐑘0 just after sunset, 𐑘5 midnight, 𐑘9 just before dawn).",
         "translations": [
           "night",
-          "nighttime"
+          "nighttime",
+          "midnight"
         ],
         "vowel": "𐑨"
       },
@@ -3110,27 +3030,29 @@
       {
         "id": "i:1855",
         "frequency": 1,
-        "definition": "A period of seven consecutive days.",
+        "definition": "A period of seven consecutive days. With a number: the day of the week (1 Sunday … 7 Saturday).",
         "translations": [
           "week",
-          "weekly"
+          "weekly",
+          "weekday"
         ],
         "vowel": "𐑰"
       },
       {
         "id": "i:1907",
         "frequency": 0,
-        "definition": "A unit of time approximately one-twelfth of a year; roughly 30 days.",
+        "definition": "A unit of time approximately one-twelfth of a year; roughly 30 days. With a number: the day of the month (1–31).",
         "translations": [
           "month",
-          "monthly"
+          "monthly",
+          "date"
         ],
         "vowel": "𐑵"
       },
       {
         "id": "i:1431",
         "frequency": 1,
-        "definition": "A complete cycle of approximately 365 days.",
+        "definition": "A complete cycle of approximately 365 days. With a number 1–12: the month of the year (1 January … 12 December); a larger number names a calendar year.",
         "translations": [
           "year",
           "annual"
@@ -3663,7 +3585,8 @@
           "entrance",
           "opening",
           "portal",
-          "access"
+          "access",
+          "exit"
         ],
         "vowel": "𐑱"
       }
@@ -3851,7 +3774,7 @@
   },
   "living_things": {
     "label": "Living Things",
-    "count": 12,
+    "count": 11,
     "ideas": [
       {
         "id": "i:0356",
@@ -3878,20 +3801,6 @@
           "pet"
         ],
         "vowel": "𐑪"
-      },
-      {
-        "id": "i:0828",
-        "frequency": 6,
-        "definition": "A young animal before reaching full maturity.",
-        "translations": [
-          "young",
-          "juvenile",
-          "baby animal",
-          "cub",
-          "pup",
-          "foal"
-        ],
-        "vowel": "𐑰"
       },
       {
         "id": "i:1158",
@@ -4136,16 +4045,15 @@
       {
         "id": "i:0276",
         "frequency": 42,
-        "definition": "The status of being selected as the best; chosen.",
+        "definition": "The best or most preferred; a favorite. As verb: to prefer.",
         "translations": [
-          "chosen",
-          "selected",
-          "preferred",
-          "elected",
-          "pick",
           "best",
           "favorite",
-          "prefer"
+          "preferred",
+          "prefer",
+          "chosen",
+          "selected",
+          "elected"
         ],
         "vowel": "𐑴"
       },
@@ -4161,7 +4069,9 @@
           "worthy",
           "honored",
           "serious",
-          "matter"
+          "matter",
+          "necessary",
+          "essential"
         ],
         "vowel": "𐑵"
       },
@@ -5424,7 +5334,7 @@
   },
   "time_complex": {
     "label": "Time — Abstract & Sequence",
-    "count": 11,
+    "count": 9,
     "ideas": [
       {
         "id": "i:0006",
@@ -5550,30 +5460,6 @@
           "slow"
         ],
         "vowel": "𐑴"
-      },
-      {
-        "id": "i:1398",
-        "frequency": 2,
-        "definition": "The transitional period between day and night; dawn or dusk.",
-        "translations": [
-          "dawn",
-          "dusk",
-          "twilight",
-          "sunrise",
-          "sunset"
-        ],
-        "vowel": "𐑵"
-      },
-      {
-        "id": "i:1370",
-        "frequency": 2,
-        "definition": "Occurring or repeating each day; daily.",
-        "translations": [
-          "daily",
-          "each day",
-          "everyday"
-        ],
-        "vowel": "𐑷"
       }
     ],
     "sound": "𐑯𐑛"
@@ -5768,13 +5654,17 @@
       {
         "id": "i:0812",
         "frequency": 6,
-        "definition": "Extent in one dimension. Base unit: meter.",
+        "definition": "Extent in one dimension. Base unit: meter. With 𐑶: long, wide, broad; with 𐑬: short, narrow.",
         "translations": [
           "length",
           "distance",
           "height",
           "width",
-          "meter"
+          "meter",
+          "wide",
+          "broad",
+          "expansive",
+          "spanning"
         ],
         "vowel": "𐑴"
       },
@@ -5902,7 +5792,7 @@
   },
   "positive_expansive": {
     "label": "Positive & Expansive",
-    "count": 10,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0299",
@@ -5943,19 +5833,6 @@
         "vowel": "𐑦"
       },
       {
-        "id": "i:0115",
-        "frequency": 150,
-        "definition": "An additional or surplus element; more than before.",
-        "translations": [
-          "more",
-          "extra",
-          "additional",
-          "surplus",
-          "added"
-        ],
-        "vowel": "𐑨"
-      },
-      {
         "id": "i:0074",
         "frequency": 266,
         "definition": "All; the whole or total of something — every member, every part, the complete sum.",
@@ -5988,14 +5865,12 @@
       {
         "id": "i:0346",
         "frequency": 29,
-        "definition": "At the greatest distance from center; extreme.",
+        "definition": "Far; at a great distance or the outer extent — distant, remote, outermost. As modifier also: most.",
         "translations": [
-          "extreme",
           "far",
-          "maximum",
-          "utmost",
+          "distant",
+          "remote",
           "outermost",
-          "edge",
           "most"
         ],
         "vowel": "𐑪"
@@ -6016,20 +5891,6 @@
         "vowel": "𐑱"
       },
       {
-        "id": "i:0687",
-        "frequency": 8,
-        "definition": "A broad expanse; wide coverage of space.",
-        "translations": [
-          "wide",
-          "broad",
-          "large",
-          "expansive",
-          "spanning",
-          "spread"
-        ],
-        "vowel": "𐑰"
-      },
-      {
         "id": "i:d9",
         "frequency": 0,
         "definition": "The digit nine; the numeric value 9. Also the maximum on any 0–9 scale.",
@@ -6046,7 +5907,7 @@
   },
   "negative_contractive": {
     "label": "Negative & Contractive",
-    "count": 10,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0186",
@@ -6100,23 +5961,9 @@
         "vowel": "𐑵"
       },
       {
-        "id": "i:0361",
-        "frequency": 27,
-        "definition": "Lacking firmness or support; weak or flaccid.",
-        "translations": [
-          "weak",
-          "soft",
-          "flaccid",
-          "limp",
-          "feeble",
-          "fragile"
-        ],
-        "vowel": "𐑴"
-      },
-      {
         "id": "i:0032",
         "frequency": 642,
-        "definition": "Near or adjacent; close in space, time, or relation.",
+        "definition": "Near or adjacent; close in space, time, or relation. With 𐑶: closer, nearer.",
         "translations": [
           "near",
           "close",
@@ -6124,21 +5971,10 @@
           "next to",
           "nearby",
           "proximate",
-          "around"
+          "around",
+          "close in"
         ],
         "vowel": "𐑦"
-      },
-      {
-        "id": "i:0097",
-        "frequency": 178,
-        "definition": "Less far; at a smaller distance from a reference point.",
-        "translations": [
-          "closer",
-          "nearer",
-          "less far",
-          "shorter distance"
-        ],
-        "vowel": "𐑨"
       },
       {
         "id": "i:0121",
@@ -6404,7 +6240,15 @@
         "id": "sv:𐑧",
         "symbol": "𐑧",
         "frequency": 0,
-        "definition": "And / add / join — additive; connects elements, joins sets, performs addition. As verb: to add, combine, or join. As noun: addition, union. As modifier: additive."
+        "definition": "And / add / join — additive; connects elements, joins sets, performs addition. As verb: to add, combine, or join. As noun: addition, union. As modifier: additive.",
+        "translations": [
+          "and",
+          "plus",
+          "also",
+          "addition",
+          "additional",
+          "added"
+        ]
       },
       {
         "id": "sv:𐑲",
@@ -6416,19 +6260,47 @@
         "id": "sv:𐑨",
         "symbol": "𐑨",
         "frequency": 0,
-        "definition": "Or / choose / option — disjunctive; introduces alternatives. As verb: to choose, alternate. As noun: option, alternative. As modifier: optional, alternative."
+        "definition": "Or / choose / option — disjunctive; introduces alternatives. As verb: to choose, alternate. As noun: option, alternative. As modifier: optional, alternative.",
+        "translations": [
+          "or",
+          "either",
+          "option",
+          "choose",
+          "pick"
+        ]
       },
       {
         "id": "sv:𐑩",
         "symbol": "𐑩",
         "frequency": 0,
-        "definition": "To / at / toward — directional; marks destination or location. As verb: to go toward, to arrive. As noun: destination, goal. As modifier: directed toward."
+        "definition": "To / at / toward — directional; marks destination or location. As verb: to go toward, to arrive. As noun: destination, goal. As modifier: directed toward.",
+        "translations": [
+          "to",
+          "toward",
+          "at",
+          "destination",
+          "come",
+          "arrive",
+          "approach",
+          "reach",
+          "visit"
+        ]
       },
       {
         "id": "sv:𐑪",
         "symbol": "𐑪",
         "frequency": 0,
-        "definition": "From / origin / source — ablative; marks starting point or origin. As verb: to originate, to depart. As noun: source, origin. As modifier: original, derived from."
+        "definition": "From / origin / source — ablative; marks starting point or origin. As verb: to originate, to depart. As noun: source, origin. As modifier: original, derived from.",
+        "translations": [
+          "from",
+          "origin",
+          "source",
+          "since",
+          "leave",
+          "depart",
+          "go away",
+          "set off"
+        ]
       },
       {
         "id": "sv:𐑫",
@@ -6454,7 +6326,16 @@
         "id": "sv:𐑶",
         "symbol": "𐑶",
         "frequency": 0,
-        "definition": "Up / raise / increase — upward; marks +Z direction, multiplication by 10 per step, or increase. As verb: to raise, increase, shift up. As noun: rise, increase. As modifier: upward, more."
+        "definition": "Up / raise / increase — upward; marks +Z direction, multiplication by 10 per step, or increase. As verb: to raise, increase, shift up. As noun: rise, increase. As modifier: upward, more.",
+        "translations": [
+          "up",
+          "raise",
+          "increase",
+          "×10",
+          "more",
+          "extra",
+          "surplus"
+        ]
       },
       {
         "id": "sv:𐑬",
@@ -6466,7 +6347,15 @@
         "id": "sv:𐑦",
         "symbol": "𐑦",
         "frequency": 0,
-        "definition": "If / condition / require — conditional; introduces conditional clauses. As verb: to condition, to require. As noun: condition, requirement. As modifier: conditional, contingent."
+        "definition": "If / condition / require — conditional; introduces conditional clauses. As verb: to condition, to require. As noun: condition, requirement. As modifier: conditional, contingent.",
+        "translations": [
+          "if",
+          "condition",
+          "require",
+          "when",
+          "need",
+          "prerequisite"
+        ]
       }
     ],
     "sound": null,

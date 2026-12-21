@@ -470,7 +470,7 @@
     {
       "id": "ch-time",
       "title": "Time",
-      "summary": "Time units, numbered days and months, time of day, and life stage.",
+      "summary": "Time units, numbered days, months and dates, time of day, and life stage.",
       "sections": [
         {
           "id": "time-units",
@@ -479,17 +479,27 @@
         },
         {
           "id": "time-days-months",
-          "title": "Days and months",
-          "body": "Days and months are numbered, not named.\n\n**Days:** {{dict:i:0338.word}}[1–7] where 1=Sunday, 2=Monday, 3=Tuesday, 4=Wednesday, 5=Thursday, 6=Friday, 7=Saturday\n\n**Months:** {{dict:i:1907.word}}[1–12] where 1=January, 2=February ... 12=December",
+          "title": "Days, months and dates",
+          "body": "There are no named days or months. A number after a cycle word gives a position inside that cycle:\n\n{{dict:i:1855.word}}[1–7] = day of the week: 1 = Sunday, 2 = Monday, ... 7 = Saturday\n{{dict:i:1431.word}}[1–12] = month of the year: 1 = January, 2 = February, ... 12 = December\n{{dict:i:1907.word}}[1–31] = day of the month\n{{dict:i:0338.word}}[0–23] = hour of the day\n\nThe number follows the cycle word with the end marker on the last digit. A full date runs from the largest cycle down: {{dict:i:1431.word}} 12 · {{dict:i:1907.word}} 21 = December 21st. A larger number after {{dict:i:1431.word}} names a calendar year: {{dict:i:1431.word}} 2026.\n\nCounting is separate: {{prefix:quantity-base-symbol}}3 {{dict:i:1907.word}} = 3 months.",
           "examples": [
             {
-              "shavian": "{{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}",
-              "gloss": "Monday (day 2)",
+              "shavian": "{{dict:i:1855.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}",
+              "gloss": "Monday (day 2 of the week)",
               "breakdown": []
             },
             {
-              "shavian": "{{dict:i:1907.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}}",
-              "gloss": "January (month 1)",
+              "shavian": "{{dict:i:1431.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}}",
+              "gloss": "January (month 1 of the year)",
+              "breakdown": []
+            },
+            {
+              "shavian": "{{dict:i:1431.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{dict:i:1907.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}}",
+              "gloss": "December 21st",
+              "breakdown": []
+            },
+            {
+              "shavian": "{{dict:i:0338.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "gloss": "3 pm (hour 15)",
               "breakdown": []
             }
           ]
@@ -497,15 +507,15 @@
         {
           "id": "time-of-day",
           "title": "Time of day",
-          "body": "Time of day uses a 0–9 scale appended to the day ({{dict:i:0338.word}}) or night ({{dict:i:0325.word}}) root:\n\n{{dict:i:0338.word}}0 = dawn · {{dict:i:0338.word}}5 = noon · {{dict:i:0338.word}}9 = dusk\n{{dict:i:0325.word}}0 = just after sunset · {{dict:i:0325.word}}5 = midnight · {{dict:i:0325.word}}9 = just before dawn",
+          "body": "For a point in daylight or darkness, put a decimal after the day or night word. Whole numbers on {{dict:i:0338.word}} are clock hours, so the decimal keeps the two apart:\n\n{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}0 = dawn/sunrise · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}5 = noon · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}9 = dusk\n{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}0 = just after sunset · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}5 = midnight · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}9 = just before dawn\n\nMore digits give finer points: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 {{prefix:number-integer-end-base-symbol}}5 = mid-morning.",
           "examples": [
             {
-              "shavian": "{{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "shavian": "{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
               "gloss": "noon",
               "breakdown": []
             },
             {
-              "shavian": "{{dict:i:0325.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "shavian": "{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
               "gloss": "midnight",
               "breakdown": []
             }

@@ -1343,7 +1343,6 @@
         "i:0005",
         "i:0011",
         "i:0013",
-        "i:0020",
         "i:0062",
         "i:0111",
         "i:0168"
@@ -1355,8 +1354,8 @@
           "body": "The {{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}} suffix family covers logical connectives — the words that link ideas. You already know {{dict:i:0013.word}} (not) from L6. This family includes of/between, yet/still, condition, because, and then.\n\nThese words often appear without prefixes, serving as sentence-level connectors.",
           "examples": [
             {
-              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0020.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}",
-              "gloss": "I must know this",
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0062.word}}",
+              "gloss": "I know nothing",
               "breakdown": [
                 {
                   "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
@@ -1369,14 +1368,9 @@
                   "meaning": "know (present)"
                 },
                 {
-                  "part": "{{dict:i:0020.word}}",
-                  "role": "word",
-                  "meaning": "must / need"
-                },
-                {
-                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}",
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0062.word}}",
                   "role": "object",
-                  "meaning": "this (object)"
+                  "meaning": "nothing (object)"
                 }
               ]
             }
@@ -1403,8 +1397,8 @@
               "english": "not / no / negate"
             },
             {
-              "shavian": "{{dict:i:0020.word}}",
-              "english": "must / need"
+              "shavian": "{{dict:i:0062.word}}",
+              "english": "none / nothing / never"
             }
           ],
           "options": []
@@ -1442,7 +1436,7 @@
           "options": [
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0011.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}",
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0013.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}",
-            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0020.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0062.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}",
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0014.word}} {{dict:i:0011.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}"
           ],
           "correctIndex": 0,
@@ -1478,7 +1472,6 @@
         "i:0027",
         "i:0052",
         "i:0074",
-        "i:0115",
         "i:0018"
       ],
       "grammar": [
@@ -1760,14 +1753,13 @@
         "i:0005",
         "i:0011",
         "i:0062",
-        "i:0074",
-        "i:0115"
+        "i:0074"
       ],
       "grammar": [
         {
           "id": "g-quantity-possession",
           "title": "Prefix {{prefix:quantity-base-symbol}}: quantity and possession",
-          "body": "{{prefix:quantity-base-symbol}} does double duty:\n\nBefore a number: quantity — {{prefix:quantity-base-symbol}}3 {{dict:i:0002.word}} = 3 somethings\nBefore a pronoun: possession — {{prefix:quantity-base-symbol}}{{dict:sv:𐑰.word}} {{dict:i:0002.word}} = my something\n\nContext determines which reading applies — a digit after {{prefix:quantity-base-symbol}} means quantity; a pronoun after {{prefix:quantity-base-symbol}} means possession.",
+          "body": "{{prefix:quantity-base-symbol}} does double duty:\n\nBefore a number: quantity — {{prefix:quantity-base-symbol}}3 {{dict:i:0002.word}} = 3 somethings\nBefore a pronoun: possession — {{prefix:quantity-base-symbol}}{{dict:sv:𐑰.word}} {{dict:i:0002.word}} = my something\n\nContext determines which reading applies — a digit after {{prefix:quantity-base-symbol}} means quantity; a pronoun after {{prefix:quantity-base-symbol}} means possession.\n\n'More' next to a number uses {{dict:sv:𐑧.word}} (add), not {{dict:sv:𐑶.word}}: {{dict:sv:𐑧.word}} {{prefix:quantity-base-symbol}}3 {{dict:i:0002.word}} = 3 more somethings. {{dict:sv:𐑶.word}} after a number is the ×10 scale, so {{prefix:quantity-base-symbol}}3 {{dict:sv:𐑶.word}} would read as 30.",
           "examples": [
             {
               "shavian": "{{prefix:quantity-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0002.word}}",
@@ -1847,8 +1839,8 @@
               "english": "each / every"
             },
             {
-              "shavian": "{{dict:i:0115.word}}",
-              "english": "more / extra / additional"
+              "shavian": "{{dict:sv:𐑶.word}}",
+              "english": "more (as modifier) / up"
             }
           ],
           "options": []
@@ -2389,14 +2381,14 @@
         "i:0171",
         "i:0317",
         "i:0382",
-        "i:0693",
-        "i:0848"
+        "i:0821",
+        "i:1617"
       ],
       "grammar": [
         {
           "id": "g-motion-family",
           "title": "The motion family — suffix 𐑖𐑑",
-          "body": "All words ending in 𐑖𐑑 describe movement. The vowel picks the specific kind of motion.\n\n{{dict:i:0109.word}} move/motion · {{dict:i:0171.word}} fall/drop · {{dict:i:0317.word}} walk · {{dict:i:0382.word}} throw/launch · {{dict:i:0693.word}} leave/depart · {{dict:i:0848.word}} approach",
+          "body": "All words ending in 𐑖𐑑 describe movement. The vowel picks the specific kind of motion.\n\n{{dict:i:0109.word}} move/motion · {{dict:i:0171.word}} fall/drop · {{dict:i:0317.word}} walk · {{dict:i:0382.word}} throw/launch · {{dict:i:0821.word}} swim · {{dict:i:1617.word}} fly\n\nComing and leaving need no motion word — the direction words work as verbs: {{prefix:verb-present-base-symbol}}{{dict:sv:𐑩.word}} = come / arrive (go toward) · {{prefix:verb-present-base-symbol}}{{dict:sv:𐑪.word}} = leave / depart (go from).",
           "examples": [
             {
               "shavian": "{{prefix:verb-past-base-symbol}}{{dict:i:0317.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}",
@@ -2447,8 +2439,8 @@
               "english": "walk"
             },
             {
-              "shavian": "{{dict:i:0848.word}}",
-              "english": "approach / come near"
+              "shavian": "{{dict:i:1617.word}}",
+              "english": "fly / flight"
             }
           ]
         },
@@ -2481,15 +2473,15 @@
         {
           "id": "l17-p4",
           "type": "multipleChoice",
-          "prompt": "What does {{dict:i:0693.word}} mean?",
+          "prompt": "What does {{prefix:verb-present-base-symbol}}{{dict:sv:𐑪.word}} mean?",
           "options": [
             "Walk",
-            "Approach",
+            "Arrive",
             "Leave / depart",
             "Fall"
           ],
           "correctIndex": 2,
-          "explanation": "{{dict:i:0693.word}} = leave, depart, go away."
+          "explanation": "{{dict:sv:𐑪.word}} (from) as a verb means to depart — leave, go away. {{dict:sv:𐑩.word}} (to) as a verb means to come or arrive."
         },
         {
           "id": "l17-p5",
@@ -5284,8 +5276,8 @@
       "unit": "unit-3",
       "order": 18,
       "title": "Time and cycles",
-      "subtitle": "Units, numbered days and months, time of day",
-      "description": "Time units are regular vocabulary words. Days of the week and months of the year are numbers, not names. Time of day is a 0–9 scale on the day and night words.",
+      "subtitle": "Units, numbered days, months and dates, time of day",
+      "description": "Time units are regular vocabulary words. Weekdays, months and dates are positions inside a larger cycle — numbers, not names. Time of day is a decimal on the day and night words.",
       "estimatedMinutes": 8,
       "xp": 100,
       "badge": null,
@@ -5341,17 +5333,17 @@
         },
         {
           "id": "g-days-months",
-          "title": "Numbered days and months",
-          "body": "There are no named days or months. Instead, combine the unit word with a number:\n\nDay[1–7] where 1 = Sunday, 2 = Monday, ... 7 = Saturday\nMonth[1–12] where 1 = January, 2 = February, ... 12 = December\n\nThe number follows the unit word with the end marker on the last digit.",
+          "title": "Numbered days, months and dates",
+          "body": "There are no named days or months. A number after a cycle word gives a position inside that cycle:\n\n{{dict:i:1855.word}}[1–7] = day of the week: 1 = Sunday, 2 = Monday, ... 7 = Saturday\n{{dict:i:1431.word}}[1–12] = month of the year: 1 = January, 2 = February, ... 12 = December\n{{dict:i:1907.word}}[1–31] = day of the month\n{{dict:i:0338.word}}[0–23] = hour of the day\n\nThe number follows the cycle word with the end marker on the last digit. A full date runs from the largest cycle down: {{dict:i:1431.word}} 12 · {{dict:i:1907.word}} 21 = December 21st. A larger number after {{dict:i:1431.word}} names a calendar year: {{dict:i:1431.word}} 2026.\n\nCounting is separate: {{prefix:quantity-base-symbol}}3 {{dict:i:1907.word}} = 3 months.",
           "examples": [
             {
-              "shavian": "{{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}}",
-              "gloss": "Sunday (day 1)",
+              "shavian": "{{dict:i:1855.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}}",
+              "gloss": "Sunday (day 1 of the week)",
               "breakdown": [
                 {
-                  "part": "{{dict:i:0338.word}}",
+                  "part": "{{dict:i:1855.word}}",
                   "role": "root",
-                  "meaning": "day"
+                  "meaning": "week"
                 },
                 {
                   "part": "{{prefix:number-integer-end-base-symbol}}",
@@ -5366,13 +5358,13 @@
               ]
             },
             {
-              "shavian": "{{dict:i:1907.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
-              "gloss": "March (month 3)",
+              "shavian": "{{dict:i:1431.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
+              "gloss": "March (month 3 of the year)",
               "breakdown": [
                 {
-                  "part": "{{dict:i:1907.word}}",
+                  "part": "{{dict:i:1431.word}}",
                   "role": "root",
-                  "meaning": "month"
+                  "meaning": "year"
                 },
                 {
                   "part": "{{prefix:number-integer-end-base-symbol}}",
@@ -5387,13 +5379,13 @@
               ]
             },
             {
-              "shavian": "{{dict:i:1907.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}",
-              "gloss": "December (month 12)",
+              "shavian": "{{dict:i:1431.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}",
+              "gloss": "December (month 12 of the year)",
               "breakdown": [
                 {
-                  "part": "{{dict:i:1907.word}}",
+                  "part": "{{dict:i:1431.word}}",
                   "role": "root",
-                  "meaning": "month"
+                  "meaning": "year"
                 },
                 {
                   "part": "{{dict:i:d1.word}}",
@@ -5411,17 +5403,69 @@
                   "meaning": "2 — last digit"
                 }
               ]
+            },
+            {
+              "shavian": "{{dict:i:1907.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}}",
+              "gloss": "the 21st (day 21 of the month)",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:1907.word}}",
+                  "role": "root",
+                  "meaning": "month"
+                },
+                {
+                  "part": "{{dict:i:d2.word}}",
+                  "role": "root",
+                  "meaning": "2 (bare)"
+                },
+                {
+                  "part": "{{prefix:number-integer-end-base-symbol}}",
+                  "role": "prefix",
+                  "meaning": "end"
+                },
+                {
+                  "part": "{{dict:i:d1.word}}",
+                  "role": "root",
+                  "meaning": "1 — last digit"
+                }
+              ]
+            },
+            {
+              "shavian": "{{dict:i:0338.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "gloss": "3 pm (hour 15 of the day)",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:0338.word}}",
+                  "role": "root",
+                  "meaning": "day"
+                },
+                {
+                  "part": "{{dict:i:d1.word}}",
+                  "role": "root",
+                  "meaning": "1 (bare)"
+                },
+                {
+                  "part": "{{prefix:number-integer-end-base-symbol}}",
+                  "role": "prefix",
+                  "meaning": "end"
+                },
+                {
+                  "part": "{{dict:i:d5.word}}",
+                  "role": "root",
+                  "meaning": "5 — last digit"
+                }
+              ]
             }
           ],
           "textbookRef": "time-days-months"
         },
         {
           "id": "g-time-of-day",
-          "title": "Time of day: 0–9 on day and night",
-          "body": "Time of day uses a 0–9 scale appended to the day or night word:\n\n{{dict:i:0338.word}}0 = dawn/sunrise · {{dict:i:0338.word}}5 = noon · {{dict:i:0338.word}}9 = dusk\n{{dict:i:0325.word}}0 = just after sunset · {{dict:i:0325.word}}5 = midnight · {{dict:i:0325.word}}9 = just before dawn",
+          "title": "Time of day: decimals on day and night",
+          "body": "For a point in daylight or darkness, put a decimal after the day or night word. Whole numbers on {{dict:i:0338.word}} are clock hours, so the decimal keeps the two apart:\n\n{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}0 = dawn/sunrise · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}5 = noon · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}9 = dusk\n{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}0 = just after sunset · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}5 = midnight · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}9 = just before dawn\n\nMore digits give finer points: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 {{prefix:number-integer-end-base-symbol}}5 = mid-morning.",
           "examples": [
             {
-              "shavian": "{{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "shavian": "{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
               "gloss": "noon",
               "breakdown": [
                 {
@@ -5430,19 +5474,19 @@
                   "meaning": "day"
                 },
                 {
-                  "part": "{{prefix:number-integer-end-base-symbol}}",
+                  "part": "{{prefix:number-decimal-start-base-symbol}}",
                   "role": "prefix",
-                  "meaning": "end"
+                  "meaning": "decimal point"
                 },
                 {
                   "part": "{{dict:i:d5.word}}",
                   "role": "root",
-                  "meaning": "5 — noon"
+                  "meaning": "5 — halfway"
                 }
               ]
             },
             {
-              "shavian": "{{dict:i:0325.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "shavian": "{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
               "gloss": "midnight",
               "breakdown": [
                 {
@@ -5451,14 +5495,14 @@
                   "meaning": "night"
                 },
                 {
-                  "part": "{{prefix:number-integer-end-base-symbol}}",
+                  "part": "{{prefix:number-decimal-start-base-symbol}}",
                   "role": "prefix",
-                  "meaning": "end"
+                  "meaning": "decimal point"
                 },
                 {
                   "part": "{{dict:i:d5.word}}",
                   "role": "root",
-                  "meaning": "5 — midnight"
+                  "meaning": "5 — halfway"
                 }
               ]
             }
@@ -5483,28 +5527,28 @@
         {
           "id": "lt-p2",
           "type": "multipleChoice",
-          "prompt": "How do you say 'Wednesday' (day 4)?",
+          "prompt": "How do you say 'Wednesday' (day 4 of the week)?",
           "options": [
-            "{{dict:i:0338.word}} {{dict:i:d4.word}}",
+            "{{dict:i:1855.word}} {{dict:i:d4.word}}",
+            "{{dict:i:1855.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}}",
             "{{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}}",
-            "{{dict:i:1907.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}}",
-            "{{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} {{dict:i:0338.word}}"
+            "{{dict:i:1907.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}}"
           ],
           "correctIndex": 1,
-          "explanation": "Day word then number with end marker: {{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} = day 4 = Wednesday (Sun=1, Mon=2, Tue=3, Wed=4)."
+          "explanation": "Week word then number with end marker: {{dict:i:1855.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} = day 4 of the week = Wednesday (Sun=1, Mon=2, Tue=3, Wed=4). {{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} would be 4 o'clock; {{dict:i:1907.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} the 4th of the month."
         },
         {
           "id": "lt-p3",
           "type": "multipleChoice",
-          "prompt": "What does {{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d9.word}} represent?",
+          "prompt": "What does {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d9.word}} represent?",
           "options": [
             "9 days",
-            "September (month 9)",
+            "9 o'clock",
             "Dusk",
-            "Day 9 (no such day)"
+            "September"
           ],
           "correctIndex": 2,
-          "explanation": "Time of day: {{dict:i:0338.word}}9 = dusk (the day scale goes 0=dawn to 9=dusk)."
+          "explanation": "A decimal on {{dict:i:0338.word}} is time of day: {{prefix:number-decimal-start-base-symbol}}0 = dawn, {{prefix:number-decimal-start-base-symbol}}5 = noon, {{prefix:number-decimal-start-base-symbol}}9 = dusk. A whole number ({{dict:i:0338.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d9.word}}) would be 9 o'clock."
         },
         {
           "id": "lt-p4",
@@ -5540,7 +5584,7 @@
             "It has a name, not a number"
           ],
           "correctIndex": 1,
-          "explanation": "Months are numbered 1–12 with 1 = January. There are no month names in thints — just numbers."
+          "explanation": "Months are positions 1–12 in the year, written after the year word: {{dict:i:1431.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} = January. There are no month names in thints — just numbers."
         }
       ]
     }

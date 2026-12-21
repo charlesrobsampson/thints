@@ -22,7 +22,9 @@
       "and",
       "plus",
       "also",
-      "addition"
+      "addition",
+      "additional",
+      "added"
     ],
     "vowel": "𐑧",
     "suffix": ""
@@ -127,7 +129,12 @@
       "to",
       "toward",
       "at",
-      "destination"
+      "destination",
+      "come",
+      "arrive",
+      "approach",
+      "reach",
+      "visit"
     ],
     "vowel": "𐑩",
     "suffix": ""
@@ -141,7 +148,9 @@
       "if",
       "condition",
       "require",
-      "when"
+      "when",
+      "need",
+      "prerequisite"
     ],
     "vowel": "𐑦",
     "suffix": ""
@@ -185,7 +194,8 @@
       "or",
       "either",
       "option",
-      "choose"
+      "choose",
+      "pick"
     ],
     "vowel": "𐑨",
     "suffix": ""
@@ -337,7 +347,11 @@
       "from",
       "origin",
       "source",
-      "since"
+      "since",
+      "leave",
+      "depart",
+      "go away",
+      "set off"
     ],
     "vowel": "𐑪",
     "suffix": ""
@@ -383,7 +397,10 @@
       "up",
       "raise",
       "increase",
-      "×10"
+      "×10",
+      "more",
+      "extra",
+      "surplus"
     ],
     "vowel": "𐑶",
     "suffix": ""
@@ -420,20 +437,6 @@
     ],
     "vowel": "𐑩",
     "suffix": "𐑑𐑕"
-  },
-  "i:0020": {
-    "word": "𐑨𐑯𐑟",
-    "definition": "A condition or requirement that must be met for a result to occur.",
-    "group": "Logic & Connectives",
-    "rank": 30,
-    "translations": [
-      "must",
-      "need",
-      "necessary",
-      "prerequisite"
-    ],
-    "vowel": "𐑨",
-    "suffix": "𐑯𐑟"
   },
   "i:0022": {
     "word": "𐑩𐑯𐑑𐑕",
@@ -582,7 +585,7 @@
   },
   "i:0032": {
     "word": "𐑦𐑯𐑕",
-    "definition": "Near or adjacent; close in space, time, or relation.",
+    "definition": "Near or adjacent; close in space, time, or relation. With 𐑶: closer, nearer.",
     "group": "Negative & Contractive",
     "rank": 40,
     "translations": [
@@ -592,7 +595,8 @@
       "next to",
       "nearby",
       "proximate",
-      "around"
+      "around",
+      "close in"
     ],
     "vowel": "𐑦",
     "suffix": "𐑯𐑕"
@@ -631,7 +635,7 @@
   },
   "i:0036": {
     "word": "𐑩𐑟",
-    "definition": "Completely accurate and true; an exact reflection of reality.",
+    "definition": "Completely accurate and true; an exact reflection of reality. Negated modifier (𐑖𐑮): false, untrue; saying something 𐑖𐑮 true is a lie.",
     "group": "Truth & Certainty",
     "rank": 43,
     "translations": [
@@ -1386,20 +1390,6 @@
     "vowel": "𐑽",
     "suffix": "𐑮𐑐 𐑮𐑚"
   },
-  "i:0097": {
-    "word": "𐑨𐑯𐑕",
-    "definition": "Less far; at a smaller distance from a reference point.",
-    "group": "Negative & Contractive",
-    "rank": 91,
-    "translations": [
-      "closer",
-      "nearer",
-      "less far",
-      "shorter distance"
-    ],
-    "vowel": "𐑨",
-    "suffix": "𐑯𐑕"
-  },
   "i:0098": {
     "word": "𐑦𐑙𐑒",
     "definition": "The relative rank or level of something within a hierarchy or system.",
@@ -1574,21 +1564,6 @@
     ],
     "vowel": "𐑲",
     "suffix": "𐑯𐑟"
-  },
-  "i:0115": {
-    "word": "𐑨𐑥𐑟",
-    "definition": "An additional or surplus element; more than before.",
-    "group": "Positive & Expansive",
-    "rank": 103,
-    "translations": [
-      "more",
-      "extra",
-      "additional",
-      "surplus",
-      "added"
-    ],
-    "vowel": "𐑨",
-    "suffix": "𐑥𐑟"
   },
   "i:0116": {
     "word": "𐑽𐑛",
@@ -2211,7 +2186,7 @@
   },
   "i:0178": {
     "word": "𐑦𐑚𐑟",
-    "definition": "To take, get, or receive; bringing something to oneself — the counterpart of give.",
+    "definition": "To take, get, or receive; bringing something to oneself — the counterpart of give. Negated (𐑕): to refuse, reject, decline.",
     "group": "Giving & Taking",
     "rank": 144,
     "translations": [
@@ -2271,7 +2246,9 @@
       "failure",
       "defeat",
       "deprivation",
-      "miss"
+      "miss",
+      "missing",
+      "deprived"
     ],
     "vowel": "𐑱",
     "suffix": "𐑜𐑟"
@@ -2688,22 +2665,6 @@
     "vowel": "𐑧",
     "suffix": "𐑣'"
   },
-  "i:0237": {
-    "word": "𐑧𐑚𐑟",
-    "definition": "The absence of something needed or desired; lack.",
-    "group": "Giving & Taking",
-    "rank": 174,
-    "translations": [
-      "lack",
-      "without",
-      "absence",
-      "missing",
-      "deprived",
-      "devoid"
-    ],
-    "vowel": "𐑧",
-    "suffix": "𐑚𐑟"
-  },
   "i:0242": {
     "word": "𐑩𐑚",
     "definition": "An uncertain opportunity with possible reward; odds-based risk.",
@@ -3030,18 +2991,17 @@
   },
   "i:0276": {
     "word": "𐑴𐑑𐑕",
-    "definition": "The status of being selected as the best; chosen.",
+    "definition": "The best or most preferred; a favorite. As verb: to prefer.",
     "group": "Evaluation, Quality & Morality",
     "rank": 196,
     "translations": [
-      "chosen",
-      "selected",
-      "preferred",
-      "elected",
-      "pick",
       "best",
       "favorite",
-      "prefer"
+      "preferred",
+      "prefer",
+      "chosen",
+      "selected",
+      "elected"
     ],
     "vowel": "𐑴",
     "suffix": "𐑑𐑕"
@@ -3247,7 +3207,9 @@
       "worthy",
       "honored",
       "serious",
-      "matter"
+      "matter",
+      "necessary",
+      "essential"
     ],
     "vowel": "𐑵",
     "suffix": "𐑑𐑕"
@@ -3266,22 +3228,6 @@
     ],
     "vowel": "𐑹",
     "suffix": "𐑮𐑐 𐑮𐑚"
-  },
-  "i:0309": {
-    "word": "𐑩𐑓",
-    "definition": "Prohibited; contrary to established rules or standards.",
-    "group": "Law & Justice",
-    "rank": 211,
-    "translations": [
-      "illegal",
-      "forbidden",
-      "prohibited",
-      "unlawful",
-      "banned",
-      "foul"
-    ],
-    "vowel": "𐑩",
-    "suffix": "𐑓"
   },
   "i:0311": {
     "word": "𐑧𐑯𐑔",
@@ -3379,7 +3325,7 @@
   },
   "i:0321": {
     "word": "𐑨𐑓𐑕",
-    "definition": "Power and strength; the capacity to act, influence, or control.",
+    "definition": "Power and strength; the capacity to act, influence, or control. Negated modifier (𐑖𐑮): weak, feeble, fragile.",
     "group": "Power & Authority",
     "rank": 218,
     "translations": [
@@ -3396,12 +3342,13 @@
   },
   "i:0325": {
     "word": "𐑨𐑯𐑔",
-    "definition": "The period of darkness from sunset to sunrise.",
+    "definition": "The period of darkness from sunset to sunrise. With a decimal: the point in the night (𐑘0 just after sunset, 𐑘5 midnight, 𐑘9 just before dawn).",
     "group": "Time — Measurement & Cycles",
     "rank": 219,
     "translations": [
       "night",
-      "nighttime"
+      "nighttime",
+      "midnight"
     ],
     "vowel": "𐑨",
     "suffix": "𐑯𐑔"
@@ -3417,7 +3364,8 @@
       "entrance",
       "opening",
       "portal",
-      "access"
+      "access",
+      "exit"
     ],
     "vowel": "𐑱",
     "suffix": "𐑣'"
@@ -3544,7 +3492,7 @@
   },
   "i:0343": {
     "word": "𐑲𐑟",
-    "definition": "Clearly evident and precisely defined; leaving no doubt.",
+    "definition": "Clearly evident and precisely defined; leaving no doubt. Negated modifier (𐑖𐑮): unclear, vague, murky.",
     "group": "Truth & Certainty",
     "rank": 229,
     "translations": [
@@ -3560,12 +3508,21 @@
   },
   "i:0338": {
     "word": "𐑱𐑯𐑔",
-    "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle.",
+    "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle. With a whole number: the hour of the day (0–23). With a decimal: the point in daylight (𐑘0 dawn, 𐑘5 noon, 𐑘9 dusk).",
     "group": "Time — Measurement & Cycles",
     "rank": 230,
     "translations": [
       "day",
-      "daytime"
+      "daytime",
+      "dawn",
+      "dusk",
+      "twilight",
+      "sunrise",
+      "sunset",
+      "daily",
+      "everyday",
+      "noon",
+      "midday"
     ],
     "vowel": "𐑱",
     "suffix": "𐑯𐑔"
@@ -3590,16 +3547,14 @@
   },
   "i:0346": {
     "word": "𐑪𐑥𐑟",
-    "definition": "At the greatest distance from center; extreme.",
+    "definition": "Far; at a great distance or the outer extent — distant, remote, outermost. As modifier also: most.",
     "group": "Positive & Expansive",
     "rank": 233,
     "translations": [
-      "extreme",
       "far",
-      "maximum",
-      "utmost",
+      "distant",
+      "remote",
       "outermost",
-      "edge",
       "most"
     ],
     "vowel": "𐑪",
@@ -3718,25 +3673,9 @@
     "vowel": "𐑲",
     "suffix": "𐑟𐑛"
   },
-  "i:0361": {
-    "word": "𐑴𐑯𐑕",
-    "definition": "Lacking firmness or support; weak or flaccid.",
-    "group": "Negative & Contractive",
-    "rank": 241,
-    "translations": [
-      "weak",
-      "soft",
-      "flaccid",
-      "limp",
-      "feeble",
-      "fragile"
-    ],
-    "vowel": "𐑴",
-    "suffix": "𐑯𐑕"
-  },
   "i:0368": {
     "word": "𐑹𐑒",
-    "definition": "A young or immature person; a child or youth who is a descendant.",
+    "definition": "A young or immature person; a child or youth who is a descendant. Also the young of an animal — cub, pup, foal.",
     "group": "Family & Kinship",
     "rank": 242,
     "translations": [
@@ -3745,7 +3684,11 @@
       "youth",
       "young",
       "offspring",
-      "juvenile"
+      "juvenile",
+      "baby animal",
+      "cub",
+      "pup",
+      "foal"
     ],
     "vowel": "𐑹",
     "suffix": "𐑮𐑒 𐑮𐑜"
@@ -4121,22 +4064,6 @@
     ],
     "vowel": "𐑱",
     "suffix": "𐑥𐑛"
-  },
-  "i:0432": {
-    "word": "𐑪𐑟",
-    "definition": "A false statement; deception or lying.",
-    "group": "Truth & Certainty",
-    "rank": 267,
-    "translations": [
-      "lie",
-      "false",
-      "deceive",
-      "untruth",
-      "deception",
-      "dishonest"
-    ],
-    "vowel": "𐑪",
-    "suffix": "𐑟"
   },
   "i:0430": {
     "word": "𐑰𐑝𐑛",
@@ -5236,25 +5163,10 @@
       "assign",
       "share out",
       "divide",
-      "portion"
+      "portion",
+      "spread"
     ],
     "vowel": "𐑪",
-    "suffix": "𐑚𐑟"
-  },
-  "i:0648": {
-    "word": "𐑰𐑚𐑟",
-    "definition": "Denial or rejection; refusing or declining.",
-    "group": "Giving & Taking",
-    "rank": 343,
-    "translations": [
-      "refuse",
-      "reject",
-      "deny",
-      "decline",
-      "say no",
-      "turn down"
-    ],
-    "vowel": "𐑰",
     "suffix": "𐑚𐑟"
   },
   "i:0632": {
@@ -5323,7 +5235,7 @@
   },
   "i:0692": {
     "word": "𐑲𐑓𐑕",
-    "definition": "Supreme authorization; the ultimate endorsement or approval.",
+    "definition": "Supreme authorization; the ultimate endorsement or approval. Negated (𐑕): to forbid, ban, prohibit.",
     "group": "Power & Authority",
     "rank": 349,
     "translations": [
@@ -5367,22 +5279,6 @@
     ],
     "vowel": "𐑱",
     "suffix": "𐑥"
-  },
-  "i:0693": {
-    "word": "𐑲𐑖𐑑",
-    "definition": "Departure; leaving a place or condition.",
-    "group": "Motion & Movement",
-    "rank": 352,
-    "translations": [
-      "leave",
-      "depart",
-      "go away",
-      "exit",
-      "set off",
-      "departure"
-    ],
-    "vowel": "𐑲",
-    "suffix": "𐑖𐑑"
   },
   "i:0691": {
     "word": "𐑴𐑚",
@@ -5442,22 +5338,6 @@
     ],
     "vowel": "𐑵",
     "suffix": "𐑒𐑕"
-  },
-  "i:0687": {
-    "word": "𐑰𐑥𐑟",
-    "definition": "A broad expanse; wide coverage of space.",
-    "group": "Positive & Expansive",
-    "rank": 358,
-    "translations": [
-      "wide",
-      "broad",
-      "large",
-      "expansive",
-      "spanning",
-      "spread"
-    ],
-    "vowel": "𐑰",
-    "suffix": "𐑥𐑟"
   },
   "i:0744": {
     "word": "𐑴𐑡",
@@ -5535,23 +5415,6 @@
     "vowel": "𐑪",
     "suffix": "𐑖𐑑"
   },
-  "i:0848": {
-    "word": "𐑰𐑖𐑑",
-    "definition": "Approaching a target; reducing the distance to a destination.",
-    "group": "Motion & Movement",
-    "rank": 364,
-    "translations": [
-      "approach",
-      "near",
-      "close in",
-      "arrive",
-      "reach",
-      "come",
-      "visit"
-    ],
-    "vowel": "𐑰",
-    "suffix": "𐑖𐑑"
-  },
   "i:0827": {
     "word": "𐑷𐑜𐑟",
     "definition": "A worker; one who performs labor for the benefit of others.",
@@ -5596,22 +5459,6 @@
     ],
     "vowel": "𐑴",
     "suffix": "𐑚𐑟"
-  },
-  "i:0828": {
-    "word": "𐑰𐑡𐑛",
-    "definition": "A young animal before reaching full maturity.",
-    "group": "Living Things",
-    "rank": 368,
-    "translations": [
-      "young",
-      "juvenile",
-      "baby animal",
-      "cub",
-      "pup",
-      "foal"
-    ],
-    "vowel": "𐑰",
-    "suffix": "𐑡𐑛"
   },
   "i:0789": {
     "word": "𐑴𐑟𐑛",
@@ -5663,7 +5510,7 @@
   },
   "i:0812": {
     "word": "𐑴𐑜",
-    "definition": "Extent in one dimension. Base unit: meter.",
+    "definition": "Extent in one dimension. Base unit: meter. With 𐑶: long, wide, broad; with 𐑬: short, narrow.",
     "group": "Measurement — Physical Dimensions",
     "rank": 372,
     "translations": [
@@ -5671,7 +5518,11 @@
       "distance",
       "height",
       "width",
-      "meter"
+      "meter",
+      "wide",
+      "broad",
+      "expansive",
+      "spanning"
     ],
     "vowel": "𐑴",
     "suffix": "𐑜"
@@ -6341,34 +6192,6 @@
     "vowel": "𐑫",
     "suffix": "𐑠"
   },
-  "i:1398": {
-    "word": "𐑵𐑯𐑛",
-    "definition": "The transitional period between day and night; dawn or dusk.",
-    "group": "Time — Abstract & Sequence",
-    "rank": 418,
-    "translations": [
-      "dawn",
-      "dusk",
-      "twilight",
-      "sunrise",
-      "sunset"
-    ],
-    "vowel": "𐑵",
-    "suffix": "𐑯𐑛"
-  },
-  "i:1370": {
-    "word": "𐑷𐑯𐑛",
-    "definition": "Occurring or repeating each day; daily.",
-    "group": "Time — Abstract & Sequence",
-    "rank": 419,
-    "translations": [
-      "daily",
-      "each day",
-      "everyday"
-    ],
-    "vowel": "𐑷",
-    "suffix": "𐑯𐑛"
-  },
   "i:1329": {
     "word": "𐑬𐑙",
     "definition": "The throat; the anterior neck region containing the airway.",
@@ -6443,16 +6266,16 @@
   },
   "i:1547": {
     "word": "𐑴𐑒𐑑",
-    "definition": "Obscurity; reduced clarity or visibility; concealment; the quality of being hidden or unclear.",
+    "definition": "Hiding and secrecy; keeping something out of sight or out of knowledge — to hide or conceal, a secret, hidden.",
     "group": "Knowledge & Mind",
     "rank": 425,
     "translations": [
-      "obscure",
+      "hide",
+      "conceal",
+      "secret",
       "hidden",
-      "unclear",
-      "vague",
       "concealed",
-      "murky"
+      "obscure"
     ],
     "vowel": "𐑴",
     "suffix": "𐑒𐑑"
@@ -6502,7 +6325,7 @@
   },
   "i:1603": {
     "word": "𐑴𐑓",
-    "definition": "The collective body of rules and authorities governing conduct in a community.",
+    "definition": "The collective body of rules and authorities governing conduct in a community. Negated modifier (𐑖𐑮): illegal, unlawful. Forbidding is negated permission (i:0692).",
     "group": "Law & Justice",
     "rank": 429,
     "translations": [
@@ -6606,19 +6429,20 @@
   },
   "i:1855": {
     "word": "𐑰𐑯𐑔",
-    "definition": "A period of seven consecutive days.",
+    "definition": "A period of seven consecutive days. With a number: the day of the week (1 Sunday … 7 Saturday).",
     "group": "Time — Measurement & Cycles",
     "rank": 436,
     "translations": [
       "week",
-      "weekly"
+      "weekly",
+      "weekday"
     ],
     "vowel": "𐑰",
     "suffix": "𐑯𐑔"
   },
   "i:1431": {
     "word": "𐑴𐑯𐑔",
-    "definition": "A complete cycle of approximately 365 days.",
+    "definition": "A complete cycle of approximately 365 days. With a number 1–12: the month of the year (1 January … 12 December); a larger number names a calendar year.",
     "group": "Time — Measurement & Cycles",
     "rank": 437,
     "translations": [
@@ -6716,7 +6540,7 @@
   },
   "i:1919": {
     "word": "𐑪𐑯𐑟",
-    "definition": "In the company of; accompanied by; having.",
+    "definition": "In the company of; accompanied by; having. Negated (𐑖𐑮 modifier, 𐑕 verb): without, lacking.",
     "group": "Logic & Connectives",
     "rank": 444,
     "translations": [
@@ -6785,12 +6609,13 @@
   },
   "i:1907": {
     "word": "𐑵𐑯𐑔",
-    "definition": "A unit of time approximately one-twelfth of a year; roughly 30 days.",
+    "definition": "A unit of time approximately one-twelfth of a year; roughly 30 days. With a number: the day of the month (1–31).",
     "group": "Time — Measurement & Cycles",
     "rank": 449,
     "translations": [
       "month",
-      "monthly"
+      "monthly",
+      "date"
     ],
     "vowel": "𐑵",
     "suffix": "𐑯𐑔"

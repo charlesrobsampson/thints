@@ -120,7 +120,6 @@ Within each family, the most commonly used idea gets the most common vowel (𐑩
 | [𐑩𐑯𐑟](i:0005) | of / between / relating |
 | [𐑦𐑯𐑟](i:0011) | yet / still / nevertheless |
 | [𐑧𐑯𐑟](i:0013) | not / negation |
-| [𐑨𐑯𐑟](i:0020) | must / need / necessary |
 | [𐑱𐑯𐑟](i:0062) | none / nothing / never |
 | [𐑲𐑯𐑟](i:0111) | because / for |
 | [𐑪𐑯𐑟](i:1919) | with / together with |
@@ -512,22 +511,31 @@ By default all directions are relative to you. When you want to use absolute geo
 | [𐑵𐑯𐑔](i:1907) | Month |
 | [𐑴𐑯𐑔](i:1431) | Year |
 
-### Days and months
+### Days, months and dates
 
-Days of the week and months are numbered, not named.
+Days, months and dates are numbered, not named. A number after a cycle word gives a position inside that cycle:
+
+| Written | Meaning |
+|---------|---------|
+| 𐑰𐑯𐑔 𐑤1–7 | Day of the week (1 = Sunday … 7 = Saturday) |
+| [𐑴𐑯𐑔](i:1431) 𐑤1–12 | Month of the year (1 = January … 12 = December) |
+| [𐑵𐑯𐑔](i:1907) 𐑤1–31 | Day of the month |
+| [𐑱𐑯𐑔](i:0338) 𐑤0–23 | Hour of the day |
+
+A full date runs from the largest cycle down: year 12 · month 21 = December 21st. A larger number after year names a calendar year (year 2026).
 
 ### Time of day
 
-Time of day uses a 0–9 scale on the day and night roots:
+Time of day is a decimal (𐑘) on the day and night roots, which keeps it apart from clock hours:
 
 | Written | Time of day |
 |---------|-------------|
-| [𐑱𐑯𐑔](i:0338)𐑤0 | Dawn / sunrise |
-| [𐑱𐑯𐑔](i:0338)𐑤5 | Noon |
-| [𐑱𐑯𐑔](i:0338)𐑤9 | Dusk |
-| [𐑨𐑯𐑔](i:0325)𐑤0 | Just after sunset |
-| [𐑨𐑯𐑔](i:0325)𐑤5 | Midnight |
-| [𐑨𐑯𐑔](i:0325)𐑤9 | Just before dawn |
+| [𐑱𐑯𐑔](i:0338)𐑘0 | Dawn / sunrise |
+| [𐑱𐑯𐑔](i:0338)𐑘5 | Noon |
+| [𐑱𐑯𐑔](i:0338)𐑘9 | Dusk |
+| [𐑨𐑯𐑔](i:0325)𐑘0 | Just after sunset |
+| [𐑨𐑯𐑔](i:0325)𐑘5 | Midnight |
+| [𐑨𐑯𐑔](i:0325)𐑘9 | Just before dawn |
 
 ---
 
