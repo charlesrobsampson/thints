@@ -290,6 +290,95 @@
       ]
     },
     {
+      "id": "ch-compounds",
+      "title": "Building Words",
+      "summary": "Compounds for everyday objects and places, and when to borrow instead.",
+      "sections": [
+        {
+          "id": "compounds-pattern",
+          "title": "Compounds",
+          "body": "Thints keeps its root list small, so most everyday objects and places are built from roots you already know. A compound is a head word that says what kind of thing it is, with one or more modifiers before it that say what it is for. Modifiers sit directly before the head, like any modifier.\n\n**X + place** ({{dict:i:0088.word}}): work place = office · meal place = restaurant · sleep place = hotel · money place = bank\n**X + tool** ({{dict:i:1664.word}}): far-speak tool = phone · mind tool = computer\n**Degree + base:** {{dict:i:0027.word}} {{dict:i:0233.word}} (big car) = bus · {{dict:i:0602.word}} {{dict:i:0372.word}} (sound art) = music\n\nPick the parts a listener would guess. If a thing has no clear parts — a food, a drink, a brand, a currency — borrow it instead.",
+          "examples": [
+            {
+              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0229.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
+              "gloss": "office (work place)",
+              "breakdown": [
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0229.word}}",
+                  "role": "modifier",
+                  "meaning": "work"
+                },
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
+                  "role": "root",
+                  "meaning": "place"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0332.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
+              "gloss": "restaurant (meal place)",
+              "breakdown": [
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0332.word}}",
+                  "role": "modifier",
+                  "meaning": "meal"
+                },
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
+                  "role": "root",
+                  "meaning": "place"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0346.word}} {{prefix:modifier-base-symbol}}{{dict:i:0040.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
+              "gloss": "phone (far-speak tool)",
+              "breakdown": [
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0346.word}}",
+                  "role": "modifier",
+                  "meaning": "far"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0040.word}}",
+                  "role": "modifier",
+                  "meaning": "speak"
+                },
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
+                  "role": "root",
+                  "meaning": "tool"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0152.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
+              "gloss": "computer (mind tool)",
+              "breakdown": [
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0152.word}}",
+                  "role": "modifier",
+                  "meaning": "mind"
+                },
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
+                  "role": "root",
+                  "meaning": "tool"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "compounds-borrow",
+          "title": "Borrowing",
+          "body": "Words with no useful parts — coffee, tea, TV, a city or currency name — are borrowed. {{dict:fw:𐑽.word}} opens the borrowed word and an alias root closes it, so it can be reused for the rest of the conversation. See Clauses and Discourse → Aliases.",
+          "examples": []
+        }
+      ]
+    },
+    {
       "id": "ch-numbers",
       "title": "Numbers",
       "summary": "Digits 0–9, boundary markers, scale operators, fractions, and quantity.",

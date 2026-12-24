@@ -1593,16 +1593,18 @@
   },
   "i:0118": {
     "word": "𐑩𐑡",
-    "definition": "Economic activity; the exchange of goods and services and the flow of value.",
+    "definition": "Economic activity; the exchange of goods and services and the flow of value. As modifier: commercial, industrial.",
     "group": "Commerce & Money",
     "rank": 105,
     "translations": [
       "economy",
       "commerce",
-      "business",
       "market",
       "trade",
-      "economic"
+      "economic",
+      "commercial",
+      "industrial",
+      "industry"
     ],
     "vowel": "𐑩",
     "suffix": "𐑡"
@@ -2662,7 +2664,7 @@
   },
   "i:0233": {
     "word": "𐑧𐑣'",
-    "definition": "A self-propelled vehicle; a mode of motorized transport.",
+    "definition": "A self-propelled vehicle; a mode of motorized transport. As verb: to drive.",
     "group": "Place & Dwelling",
     "rank": 173,
     "translations": [
@@ -2670,7 +2672,8 @@
       "vehicle",
       "automobile",
       "transport",
-      "motor"
+      "motor",
+      "drive"
     ],
     "vowel": "𐑧",
     "suffix": "𐑣'"
@@ -3486,21 +3489,6 @@
     ],
     "vowel": "𐑨",
     "suffix": "𐑝𐑟"
-  },
-  "i:0347": {
-    "word": "𐑱𐑡",
-    "definition": "Relating to commercial or industrial activity.",
-    "group": "Commerce & Money",
-    "rank": 228,
-    "translations": [
-      "business",
-      "commercial",
-      "industrial",
-      "trade",
-      "enterprise"
-    ],
-    "vowel": "𐑱",
-    "suffix": "𐑡"
   },
   "i:0343": {
     "word": "𐑲𐑟",
@@ -4616,7 +4604,7 @@
   },
   "i:0532": {
     "word": "𐑪𐑡",
-    "definition": "An entity that offers goods or services; a business or customer.",
+    "definition": "A business or company that offers goods or services, and the customers it serves.",
     "group": "Commerce & Money",
     "rank": 306,
     "translations": [
@@ -4625,7 +4613,8 @@
       "customer",
       "client",
       "vendor",
-      "shop"
+      "shop",
+      "enterprise"
     ],
     "vowel": "𐑪",
     "suffix": "𐑡"
@@ -5013,21 +5002,6 @@
     ],
     "vowel": "𐑴",
     "suffix": "𐑙𐑒"
-  },
-  "i:0628": {
-    "word": "𐑰𐑣'",
-    "definition": "Applying force to move rapidly; driving a vehicle.",
-    "group": "Place & Dwelling",
-    "rank": 333,
-    "translations": [
-      "drive",
-      "drive fast",
-      "speed",
-      "accelerate",
-      "motor"
-    ],
-    "vowel": "𐑰",
-    "suffix": "𐑣'"
   },
   "i:0626": {
     "word": "𐑵𐑛",
@@ -7013,14 +6987,15 @@
   },
   "i:1909": {
     "word": "𐑧𐑜",
-    "definition": "Distance traveled per unit time. Base unit: meter per second.",
+    "definition": "Distance traveled per unit time. Base unit: meter per second. With 𐑶 as verb: accelerate.",
     "group": "Measurement — Physical Dimensions",
     "rank": 476,
     "translations": [
       "speed",
       "velocity",
       "pace",
-      "meter per second"
+      "meter per second",
+      "accelerate"
     ],
     "vowel": "𐑧",
     "suffix": "𐑜"

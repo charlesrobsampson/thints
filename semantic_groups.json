@@ -105,7 +105,8 @@
           "1",
           "one",
           "single",
-          "unit"
+          "unit",
+          "digit"
         ],
         "vowel": "𐑹𐑚"
       }
@@ -1224,19 +1225,21 @@
   },
   "commerce_money": {
     "label": "Commerce & Money",
-    "count": 10,
+    "count": 9,
     "ideas": [
       {
         "id": "i:0118",
         "frequency": 147,
-        "definition": "Economic activity; the exchange of goods and services and the flow of value.",
+        "definition": "Economic activity; the exchange of goods and services and the flow of value. As modifier: commercial, industrial.",
         "translations": [
           "economy",
           "commerce",
-          "business",
           "market",
           "trade",
-          "economic"
+          "economic",
+          "commercial",
+          "industrial",
+          "industry"
         ],
         "vowel": "𐑩"
       },
@@ -1286,19 +1289,6 @@
         "vowel": "𐑨"
       },
       {
-        "id": "i:0347",
-        "frequency": 29,
-        "definition": "Relating to commercial or industrial activity.",
-        "translations": [
-          "business",
-          "commercial",
-          "industrial",
-          "trade",
-          "enterprise"
-        ],
-        "vowel": "𐑱"
-      },
-      {
         "id": "i:0424",
         "frequency": 22,
         "definition": "The availability of goods or services for purchase; the marketplace.",
@@ -1315,14 +1305,15 @@
       {
         "id": "i:0532",
         "frequency": 13,
-        "definition": "An entity that offers goods or services; a business or customer.",
+        "definition": "A business or company that offers goods or services, and the customers it serves.",
         "translations": [
           "business",
           "company",
           "customer",
           "client",
           "vendor",
-          "shop"
+          "shop",
+          "enterprise"
         ],
         "vowel": "𐑪"
       },
@@ -3469,12 +3460,15 @@
       {
         "id": "i:0083",
         "frequency": 230,
-        "definition": "The absence of any quantity; zero.",
+        "definition": "The digit zero; the numeric value 0. Used in counting, scales, and numeric expressions. The absence of any quantity.",
         "translations": [
+          "0",
           "zero",
-          "none",
-          "nothing",
           "null",
+          "none",
+          "off",
+          "digit",
+          "nothing",
           "absence",
           "void"
         ],
@@ -3511,18 +3505,19 @@
   },
   "place_dwelling": {
     "label": "Place & Dwelling",
-    "count": 9,
+    "count": 8,
     "ideas": [
       {
         "id": "i:0233",
         "frequency": 55,
-        "definition": "A self-propelled vehicle; a mode of motorized transport.",
+        "definition": "A self-propelled vehicle; a mode of motorized transport. As verb: to drive.",
         "translations": [
           "car",
           "vehicle",
           "automobile",
           "transport",
-          "motor"
+          "motor",
+          "drive"
         ],
         "vowel": "𐑧"
       },
@@ -3569,19 +3564,6 @@
           "locality"
         ],
         "vowel": "𐑪"
-      },
-      {
-        "id": "i:0628",
-        "frequency": 10,
-        "definition": "Applying force to move rapidly; driving a vehicle.",
-        "translations": [
-          "drive",
-          "drive fast",
-          "speed",
-          "accelerate",
-          "motor"
-        ],
-        "vowel": "𐑰"
       },
       {
         "id": "i:1481",
@@ -5760,12 +5742,13 @@
       {
         "id": "i:1909",
         "frequency": 0,
-        "definition": "Distance traveled per unit time. Base unit: meter per second.",
+        "definition": "Distance traveled per unit time. Base unit: meter per second. With 𐑶 as verb: accelerate.",
         "translations": [
           "speed",
           "velocity",
           "pace",
-          "meter per second"
+          "meter per second",
+          "accelerate"
         ],
         "vowel": "𐑧"
       },
@@ -5959,7 +5942,8 @@
           "9",
           "nine",
           "maximum",
-          "full scale"
+          "full scale",
+          "digit"
         ],
         "vowel": "𐑵"
       }
@@ -6285,19 +6269,37 @@
         "id": "sv:𐑴",
         "symbol": "𐑴",
         "frequency": 0,
-        "definition": "You — second person pronoun."
+        "definition": "You — second person pronoun.",
+        "translations": [
+          "you",
+          "your"
+        ]
       },
       {
         "id": "sv:𐑱",
         "symbol": "𐑱",
         "frequency": 0,
-        "definition": "It / they / them — third person pronoun; gender-neutral, any animacy. Number (singular/plural) handled by prefix system."
+        "definition": "It / they / them — third person pronoun; gender-neutral, any animacy. Number (singular/plural) handled by prefix system.",
+        "translations": [
+          "it",
+          "they",
+          "them",
+          "their",
+          "he",
+          "she"
+        ]
       },
       {
         "id": "sv:𐑵",
         "symbol": "𐑵",
         "frequency": 0,
-        "definition": "We / us — first person plural inclusive (speaker + addressee + others)."
+        "definition": "Strictly you and me (speaker and person spoken to). Negated it means everyone but you (person spoken to).",
+        "translations": [
+          "you and me",
+          "we",
+          "us",
+          "our"
+        ]
       },
       {
         "id": "sv:𐑧",
@@ -6317,7 +6319,13 @@
         "id": "sv:𐑲",
         "symbol": "𐑲",
         "frequency": 0,
-        "definition": "But / contrast / except — contrastive; introduces opposition or exception. As verb: to contrast or oppose. As noun: exception, contrast. As modifier: contrasting, exceptional."
+        "definition": "But / contrast / except — contrastive; introduces opposition or exception. As verb: to contrast or oppose. As noun: exception, contrast. As modifier: contrasting, exceptional.",
+        "translations": [
+          "but",
+          "except",
+          "however",
+          "contrast"
+        ]
       },
       {
         "id": "sv:𐑨",
@@ -6384,7 +6392,13 @@
         "id": "sv:𐑷",
         "symbol": "𐑷",
         "frequency": 0,
-        "definition": "On / upon / active — locative; marks surface contact or active state. As verb: to place on, to activate. As noun: surface, support. As modifier: upon, active, enabled."
+        "definition": "On / upon / active — locative; marks surface contact or active state. As verb: to place on, to activate. As noun: surface, support. As modifier: upon, active, enabled.",
+        "translations": [
+          "on",
+          "upon",
+          "active",
+          "surface"
+        ]
       },
       {
         "id": "sv:𐑶",
