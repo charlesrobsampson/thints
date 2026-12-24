@@ -106,7 +106,7 @@
   },
   "i:0004": {
     "word": "𐑹𐑐",
-    "definition": "Anaphora — a pronoun or referential word that substitutes for a noun or noun phrase already mentioned, pointing to a prior entity in the discourse. Covers 'it', 'this', 'that', 'the aforementioned'. Operates at the level of noun replacement. Distinct from 𐑻 which navigates to a named alias or defined concept.",
+    "definition": "Anaphora — a pronoun or referential word that substitutes for a noun or noun phrase already mentioned, pointing to a prior entity in the discourse. Covers 'it', 'this', 'that', 'the aforementioned'. Operates at the level of noun replacement. Distinct from 𐑻 which navigates to a named alias or defined concept. Plural: these, those.",
     "group": "Person, Self & Reference",
     "rank": 8,
     "translations": [
@@ -115,7 +115,9 @@
       "the one",
       "the aforementioned",
       "said",
-      "such"
+      "such",
+      "these",
+      "those"
     ],
     "vowel": "𐑹",
     "suffix": "𐑮𐑐 𐑮𐑚"
@@ -351,7 +353,8 @@
       "leave",
       "depart",
       "go away",
-      "set off"
+      "set off",
+      "away"
     ],
     "vowel": "𐑪",
     "suffix": ""
@@ -414,7 +417,9 @@
       "down",
       "lower",
       "decrease",
-      "÷10"
+      "÷10",
+      "under",
+      "below"
     ],
     "vowel": "𐑬",
     "suffix": ""
@@ -572,7 +577,7 @@
   },
   "i:0030": {
     "word": "𐑩𐑐𐑑",
-    "definition": "The current spatial reference point; the place being indicated.",
+    "definition": "The current spatial reference point; the place being indicated. Negated noun (𐑕): there — somewhere other than here.",
     "group": "Axes, Dimensions & Reference",
     "rank": 39,
     "translations": [
@@ -585,7 +590,7 @@
   },
   "i:0032": {
     "word": "𐑦𐑯𐑕",
-    "definition": "Near or adjacent; close in space, time, or relation. With 𐑶: closer, nearer.",
+    "definition": "Near or adjacent; close in space, time, or relation. With 𐑶: closer, nearer. As modifier also: almost, nearly.",
     "group": "Negative & Contractive",
     "rank": 40,
     "translations": [
@@ -596,7 +601,9 @@
       "nearby",
       "proximate",
       "around",
-      "close in"
+      "close in",
+      "almost",
+      "nearly"
     ],
     "vowel": "𐑦",
     "suffix": "𐑯𐑕"
@@ -862,7 +869,7 @@
   },
   "i:0057": {
     "word": "𐑧𐑥𐑐",
-    "definition": "A means, resource, or approach that achieves a desired end.",
+    "definition": "A means, resource, or approach that achieves a desired end. As verb: to use or employ.",
     "group": "Relation & Causation",
     "rank": 57,
     "translations": [
@@ -871,7 +878,10 @@
       "way",
       "method",
       "answer",
-      "approach"
+      "approach",
+      "use",
+      "employ",
+      "utilize"
     ],
     "vowel": "𐑧",
     "suffix": "𐑥𐑐"
@@ -1999,7 +2009,8 @@
       "preceding",
       "former",
       "already",
-      "early"
+      "early",
+      "ago"
     ],
     "vowel": "𐑹",
     "suffix": "𐑮𐑥 𐑮𐑯"
@@ -2621,7 +2632,7 @@
   },
   "i:0229": {
     "word": "𐑲𐑜𐑟",
-    "definition": "An occupation and its associated tools and effort.",
+    "definition": "An occupation or job and the work it involves. With 𐑶: busy.",
     "group": "Work, Effort & Outcome",
     "rank": 171,
     "translations": [
@@ -2629,8 +2640,7 @@
       "work",
       "occupation",
       "task",
-      "tool",
-      "effort"
+      "busy"
     ],
     "vowel": "𐑲",
     "suffix": "𐑜𐑟"
@@ -3111,7 +3121,8 @@
       "series",
       "sequence",
       "bind",
-      "contact"
+      "contact",
+      "hold together"
     ],
     "vowel": "𐑱",
     "suffix": "𐑟𐑛"
@@ -3342,13 +3353,14 @@
   },
   "i:0325": {
     "word": "𐑨𐑯𐑔",
-    "definition": "The period of darkness from sunset to sunrise. With a decimal: the point in the night (𐑘0 just after sunset, 𐑘5 midnight, 𐑘9 just before dawn).",
+    "definition": "The period of darkness from sunset to sunrise. With a decimal: the point in the night (𐑘0 just after sunset, 𐑘1 evening, 𐑘5 midnight, 𐑘9 just before dawn).",
     "group": "Time — Measurement & Cycles",
     "rank": 219,
     "translations": [
       "night",
       "nighttime",
-      "midnight"
+      "midnight",
+      "evening"
     ],
     "vowel": "𐑨",
     "suffix": "𐑯𐑔"
@@ -3508,7 +3520,7 @@
   },
   "i:0338": {
     "word": "𐑱𐑯𐑔",
-    "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle. With a whole number: the hour of the day (0–23). With a decimal: the point in daylight (𐑘0 dawn, 𐑘5 noon, 𐑘9 dusk).",
+    "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle. With a whole number: the hour of the day (0–23). With a decimal: the point in daylight (𐑘0 dawn, 𐑘2 morning, 𐑘5 noon, 𐑘7 afternoon, 𐑘9 dusk).",
     "group": "Time — Measurement & Cycles",
     "rank": 230,
     "translations": [
@@ -3522,7 +3534,9 @@
       "daily",
       "everyday",
       "noon",
-      "midday"
+      "midday",
+      "morning",
+      "afternoon"
     ],
     "vowel": "𐑱",
     "suffix": "𐑯𐑔"
@@ -3822,26 +3836,11 @@
       "film",
       "image",
       "picture",
-      "camera"
+      "camera",
+      "movie"
     ],
     "vowel": "𐑪",
     "suffix": "𐑝𐑛"
-  },
-  "i:0387": {
-    "word": "𐑪𐑟𐑛",
-    "definition": "The concept of holding items together for transport or display.",
-    "group": "Containment & Connection",
-    "rank": 252,
-    "translations": [
-      "carry",
-      "hold together",
-      "bag",
-      "bundle",
-      "contain",
-      "support"
-    ],
-    "vowel": "𐑪",
-    "suffix": "𐑟𐑛"
   },
   "i:0398": {
     "word": "𐑵𐑛𐑟",
@@ -4132,7 +4131,7 @@
   },
   "i:0450": {
     "word": "𐑴𐑜𐑟",
-    "definition": "Consistent hard or manual labor, often under another's direction.",
+    "definition": "Effort; trying or working hard at something — to try, attempt, or strive; hard or manual labor.",
     "group": "Work, Effort & Outcome",
     "rank": 272,
     "translations": [
@@ -4141,7 +4140,11 @@
       "toil",
       "slave",
       "serve",
-      "grind"
+      "grind",
+      "try",
+      "attempt",
+      "effort",
+      "strive"
     ],
     "vowel": "𐑴",
     "suffix": "𐑜𐑟"
@@ -4531,7 +4534,7 @@
   },
   "i:0514": {
     "word": "𐑷𐑯𐑑",
-    "definition": "Being placed or held in a specific location or posture.",
+    "definition": "Being placed or held in a specific location or posture. With 𐑬: sit or lie down; with 𐑶: stand.",
     "group": "Existence, State & Absence",
     "rank": 301,
     "translations": [
@@ -4541,7 +4544,9 @@
       "located",
       "set",
       "fixed",
-      "put"
+      "put",
+      "sit",
+      "stand"
     ],
     "vowel": "𐑷",
     "suffix": "𐑯𐑑"
@@ -5341,7 +5346,7 @@
   },
   "i:0744": {
     "word": "𐑴𐑡",
-    "definition": "Costly; requiring significant sacrifice or payment to achieve.",
+    "definition": "Costly; requiring significant sacrifice or payment to achieve. With 𐑬: cheap.",
     "group": "Commerce & Money",
     "rank": 359,
     "translations": [
@@ -5349,7 +5354,8 @@
       "costly",
       "dear",
       "price",
-      "cost"
+      "cost",
+      "cheap"
     ],
     "vowel": "𐑴",
     "suffix": "𐑡"
@@ -5608,7 +5614,7 @@
   },
   "i:0891": {
     "word": "𐑴𐑥𐑐",
-    "definition": "The result or outcome of an action or process.",
+    "definition": "The result or outcome of an action or process; what happens. As verb: to happen, occur, result.",
     "group": "Relation & Causation",
     "rank": 378,
     "translations": [
@@ -5617,7 +5623,9 @@
       "consequence",
       "effect",
       "product",
-      "conclusion"
+      "conclusion",
+      "happen",
+      "occur"
     ],
     "vowel": "𐑴",
     "suffix": "𐑥𐑐"
@@ -5679,7 +5687,8 @@
       "sack",
       "carry",
       "tote",
-      "luggage"
+      "luggage",
+      "bundle"
     ],
     "vowel": "𐑵",
     "suffix": "𐑟𐑛"
@@ -5702,14 +5711,21 @@
   },
   "i:0932": {
     "word": "𐑵𐑜",
-    "definition": "Rate of repetition per unit time. Base unit: hertz.",
+    "definition": "Frequency — how often something happens. As a measurement: rate of repetition per unit time (hertz). On the everyday 0–9 scale: 0 never, 1–2 rarely, 3–4 sometimes, 5 half the time, 6–7 often, 8 usually, 9 always.",
     "group": "Measurement — Physical Dimensions",
     "rank": 384,
     "translations": [
       "frequency",
       "rate",
       "cycles",
-      "hertz"
+      "hertz",
+      "how often",
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "rarely",
+      "seldom"
     ],
     "vowel": "𐑵",
     "suffix": "𐑜"
@@ -5827,7 +5843,7 @@
   },
   "i:1037": {
     "word": "𐑵𐑙𐑒",
-    "definition": "The fundamental composition and unity of a whole; underlying structure.",
+    "definition": "The fundamental composition and unity of a whole; underlying structure. Also shape or form.",
     "group": "Structure & Order",
     "rank": 392,
     "translations": [
@@ -5836,7 +5852,9 @@
       "makeup",
       "fabric",
       "constitution",
-      "framework"
+      "framework",
+      "shape",
+      "form"
     ],
     "vowel": "𐑵",
     "suffix": "𐑙𐑒"
@@ -6372,7 +6390,7 @@
   },
   "i:1664": {
     "word": "𐑬𐑚",
-    "definition": "Tools or methods used for protection, offense, or influence.",
+    "definition": "A tool, device, or machine — an instrument made for a purpose, including weapons for protection or offense.",
     "group": "Danger & Protection",
     "rank": 432,
     "translations": [
@@ -6381,7 +6399,11 @@
       "instrument",
       "arms",
       "defense",
-      "means"
+      "means",
+      "device",
+      "machine",
+      "equipment",
+      "gadget"
     ],
     "vowel": "𐑬",
     "suffix": "𐑚"
@@ -7193,5 +7215,80 @@
     ],
     "vowel": "𐑸",
     "suffix": "𐑮𐑗 𐑮𐑡"
+  },
+  "i:1934": {
+    "word": "𐑽𐑗",
+    "definition": "What / which — asks about or marks an unknown thing; the question word for things. With person (i:0087): who.",
+    "group": "Particles & Markers",
+    "rank": 491,
+    "translations": [
+      "what",
+      "which",
+      "what kind",
+      "whatever"
+    ],
+    "vowel": "𐑽",
+    "suffix": "𐑮𐑗 𐑮𐑡"
+  },
+  "i:1935": {
+    "word": "𐑹𐑡",
+    "definition": "Why — asks about or marks the reason; for what reason.",
+    "group": "Particles & Markers",
+    "rank": 492,
+    "translations": [
+      "why",
+      "for what reason",
+      "how come"
+    ],
+    "vowel": "𐑹",
+    "suffix": "𐑮𐑗 𐑮𐑡"
+  },
+  "i:1936": {
+    "word": "𐑺𐑛",
+    "definition": "A large, imprecise amount; many or much — the counterpart of 𐑹𐑛 (some, a bit). Takes 𐑶/𐑬 for degree.",
+    "group": "Quantity & Degree",
+    "rank": 493,
+    "translations": [
+      "many",
+      "much",
+      "a lot",
+      "lots",
+      "plenty",
+      "numerous"
+    ],
+    "vowel": "𐑺",
+    "suffix": "𐑮𐑑 𐑮𐑛"
+  },
+  "i:1937": {
+    "word": "𐑵𐑜𐑟",
+    "definition": "Hard or difficult; taking much effort or skill — the opposite of easy (i:0473).",
+    "group": "Work, Effort & Outcome",
+    "rank": 494,
+    "translations": [
+      "hard",
+      "difficult",
+      "tough",
+      "challenging",
+      "demanding"
+    ],
+    "vowel": "𐑵",
+    "suffix": "𐑜𐑟"
+  },
+  "i:1938": {
+    "word": "𐑪𐑟𐑛",
+    "definition": "Clothing; what is worn on the body. As verb: to wear, dress, or put on.",
+    "group": "Containment & Connection",
+    "rank": 495,
+    "translations": [
+      "clothes",
+      "clothing",
+      "wear",
+      "dress",
+      "outfit",
+      "garment",
+      "put on"
+    ],
+    "vowel": "𐑪",
+    "suffix": "𐑟𐑛"
   }
 }

@@ -20,14 +20,16 @@
       {
         "id": "i:0004",
         "frequency": 3452,
-        "definition": "Anaphora — a pronoun or referential word that substitutes for a noun or noun phrase already mentioned, pointing to a prior entity in the discourse. Covers 'it', 'this', 'that', 'the aforementioned'. Operates at the level of noun replacement. Distinct from 𐑻 which navigates to a named alias or defined concept.",
+        "definition": "Anaphora — a pronoun or referential word that substitutes for a noun or noun phrase already mentioned, pointing to a prior entity in the discourse. Covers 'it', 'this', 'that', 'the aforementioned'. Operates at the level of noun replacement. Distinct from 𐑻 which navigates to a named alias or defined concept. Plural: these, those.",
         "translations": [
           "this",
           "that",
           "the one",
           "the aforementioned",
           "said",
-          "such"
+          "such",
+          "these",
+          "those"
         ],
         "vowel": "𐑹"
       },
@@ -1341,13 +1343,14 @@
       {
         "id": "i:0744",
         "frequency": 7,
-        "definition": "Costly; requiring significant sacrifice or payment to achieve.",
+        "definition": "Costly; requiring significant sacrifice or payment to achieve. With 𐑬: cheap.",
         "translations": [
           "expensive",
           "costly",
           "dear",
           "price",
-          "cost"
+          "cost",
+          "cheap"
         ],
         "vowel": "𐑴"
       },
@@ -1658,7 +1661,7 @@
   },
   "work_outcome": {
     "label": "Work, Effort & Outcome",
-    "count": 10,
+    "count": 11,
     "ideas": [
       {
         "id": "i:0044",
@@ -1706,14 +1709,13 @@
       {
         "id": "i:0229",
         "frequency": 58,
-        "definition": "An occupation and its associated tools and effort.",
+        "definition": "An occupation or job and the work it involves. With 𐑶: busy.",
         "translations": [
           "job",
           "work",
           "occupation",
           "task",
-          "tool",
-          "effort"
+          "busy"
         ],
         "vowel": "𐑲"
       },
@@ -1751,14 +1753,18 @@
       {
         "id": "i:0450",
         "frequency": 19,
-        "definition": "Consistent hard or manual labor, often under another's direction.",
+        "definition": "Effort; trying or working hard at something — to try, attempt, or strive; hard or manual labor.",
         "translations": [
           "work hard",
           "labor",
           "toil",
           "slave",
           "serve",
-          "grind"
+          "grind",
+          "try",
+          "attempt",
+          "effort",
+          "strive"
         ],
         "vowel": "𐑴"
       },
@@ -1807,6 +1813,19 @@
           "deprived"
         ],
         "vowel": "𐑱"
+      },
+      {
+        "id": "i:1937",
+        "frequency": 0,
+        "definition": "Hard or difficult; taking much effort or skill — the opposite of easy (i:0473).",
+        "translations": [
+          "hard",
+          "difficult",
+          "tough",
+          "challenging",
+          "demanding"
+        ],
+        "vowel": "𐑵"
       }
     ],
     "sound": "𐑜𐑟"
@@ -2131,14 +2150,18 @@
       {
         "id": "i:1664",
         "frequency": 1,
-        "definition": "Tools or methods used for protection, offense, or influence.",
+        "definition": "A tool, device, or machine — an instrument made for a purpose, including weapons for protection or offense.",
         "translations": [
           "weapon",
           "tool",
           "instrument",
           "arms",
           "defense",
-          "means"
+          "means",
+          "device",
+          "machine",
+          "equipment",
+          "gadget"
         ],
         "vowel": "𐑬"
       },
@@ -2587,14 +2610,16 @@
       {
         "id": "i:1037",
         "frequency": 4,
-        "definition": "The fundamental composition and unity of a whole; underlying structure.",
+        "definition": "The fundamental composition and unity of a whole; underlying structure. Also shape or form.",
         "translations": [
           "structure",
           "composition",
           "makeup",
           "fabric",
           "constitution",
-          "framework"
+          "framework",
+          "shape",
+          "form"
         ],
         "vowel": "𐑵"
       }
@@ -2621,14 +2646,17 @@
       {
         "id": "i:0057",
         "frequency": 357,
-        "definition": "A means, resource, or approach that achieves a desired end.",
+        "definition": "A means, resource, or approach that achieves a desired end. As verb: to use or employ.",
         "translations": [
           "solution",
           "means",
           "way",
           "method",
           "answer",
-          "approach"
+          "approach",
+          "use",
+          "employ",
+          "utilize"
         ],
         "vowel": "𐑧"
       },
@@ -2665,14 +2693,16 @@
       {
         "id": "i:0891",
         "frequency": 5,
-        "definition": "The result or outcome of an action or process.",
+        "definition": "The result or outcome of an action or process; what happens. As verb: to happen, occur, result.",
         "translations": [
           "result",
           "outcome",
           "consequence",
           "effect",
           "product",
-          "conclusion"
+          "conclusion",
+          "happen",
+          "occur"
         ],
         "vowel": "𐑴"
       },
@@ -2861,7 +2891,7 @@
   },
   "quantity_degree": {
     "label": "Quantity & Degree",
-    "count": 6,
+    "count": 7,
     "ideas": [
       {
         "id": "i:0008",
@@ -2948,6 +2978,20 @@
           "digit"
         ],
         "vowel": "𐑸"
+      },
+      {
+        "id": "i:1936",
+        "frequency": 0,
+        "definition": "A large, imprecise amount; many or much — the counterpart of 𐑹𐑛 (some, a bit). Takes 𐑶/𐑬 for degree.",
+        "translations": [
+          "many",
+          "much",
+          "a lot",
+          "lots",
+          "plenty",
+          "numerous"
+        ],
+        "vowel": "𐑺"
       }
     ],
     "sound": "𐑮𐑑 𐑮𐑛"
@@ -2959,7 +3003,7 @@
       {
         "id": "i:0338",
         "frequency": 29,
-        "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle. With a whole number: the hour of the day (0–23). With a decimal: the point in daylight (𐑘0 dawn, 𐑘5 noon, 𐑘9 dusk).",
+        "definition": "The period of daylight from sunrise to sunset; a full 24-hour cycle. With a whole number: the hour of the day (0–23). With a decimal: the point in daylight (𐑘0 dawn, 𐑘2 morning, 𐑘5 noon, 𐑘7 afternoon, 𐑘9 dusk).",
         "translations": [
           "day",
           "daytime",
@@ -2971,18 +3015,21 @@
           "daily",
           "everyday",
           "noon",
-          "midday"
+          "midday",
+          "morning",
+          "afternoon"
         ],
         "vowel": "𐑱"
       },
       {
         "id": "i:0325",
         "frequency": 31,
-        "definition": "The period of darkness from sunset to sunrise. With a decimal: the point in the night (𐑘0 just after sunset, 𐑘5 midnight, 𐑘9 just before dawn).",
+        "definition": "The period of darkness from sunset to sunrise. With a decimal: the point in the night (𐑘0 just after sunset, 𐑘1 evening, 𐑘5 midnight, 𐑘9 just before dawn).",
         "translations": [
           "night",
           "nighttime",
-          "midnight"
+          "midnight",
+          "evening"
         ],
         "vowel": "𐑨"
       },
@@ -3120,7 +3167,8 @@
           "preceding",
           "former",
           "already",
-          "early"
+          "early",
+          "ago"
         ],
         "vowel": "𐑹𐑯"
       },
@@ -3404,7 +3452,7 @@
       {
         "id": "i:0514",
         "frequency": 14,
-        "definition": "Being placed or held in a specific location or posture.",
+        "definition": "Being placed or held in a specific location or posture. With 𐑬: sit or lie down; with 𐑶: stand.",
         "translations": [
           "positioned",
           "placed",
@@ -3412,7 +3460,9 @@
           "located",
           "set",
           "fixed",
-          "put"
+          "put",
+          "sit",
+          "stand"
         ],
         "vowel": "𐑷"
       },
@@ -4352,7 +4402,8 @@
           "film",
           "image",
           "picture",
-          "camera"
+          "camera",
+          "movie"
         ],
         "vowel": "𐑪"
       },
@@ -5021,20 +5072,6 @@
         "vowel": "𐑲"
       },
       {
-        "id": "i:0387",
-        "frequency": 25,
-        "definition": "The concept of holding items together for transport or display.",
-        "translations": [
-          "carry",
-          "hold together",
-          "bag",
-          "bundle",
-          "contain",
-          "support"
-        ],
-        "vowel": "𐑪"
-      },
-      {
         "id": "i:0456",
         "frequency": 18,
         "definition": "Able to be grasped by hand or arm.",
@@ -5074,7 +5111,8 @@
           "sack",
           "carry",
           "tote",
-          "luggage"
+          "luggage",
+          "bundle"
         ],
         "vowel": "𐑵"
       },
@@ -5118,9 +5156,25 @@
           "series",
           "sequence",
           "bind",
-          "contact"
+          "contact",
+          "hold together"
         ],
         "vowel": "𐑱"
+      },
+      {
+        "id": "i:1938",
+        "frequency": 0,
+        "definition": "Clothing; what is worn on the body. As verb: to wear, dress, or put on.",
+        "translations": [
+          "clothes",
+          "clothing",
+          "wear",
+          "dress",
+          "outfit",
+          "garment",
+          "put on"
+        ],
+        "vowel": "𐑪"
       }
     ],
     "sound": "𐑟𐑛"
@@ -5778,12 +5832,19 @@
       {
         "id": "i:0932",
         "frequency": 5,
-        "definition": "Rate of repetition per unit time. Base unit: hertz.",
+        "definition": "Frequency — how often something happens. As a measurement: rate of repetition per unit time (hertz). On the everyday 0–9 scale: 0 never, 1–2 rarely, 3–4 sometimes, 5 half the time, 6–7 often, 8 usually, 9 always.",
         "translations": [
           "frequency",
           "rate",
           "cycles",
-          "hertz"
+          "hertz",
+          "how often",
+          "always",
+          "usually",
+          "often",
+          "sometimes",
+          "rarely",
+          "seldom"
         ],
         "vowel": "𐑵"
       }
@@ -5963,7 +6024,7 @@
       {
         "id": "i:0032",
         "frequency": 642,
-        "definition": "Near or adjacent; close in space, time, or relation. With 𐑶: closer, nearer.",
+        "definition": "Near or adjacent; close in space, time, or relation. With 𐑶: closer, nearer. As modifier also: almost, nearly.",
         "translations": [
           "near",
           "close",
@@ -5972,7 +6033,9 @@
           "nearby",
           "proximate",
           "around",
-          "close in"
+          "close in",
+          "almost",
+          "nearly"
         ],
         "vowel": "𐑦"
       },
@@ -6165,7 +6228,7 @@
       {
         "id": "i:0030",
         "frequency": 669,
-        "definition": "The current spatial reference point; the place being indicated.",
+        "definition": "The current spatial reference point; the place being indicated. Negated noun (𐑕): there — somewhere other than here.",
         "translations": [
           "here",
           "this place",
@@ -6299,7 +6362,8 @@
           "leave",
           "depart",
           "go away",
-          "set off"
+          "set off",
+          "away"
         ]
       },
       {
@@ -6341,7 +6405,15 @@
         "id": "sv:𐑬",
         "symbol": "𐑬",
         "frequency": 0,
-        "definition": "Down / lower / decrease — downward; marks −Z direction, division by 10 per step, or decrease. As verb: to lower, decrease, shift down. As noun: fall, decrease. As modifier: downward, less."
+        "definition": "Down / lower / decrease — downward; marks −Z direction, division by 10 per step, or decrease. As verb: to lower, decrease, shift down. As noun: fall, decrease. As modifier: downward, less.",
+        "translations": [
+          "down",
+          "lower",
+          "decrease",
+          "÷10",
+          "under",
+          "below"
+        ]
       },
       {
         "id": "sv:𐑦",
@@ -6363,7 +6435,7 @@
   },
   "question_markers": {
     "label": "Particles & Markers",
-    "count": 6,
+    "count": 8,
     "ideas": [
       {
         "id": "i:1922",
@@ -6431,6 +6503,29 @@
           "solely"
         ],
         "vowel": "𐑸𐑡"
+      },
+      {
+        "id": "i:1934",
+        "frequency": 0,
+        "definition": "What / which — asks about or marks an unknown thing; the question word for things. With person (i:0087): who.",
+        "translations": [
+          "what",
+          "which",
+          "what kind",
+          "whatever"
+        ],
+        "vowel": "𐑽𐑗"
+      },
+      {
+        "id": "i:1935",
+        "frequency": 0,
+        "definition": "Why — asks about or marks the reason; for what reason.",
+        "translations": [
+          "why",
+          "for what reason",
+          "how come"
+        ],
+        "vowel": "𐑹𐑡"
       }
     ],
     "sound": "𐑮𐑗 𐑮𐑡"
