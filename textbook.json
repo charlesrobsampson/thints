@@ -78,7 +78,7 @@
         {
           "id": "prefixes-verbs",
           "title": "Verb prefixes — tense",
-          "body": "Tense verbs use voiced continuant sounds. Mishearing one still tells you 'this is a verb'.\n\n`{{prefix:verb-present-base-symbol}}` = present — 'I eat'\n`{{prefix:verb-past-base-symbol}}` = past — 'I ate'\n`{{prefix:verb-future-base-symbol}}` = future — 'I will eat'\n`{{prefix:verb-progressive-base-symbol}}` = ongoing present — 'I am eating'\n\nNegation:\n`{{prefix:verb-present-negated-symbol}}` = do not\n`{{prefix:verb-past-negated-symbol}}` = did not\n`{{prefix:verb-future-negated-symbol}}` = will not (special form)\n`{{prefix:verb-progressive-negated-symbol}}` = am not",
+          "body": "The root never changes — the prefix carries the tense.\n\n`{{prefix:verb-present-base-symbol}}` = present — 'I eat'\n`{{prefix:verb-past-base-symbol}}` = past — 'I ate'\n`{{prefix:verb-future-base-symbol}}` = future — 'I will eat'\n`{{prefix:verb-progressive-base-symbol}}` = ongoing present — 'I am eating'\n\nNegation:\n`{{prefix:verb-present-negated-symbol}}` = do not\n`{{prefix:verb-past-negated-symbol}}` = did not\n`{{prefix:verb-future-negated-symbol}}` = will not (special form)\n`{{prefix:verb-progressive-negated-symbol}}` = am not",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0317.word}} {{prefix:noun-object-base-symbol}}{{dict:sv:𐑩.word}}",

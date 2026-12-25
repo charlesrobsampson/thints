@@ -2,7 +2,7 @@
   "_comment": "lessons.json — thints language curriculum. Word data is pulled from dictionary.json at runtime using the IDs in wordIds. Only sentences, prompts, and structural metadata are hardcoded here.",
   "meta": {
     "version": 1,
-    "totalLessons": 30,
+    "totalLessons": 34,
     "xpPerLesson": 100,
     "xpPerPracticeCorrect": 20,
     "streakUnit": "day"
@@ -106,7 +106,7 @@
         {
           "id": "g-word-structure",
           "title": "Word structure: suffix + vowel",
-          "body": "Every regular word is built from two pieces: a suffix and a vowel.\n\nThe suffix tells you the topic family — all words ending in {{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}} are about existence and state. The vowel tells you which specific idea within that family.\n\nSo {{dict:i:0001.word}} (alive) and {{dict:i:0010.word}} (life) are in the same family — they're both about existence — but different vowels pick different ideas.",
+          "body": "Every regular word is built from two pieces: a suffix and a vowel.\n\nThe suffix tells you the topic family — all words ending in 𐑯𐑑 are about existence and state. The vowel tells you which specific idea within that family.\n\nSo {{dict:i:0001.word}} (alive) and {{dict:i:0010.word}} (life) are in the same family — they're both about existence — but different vowels pick different ideas.",
           "examples": [
             {
               "shavian": "{{dict:i:0001.word}}",
@@ -118,7 +118,7 @@
                   "meaning": "active/operational"
                 },
                 {
-                  "part": "{{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}}",
+                  "part": "𐑯𐑑",
                   "role": "suffix",
                   "meaning": "existence & state family"
                 }
@@ -134,7 +134,7 @@
                   "meaning": "living/alive"
                 },
                 {
-                  "part": "{{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}}",
+                  "part": "𐑯𐑑",
                   "role": "suffix",
                   "meaning": "existence & state family"
                 }
@@ -150,7 +150,7 @@
                   "meaning": "current/present"
                 },
                 {
-                  "part": "{{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}}",
+                  "part": "𐑯𐑑",
                   "role": "suffix",
                   "meaning": "existence & state family"
                 }
@@ -162,7 +162,7 @@
         {
           "id": "g-suffix-families",
           "title": "44 suffix families",
-          "body": "There are 44 suffix families in thints. When you hear an unfamiliar word, the suffix tells you the topic before you know the specific meaning.\n\nHear a word ending in {{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}}? You know it's about existence or state. Hear {{prefix:verb-future-base-symbol}}{{prefix:modal-ability-base-symbol}}? You know it's a positive emotion. This makes the language highly decodable — even new words give you a clue.",
+          "body": "There are 44 suffix families in thints. When you hear an unfamiliar word, the suffix tells you the topic before you know the specific meaning.\n\nHear a word ending in 𐑯𐑑? You know it's about existence or state. Hear 𐑛𐑟? You know it's a positive emotion. This makes the language highly decodable — even new words give you a clue.",
           "examples": [],
           "textbookRef": "writing-suffixes"
         }
@@ -171,7 +171,7 @@
         {
           "id": "l01-p1",
           "type": "multipleChoice",
-          "prompt": "What does the suffix {{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}} tell you about a word?",
+          "prompt": "What does the suffix 𐑯𐑑 tell you about a word?",
           "options": [
             "It is a verb",
             "It belongs to the existence & state family",
@@ -179,25 +179,25 @@
             "It is plural"
           ],
           "correctIndex": 1,
-          "explanation": "The suffix {{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}} marks the existence & state family. All words with this suffix deal with being, living, or existing."
+          "explanation": "The suffix 𐑯𐑑 marks the existence & state family. All words with this suffix deal with being, living, or existing."
         },
         {
           "id": "l01-p2",
           "type": "multipleChoice",
           "prompt": "Which part of {{dict:i:0001.word}} tells you which specific idea it represents?",
           "options": [
-            "{{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}} — the suffix",
+            "𐑯𐑑 — the suffix",
             "{{dict:sv:𐑩.word}} — the vowel",
             "The whole word together",
             "Neither — it is arbitrary"
           ],
           "correctIndex": 1,
-          "explanation": "The vowel {{dict:sv:𐑩.word}} picks the specific idea (alive/active) within the {{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}} family. Different vowels pick different ideas in the same family."
+          "explanation": "The vowel {{dict:sv:𐑩.word}} picks the specific idea (alive/active) within the 𐑯𐑑 family. Different vowels pick different ideas in the same family."
         },
         {
           "id": "l01-p3",
           "type": "multipleChoice",
-          "prompt": "{{dict:i:0010.word}} and {{dict:i:0001.word}} share the same suffix {{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}}. What does that tell you?",
+          "prompt": "{{dict:i:0010.word}} and {{dict:i:0001.word}} share the same suffix 𐑯𐑑. What does that tell you?",
           "options": [
             "They mean the same thing",
             "They are both about existence and state",
@@ -234,7 +234,7 @@
         {
           "id": "l01-p5",
           "type": "multipleChoice",
-          "prompt": "You see a word ending in {{prefix:verb-future-base-symbol}}{{prefix:modal-ability-base-symbol}} that you have never seen before. What do you know about it before looking it up?",
+          "prompt": "You see a word ending in 𐑛𐑟 that you have never seen before. What do you know about it before looking it up?",
           "options": [
             "Nothing — you need to look it up",
             "It is in the positive emotions family",
@@ -242,7 +242,7 @@
             "It is a number"
           ],
           "correctIndex": 1,
-          "explanation": "The {{prefix:verb-future-base-symbol}}{{prefix:modal-ability-base-symbol}} suffix marks the positive emotions family. Knowing suffixes lets you make an educated guess about any unfamiliar word."
+          "explanation": "The 𐑛𐑟 suffix marks the positive emotions family. Knowing suffixes lets you make an educated guess about any unfamiliar word."
         }
       ]
     },
@@ -420,7 +420,8 @@
         "i:0087",
         "i:0095",
         "i:0108",
-        "i:0139"
+        "i:0139",
+        "i:0356"
       ],
       "grammar": [
         {
@@ -490,9 +491,9 @@
           "type": "multipleChoice",
           "prompt": "{{dict:i:0002.word}} means 'someone'. How do you say 'someone (as the subject)'?",
           "options": [
-            "{{invalid:𐑩𐑙𐑐}}",
+            "𐑩𐑙𐑐",
             "{{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}}",
-            "{{invalid:𐑩𐑐𐑙}}",
+            "𐑩𐑐𐑙",
             "{{dict:i:0002.word}} alone"
           ],
           "correctIndex": 1,
@@ -540,7 +541,7 @@
           "type": "multipleChoice",
           "prompt": "How do you say 'a person (as the subject)'?",
           "options": [
-            "{{invalid:𐑧𐑙𐑐}}",
+            "𐑧𐑙𐑐",
             "{{prefix:noun-subject-base-symbol}}{{dict:i:0087.word}}",
             "{{dict:i:0087.word}}",
             "{{prefix:noun-object-base-symbol}}{{dict:i:0087.word}}"
@@ -651,10 +652,10 @@
           "type": "multipleChoice",
           "prompt": "How do you say 'knows' (present tense verb) using the root {{dict:i:0014.word}}?",
           "options": [
-            "{{invalid:𐑩𐑒𐑑𐑥}}",
+            "𐑩𐑒𐑑𐑥",
             "{{prefix:noun-subject-base-symbol}}{{dict:i:0014.word}}",
             "{{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}",
-            "{{invalid:𐑩𐑥𐑒𐑑}}"
+            "𐑩𐑥𐑒𐑑"
           ],
           "correctIndex": 2,
           "explanation": "{{prefix:verb-present-base-symbol}} (present tense) + {{dict:i:0014.word}} (know) = {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}. Prefixes always attach to the front."
@@ -721,7 +722,7 @@
         {
           "id": "g-object-prefix",
           "title": "Direct object: prefix {{prefix:noun-object-base-symbol}}",
-          "body": "{{prefix:noun-object-base-symbol}} marks the direct object — who or what receives the action directly.\n\nAll noun prefixes use plosive stop sounds: {{prefix:noun-subject-base-symbol}} {{prefix:noun-object-base-symbol}} {{prefix:noun-indirect-base-symbol}} {{prefix:noun-generic-base-symbol}}. If you mishear one for another you still know it's a noun — just the role may be unclear.",
+          "body": "{{prefix:noun-object-base-symbol}} marks the direct object — who or what receives the action directly.\n\nThe role prefixes {{prefix:noun-subject-base-symbol}} {{prefix:noun-object-base-symbol}} {{prefix:noun-indirect-base-symbol}} are all short stop sounds, so you can hear that a noun is coming even if you miss which role.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}",
@@ -775,6 +776,35 @@
                   "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}",
                   "role": "object",
                   "meaning": "this (direct object)"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "prefixes-nouns"
+        },
+        {
+          "id": "g-generic-noun",
+          "title": "Generic noun: prefix {{prefix:noun-generic-base-symbol}}",
+          "body": "{{prefix:noun-generic-base-symbol}} marks a noun without saying what role it plays — a topic, a list item, or a time word that sets the scene for the whole sentence.\n\nA time word at the start of a sentence usually takes {{prefix:noun-generic-base-symbol}}: {{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}} = today, for everything that follows.",
+          "examples": [
+            {
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0040.word}}",
+              "gloss": "today, I speak",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}",
+                  "role": "root",
+                  "meaning": "today (generic noun — sets the time)"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I (subject)"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0040.word}}",
+                  "role": "verb-present",
+                  "meaning": "speak (present)"
                 }
               ]
             }
@@ -838,15 +868,15 @@
         {
           "id": "l05-p5",
           "type": "multipleChoice",
-          "prompt": "All noun prefixes ({{prefix:noun-subject-base-symbol}} {{prefix:noun-object-base-symbol}} {{prefix:noun-indirect-base-symbol}} {{prefix:noun-generic-base-symbol}}) share which acoustic quality?",
+          "prompt": "In {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0022.word}} {{prefix:noun-indirect-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0004.word}} (I describe this to you), which word is the indirect object?",
           "options": [
-            "They are all nasal sounds",
-            "They are all plosive stop sounds",
-            "They are all fricatives",
-            "They are all vowels"
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0022.word}}",
+            "{{prefix:noun-indirect-base-symbol}}{{dict:sv:𐑴.word}}",
+            "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
           ],
-          "correctIndex": 1,
-          "explanation": "All noun prefixes use plosive stop sounds. Mishearing one for another still signals 'noun' — you may not know the exact role but you know it's a noun."
+          "correctIndex": 2,
+          "explanation": "{{prefix:noun-indirect-base-symbol}} marks the indirect object — you, the one the description is for."
         }
       ]
     },
@@ -871,21 +901,16 @@
         {
           "id": "g-negation-operator",
           "title": "The negation operator {{prefix:operator-negation-symbol}}",
-          "body": "{{prefix:operator-negation-symbol}} is an operator — it stacks onto a base prefix to add negation. It always comes first in the stack.\n\nStacking order: negation ({{prefix:operator-negation-symbol}}) + base role ({{prefix:noun-subject-base-symbol}}/{{prefix:noun-object-base-symbol}}/{{prefix:noun-indirect-base-symbol}}/{{prefix:verb-present-base-symbol}}…) + plural ({{prefix:operator-plural-symbol}} if applicable)\n\nSo {{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} means 'not someone (as subject)' — the person doing the action is specifically not that thing.",
+          "body": "{{prefix:operator-negation-symbol}} is an operator — it stacks onto a base prefix to add negation. It always comes first in the stack.\n\nStacking order: negation ({{prefix:operator-negation-symbol}}) + noun role ({{prefix:noun-subject-base-symbol}}/{{prefix:noun-object-base-symbol}}/{{prefix:noun-indirect-base-symbol}}…) + plural ({{prefix:operator-plural-symbol}} if applicable)\n\nSo {{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} means 'not someone (as subject)' — the person doing the action is specifically not that thing.\n\nVerbs have their own negated prefixes instead of a stack. Learn them as pairs:\n{{prefix:verb-present-base-symbol}} does → {{prefix:verb-present-negated-symbol}} doesn't · {{prefix:verb-past-base-symbol}} did → {{prefix:verb-past-negated-symbol}} didn't · {{prefix:verb-future-base-symbol}} will → {{prefix:verb-future-negated-symbol}} won't · {{prefix:verb-progressive-base-symbol}} is doing → {{prefix:verb-progressive-negated-symbol}} isn't doing",
           "examples": [
             {
               "shavian": "{{prefix:verb-present-negated-symbol}}{{dict:i:0014.word}}",
               "gloss": "does not know",
               "breakdown": [
                 {
-                  "part": "{{prefix:operator-negation-symbol}}",
-                  "role": "operator",
-                  "meaning": "negation"
-                },
-                {
-                  "part": "{{prefix:verb-present-base-symbol}}",
+                  "part": "{{prefix:verb-present-negated-symbol}}",
                   "role": "prefix",
-                  "meaning": "present tense"
+                  "meaning": "present, negated (does not)"
                 },
                 {
                   "part": "{{dict:i:0014.word}}",
@@ -921,21 +946,21 @@
         {
           "id": "g-negation-word",
           "title": "The negation word {{dict:i:0013.word}}",
-          "body": "{{dict:i:0013.word}} is a standalone word meaning 'not / no / negate'. It belongs to the Logic & Connectives family (suffix {{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}}).\n\nUse {{dict:i:0013.word}} when you want to negate a whole idea rather than a specific prefix. It is often more natural in spoken sentences.",
+          "body": "{{dict:i:0013.word}} is a standalone word meaning 'not / no'. It belongs to the Logic & Connectives family (suffix 𐑯𐑟).\n\nA negated prefix is the short way. Use {{dict:i:0013.word}} as a modifier ({{prefix:modifier-base-symbol}}{{dict:i:0013.word}}) right after the word it negates when there is no negated prefix — can and must have none — or when you want emphasis.",
           "examples": [
             {
-              "shavian": "{{dict:i:0013.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}}",
               "gloss": "not me",
               "breakdown": [
-                {
-                  "part": "{{dict:i:0013.word}}",
-                  "role": "word",
-                  "meaning": "not / no"
-                },
                 {
                   "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
                   "role": "subject",
                   "meaning": "I (subject)"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}}",
+                  "role": "modifier",
+                  "meaning": "not — modifies the word before it"
                 }
               ]
             }
@@ -955,7 +980,7 @@
             "Marks the indirect object"
           ],
           "correctIndex": 1,
-          "explanation": "{{prefix:operator-negation-symbol}} is the negation operator. It stacks before a base prefix: {{prefix:operator-negation-symbol}} + {{prefix:verb-present-base-symbol}} = negated present verb, {{prefix:operator-negation-symbol}} + {{prefix:noun-subject-base-symbol}} = negated subject."
+          "explanation": "{{prefix:operator-negation-symbol}} is the negation operator. It stacks before a noun prefix: {{prefix:operator-negation-symbol}} + {{prefix:noun-subject-base-symbol}} = negated subject. Verbs use their own negated prefixes instead ({{prefix:verb-present-negated-symbol}} = does not)."
         },
         {
           "id": "l06-p2",
@@ -968,7 +993,7 @@
             "will want (future)"
           ],
           "correctIndex": 1,
-          "explanation": "{{prefix:operator-negation-symbol}} (negation) + {{prefix:verb-present-base-symbol}} (present) + {{dict:i:0015.word}} (want) = does not want."
+          "explanation": "{{prefix:verb-present-negated-symbol}} is the negated present prefix (does not) + {{dict:i:0015.word}} (want) = does not want."
         },
         {
           "id": "l06-p3",
@@ -1010,15 +1035,15 @@
         {
           "id": "l06-p5",
           "type": "multipleChoice",
-          "prompt": "What is the difference between {{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} and {{dict:i:0013.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}}?",
+          "prompt": "What is the difference between {{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} and {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}}?",
           "options": [
-            "No difference — they mean the same thing",
-            "{{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} specifically negates the subject role; {{dict:i:0013.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} negates the idea more broadly",
-            "{{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} is formal, {{dict:i:0013.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} is informal",
-            "{{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} is a verb form, {{dict:i:0013.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} is a noun phrase"
+            "They mean different things",
+            "Same meaning — {{prefix:noun-subject-negated-symbol}} is the short form; the separate word adds emphasis",
+            "{{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} is a verb form",
+            "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}} must come before the noun"
           ],
           "correctIndex": 1,
-          "explanation": "{{prefix:noun-subject-negated-symbol}}{{dict:i:0002.word}} uses the operator to negate the specific subject role. {{dict:i:0013.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} uses the standalone negation word to broadly negate the phrase."
+          "explanation": "Both say 'not someone'. The negated prefix is the shortcut; {{dict:i:0013.word}} after the word is for emphasis or where no negated prefix exists."
         }
       ]
     },
@@ -1043,7 +1068,7 @@
         {
           "id": "g-tense-system",
           "title": "The tense system: {{prefix:verb-present-base-symbol}} {{prefix:verb-past-base-symbol}} {{prefix:verb-future-base-symbol}}",
-          "body": "Three prefixes cover all simple tenses:\n\n{{prefix:verb-present-base-symbol}} — present: I know\n{{prefix:verb-past-base-symbol}} — past: I knew\n{{prefix:verb-future-base-symbol}} — future: I will know\n\nAll three use voiced nasals and continuants, so even if you mishear one, you know it's a verb in some tense.",
+          "body": "Three prefixes cover all simple tenses:\n\n{{prefix:verb-present-base-symbol}} — present: I know\n{{prefix:verb-past-base-symbol}} — past: I knew\n{{prefix:verb-future-base-symbol}} — future: I will know\n\nThe root never changes — only the prefix does.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}",
@@ -1098,8 +1123,8 @@
         },
         {
           "id": "g-negated-future",
-          "title": "Negated future: {{prefix:verb-future-negated-symbol}}",
-          "body": "The future tense uses {{prefix:operator-plural-symbol}} for negation rather than {{prefix:operator-negation-symbol}}. So 'will not' is {{prefix:verb-future-negated-symbol}}, not {{prefix:operator-negation-symbol}}{{prefix:verb-future-base-symbol}}.\n\nThis is one of the few irregular forms. In the future verb slot, {{prefix:operator-plural-symbol}} is repurposed as negation instead of plural. Context (verb position in the sentence) disambiguates.",
+          "title": "Negated tenses",
+          "body": "Each tense has its own negated prefix:\n\n{{prefix:verb-present-negated-symbol}} — does not · {{prefix:verb-past-negated-symbol}} — did not · {{prefix:verb-future-negated-symbol}} — will not\n\nThey are separate sounds, not {{prefix:operator-negation-symbol}} stacked onto the tense, so they stay short.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-future-negated-symbol}}{{dict:i:0014.word}}",
@@ -1114,6 +1139,22 @@
                   "part": "{{prefix:verb-future-negated-symbol}}{{dict:i:0014.word}}",
                   "role": "verb-future-neg",
                   "meaning": "will not know"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-past-negated-symbol}}{{dict:i:0014.word}}",
+              "gloss": "I did not know",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I (subject)"
+                },
+                {
+                  "part": "{{prefix:verb-past-negated-symbol}}{{dict:i:0014.word}}",
+                  "role": "verb-past",
+                  "meaning": "did not know"
                 }
               ]
             }
@@ -1205,8 +1246,8 @@
       "unit": "unit-2",
       "order": 9,
       "title": "Time words",
-      "subtitle": "The {{prefix:verb-past-base-symbol}}{{prefix:verb-future-base-symbol}} suffix family",
-      "description": "The {{prefix:verb-past-base-symbol}}{{prefix:verb-future-base-symbol}} suffix family covers time — when things happen, how long they last, and their sequence.",
+      "subtitle": "The 𐑯𐑛 suffix family",
+      "description": "The 𐑯𐑛 suffix family covers time — when things happen, how long they last, and their sequence.",
       "estimatedMinutes": 7,
       "xp": 100,
       "badge": null,
@@ -1222,8 +1263,8 @@
       "grammar": [
         {
           "id": "g-time-family",
-          "title": "The {{prefix:verb-past-base-symbol}}{{prefix:verb-future-base-symbol}} time family",
-          "body": "All words ending in {{prefix:verb-past-base-symbol}}{{prefix:verb-future-base-symbol}} deal with time in the abstract — when something happens, how long it lasts, and sequencing. These are different from clock time (that comes in the Time — Measurement & Cycles group).\n\nTime words often appear without prefixes when used as sentence-level markers.",
+          "title": "The 𐑯𐑛 time family",
+          "body": "All words ending in 𐑯𐑛 deal with time in the abstract — when something happens, how long it lasts, and sequencing. These are different from clock time (that comes in the Time — Measurement & Cycles group).\n\nTime words often appear without prefixes when used as sentence-level markers.",
           "examples": [
             {
               "shavian": "{{dict:i:0006.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}",
@@ -1256,13 +1297,13 @@
           "type": "multipleChoice",
           "prompt": "What suffix family covers abstract time concepts?",
           "options": [
-            "{{prefix:verb-past-base-symbol}}{{prefix:noun-object-base-symbol}}",
-            "{{prefix:verb-past-base-symbol}}{{prefix:verb-future-base-symbol}}",
-            "{{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}}",
-            "{{prefix:verb-future-base-symbol}}{{prefix:modal-ability-base-symbol}}"
+            "𐑯𐑑",
+            "𐑯𐑛",
+            "𐑯𐑟",
+            "𐑛𐑟"
           ],
           "correctIndex": 1,
-          "explanation": "{{prefix:verb-past-base-symbol}}{{prefix:verb-future-base-symbol}} is the time — abstract & sequence family."
+          "explanation": "𐑯𐑛 is the time — abstract & sequence family."
         },
         {
           "id": "l08-p2",
@@ -1319,7 +1360,7 @@
           "type": "multipleChoice",
           "prompt": "How would you say 'soon, I will speak'?",
           "options": [
-            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-future-base-symbol}}{{dict:i:0040.word}} {{dict:i:0042.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0040.word}} {{dict:i:0042.word}}",
             "{{dict:i:0042.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-future-base-symbol}}{{dict:i:0040.word}}",
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{dict:i:0042.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0040.word}}",
             "{{dict:i:0042.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0040.word}}"
@@ -1334,8 +1375,8 @@
       "unit": "unit-2",
       "order": 10,
       "title": "Logic and connectives",
-      "subtitle": "The {{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}} suffix family",
-      "description": "The {{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}} family handles logical relationships — of, not, because, condition, and more.",
+      "subtitle": "The 𐑯𐑟 suffix family",
+      "description": "The 𐑯𐑟 family handles logical relationships — of, not, because, condition, and more.",
       "estimatedMinutes": 8,
       "xp": 100,
       "badge": null,
@@ -1350,8 +1391,8 @@
       "grammar": [
         {
           "id": "g-logic-family",
-          "title": "The {{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}} logic family",
-          "body": "The {{prefix:verb-past-base-symbol}}{{prefix:modal-ability-base-symbol}} suffix family covers logical connectives — the words that link ideas. You already know {{dict:i:0013.word}} (not) from L6. This family includes of/between, yet/still, condition, because, and then.\n\nThese words often appear without prefixes, serving as sentence-level connectors.",
+          "title": "The 𐑯𐑟 logic family",
+          "body": "The 𐑯𐑟 suffix family covers logical connectives — the words that link ideas. You already know {{dict:i:0013.word}} (not) from L6. This family includes of/between, yet/still, condition, because, and then.\n\nThese words often appear without prefixes, serving as sentence-level connectors.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0062.word}}",
@@ -1432,7 +1473,7 @@
         {
           "id": "l09-p4",
           "type": "multipleChoice",
-          "prompt": "How would you say 'I know, but I do not want'?",
+          "prompt": "How would you say 'I know, yet I do not want'?",
           "options": [
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0011.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}",
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:0013.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}",
@@ -1481,23 +1522,18 @@
           "body": "{{prefix:modifier-base-symbol}} is the only modifier prefix. One prefix covers both adjectives and adverbs — position determines which reading applies.\n\n{{prefix:modifier-base-symbol}} after a noun = adjective ('dog big' = a big dog)\n{{prefix:modifier-base-symbol}} after a verb = adverb ('runs quickly')\n\nA modifier always attaches to the word right before it, so its target is never ambiguous. Quantity and possession ({{prefix:quantity-base-symbol}}) are the exception: they go in front.\n\nThe negated form is {{prefix:modifier-negated-symbol}}, not {{prefix:operator-negation-symbol}}{{prefix:modifier-base-symbol}} — {{prefix:modifier-negated-symbol}} is its own dedicated sound for negated modifiers.",
           "examples": [
             {
-              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:0027.word}} {{dict:i:0002.word}}",
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} {{prefix:modifier-base-symbol}}{{dict:i:0027.word}}",
               "gloss": "a big something",
               "breakdown": [
                 {
-                  "part": "{{prefix:noun-subject-base-symbol}}",
-                  "role": "prefix",
-                  "meaning": "subject"
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}}",
+                  "role": "subject",
+                  "meaning": "something (subject)"
                 },
                 {
-                  "part": "{{dict:i:0027.word}}",
-                  "role": "root",
-                  "meaning": "great / big"
-                },
-                {
-                  "part": "{{dict:i:0002.word}}",
-                  "role": "root",
-                  "meaning": "someone / something"
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}}",
+                  "role": "modifier",
+                  "meaning": "big (adjective — follows the noun)"
                 }
               ]
             },
@@ -1633,7 +1669,7 @@
         {
           "id": "g-progressive",
           "title": "Progressive aspect: {{prefix:verb-progressive-base-symbol}}",
-          "body": "{{prefix:verb-progressive-base-symbol}} marks an ongoing or continuous action — 'I am knowing' / 'I am wanting'. It is the present progressive by default.\n\n{{prefix:verb-progressive-base-symbol}} alone covers the most common case. Past and future progressive use the ticked sounds ({{prefix:verb-progressive-past-ticked-symbol}} and {{prefix:verb-progressive-future-ticked-symbol}}) which you'll learn later.",
+          "body": "{{prefix:verb-progressive-base-symbol}} marks an ongoing or continuous action — 'I am knowing' / 'I am wanting'. It is the present progressive by default.\n\n{{prefix:verb-progressive-base-symbol}} alone covers the most common case. Past and future progressive use the ticked sounds ({{prefix:verb-progressive-past-ticked-symbol}} and {{prefix:verb-progressive-future-ticked-symbol}}) which you'll learn later.\n\nNegated: {{prefix:verb-progressive-negated-symbol}} = is not doing.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-progressive-base-symbol}}{{dict:i:0014.word}}",
@@ -1750,9 +1786,10 @@
       "xp": 100,
       "badge": "unit-2-complete",
       "wordIds": [
-        "i:0005",
-        "i:0011",
-        "i:0062",
+        "i:0008",
+        "i:0065",
+        "i:0072",
+        "sv:𐑶",
         "i:0074"
       ],
       "grammar": [
@@ -1863,26 +1900,25 @@
     "l13": {
       "id": "l13",
       "unit": "unit-3",
-      "order": 13,
+      "order": 14,
       "title": "Relating things",
-      "subtitle": "Relation & Causation — the {{prefix:verb-present-base-symbol}}{{prefix:noun-subject-base-symbol}} family",
+      "subtitle": "Relation & Causation — the 𐑥𐑐 family",
       "description": "Words about how things relate to each other — belonging, similarity, cause, and result.",
       "estimatedMinutes": 7,
       "xp": 100,
       "badge": null,
       "wordIds": [
-        "i:0036",
-        "i:0041",
+        "i:0028",
+        "i:0033",
         "i:0057",
         "i:0111",
-        "i:0254",
-        "i:0346"
+        "i:0254"
       ],
       "grammar": [
         {
           "id": "g-relation-family",
-          "title": "The {{prefix:verb-present-base-symbol}}{{prefix:noun-subject-base-symbol}} relation family",
-          "body": "The {{prefix:verb-present-base-symbol}}{{prefix:noun-subject-base-symbol}} suffix family covers how things relate — of/belonging, similar/like, solution/means, and cause/result. These words are frequently used as connectors in complex sentences.",
+          "title": "The 𐑥𐑐 relation family",
+          "body": "The 𐑥𐑐 suffix family covers how things relate — of/belonging, similar/like, solution/means, and cause/result. These words are frequently used as connectors in complex sentences.",
           "examples": [
             {
               "shavian": "{{dict:i:0028.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
@@ -1986,9 +2022,9 @@
     "l14": {
       "id": "l14",
       "unit": "unit-3",
-      "order": 14,
+      "order": 15,
       "title": "Quality and value",
-      "subtitle": "Evaluation & Morality — the {{prefix:noun-object-base-symbol}}{{prefix:operator-negation-symbol}} family",
+      "subtitle": "Evaluation & Morality — the 𐑑𐑕 family",
       "description": "Words about quality, standards, and judgment — from ok to outstanding, from value to wrongness.",
       "estimatedMinutes": 7,
       "xp": 100,
@@ -2005,8 +2041,8 @@
       "grammar": [
         {
           "id": "g-evaluation-family",
-          "title": "The {{prefix:noun-object-base-symbol}}{{prefix:operator-negation-symbol}} evaluation family",
-          "body": "The {{prefix:noun-object-base-symbol}}{{prefix:operator-negation-symbol}} suffix family covers evaluation and moral judgment — how good, how appropriate, how valuable something is.\n\nThis family runs from ok/acceptable through great/excellent. The vowel marks the degree and valence.",
+          "title": "The 𐑑𐑕 evaluation family",
+          "body": "The 𐑑𐑕 suffix family covers evaluation and moral judgment — how good, how appropriate, how valuable something is.\n\nThis family runs from ok/acceptable through great/excellent. The vowel marks the degree and valence.",
           "examples": [],
           "textbookRef": "prefixes-modifiers"
         }
@@ -2093,10 +2129,10 @@
     "l15": {
       "id": "l15",
       "unit": "unit-3",
-      "order": 15,
+      "order": 16,
       "title": "Positive emotions",
-      "subtitle": "The {{prefix:verb-future-base-symbol}}{{prefix:modal-ability-base-symbol}} family",
-      "description": "All positive emotions end in {{prefix:verb-future-base-symbol}}{{prefix:modal-ability-base-symbol}}. From delight to love to happiness — recognizing this suffix means you always know you're in emotional territory.",
+      "subtitle": "The 𐑛𐑟 family",
+      "description": "All positive emotions end in 𐑛𐑟. From delight to love to happiness — recognizing this suffix means you always know you're in emotional territory.",
       "estimatedMinutes": 7,
       "xp": 100,
       "badge": null,
@@ -2236,7 +2272,7 @@
     "l16": {
       "id": "l16",
       "unit": "unit-3",
-      "order": 19,
+      "order": 20,
       "title": "Negative emotions",
       "subtitle": "Negative emotion words",
       "description": "The counterparts to L15 — negative emotions and their vocabulary.",
@@ -2369,9 +2405,9 @@
     "l17": {
       "id": "l17",
       "unit": "unit-3",
-      "order": 20,
+      "order": 21,
       "title": "Motion",
-      "subtitle": "Motion & Movement — the {{prefix:modifier-base-symbol}}{{prefix:noun-object-base-symbol}} family",
+      "subtitle": "Motion & Movement — the 𐑖𐑑 family",
       "description": "Words about how things move — direction, speed, travel.",
       "estimatedMinutes": 7,
       "xp": 100,
@@ -2460,7 +2496,7 @@
         {
           "id": "l17-p3",
           "type": "multipleChoice",
-          "prompt": "How do you say 'the dog ran' (past)?",
+          "prompt": "How do you say 'the dog moved' (past)?",
           "options": [
             "{{prefix:verb-past-base-symbol}}{{dict:i:0109.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}",
             "{{prefix:verb-present-base-symbol}}{{dict:i:0109.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}",
@@ -2468,7 +2504,7 @@
             "{{prefix:noun-subject-base-symbol}}{{dict:i:0109.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0356.word}}"
           ],
           "correctIndex": 0,
-          "explanation": "Past + move ({{dict:i:0109.word}}) + the dog as subject. Run and move share the same root — {{dict:i:0109.word}} covers general motion."
+          "explanation": "Past + move ({{dict:i:0109.word}}) + the dog as subject."
         },
         {
           "id": "l17-p4",
@@ -2501,7 +2537,7 @@
     "l18": {
       "id": "l18",
       "unit": "unit-3",
-      "order": 21,
+      "order": 22,
       "title": "Place and space",
       "subtitle": "Place & Dwelling + Axes & Dimensions",
       "description": "Spatial language — where things are and how they relate in space.",
@@ -2644,7 +2680,7 @@
     "l19": {
       "id": "l19",
       "unit": "unit-3",
-      "order": 22,
+      "order": 23,
       "title": "The body",
       "subtitle": "Body — Basic Parts",
       "description": "Core vocabulary for the human body.",
@@ -2663,8 +2699,8 @@
       "grammar": [
         {
           "id": "g-body-family",
-          "title": "Body words — suffix 𐑜𐑛",
-          "body": "All words ending in 𐑜𐑛 are body parts. Key basic parts:\n{{dict:i:1888.word}} head/skull · {{dict:i:1889.word}} eye/vision · {{dict:i:1890.word}} ear/hearing · {{dict:i:1891.word}} nose/smell · {{dict:i:0472.word}} hand/palm · {{dict:i:0491.word}} hair/fur · {{dict:i:0536.word}} arm/limb",
+          "title": "Body words — suffix 𐑯",
+          "body": "All words ending in 𐑯 are body parts. Key basic parts:\n{{dict:i:1888.word}} head/skull · {{dict:i:1889.word}} eye/vision · {{dict:i:1890.word}} ear/hearing · {{dict:i:1891.word}} nose/smell · {{dict:i:0472.word}} hand/palm · {{dict:i:0491.word}} hair/fur · {{dict:i:0536.word}} arm/limb",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:1889.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0105.word}}",
@@ -2726,12 +2762,12 @@
           "prompt": "What suffix marks the body parts family?",
           "options": [
             "𐑥𐑛",
-            "𐑜𐑛",
+            "𐑯",
             "𐑛𐑟",
             "𐑣'"
           ],
           "correctIndex": 1,
-          "explanation": "𐑜𐑛 is the Body — Basic Parts suffix family."
+          "explanation": "𐑯 is the Body — Basic Parts suffix family."
         },
         {
           "id": "l19-p3",
@@ -2777,7 +2813,7 @@
     "l20": {
       "id": "l20",
       "unit": "unit-3",
-      "order": 23,
+      "order": 24,
       "title": "Social interaction",
       "subtitle": "Social Interaction vocabulary",
       "description": "Greetings, farewells, and the words that make social exchange work.",
@@ -2920,7 +2956,7 @@
     "l21": {
       "id": "l21",
       "unit": "unit-3",
-      "order": 24,
+      "order": 25,
       "title": "Work and effort",
       "subtitle": "Work, Effort & Outcome vocabulary",
       "description": "Doing things, trying, succeeding, and failing.",
@@ -3053,7 +3089,7 @@
     "l22": {
       "id": "l22",
       "unit": "unit-3",
-      "order": 25,
+      "order": 26,
       "title": "Nature",
       "subtitle": "Nature & Elements vocabulary",
       "description": "The natural world — elements, living things, and natural phenomena.",
@@ -3072,8 +3108,8 @@
       "grammar": [
         {
           "id": "g-nature-family",
-          "title": "Nature words — suffix 𐑥𐑐𐑑",
-          "body": "The 𐑥𐑐𐑑 suffix family covers natural elements and phenomena.\n\n{{dict:i:0172.word}} fire/flame · {{dict:i:0173.word}} earth/ground · {{dict:i:0326.word}} float/fluid · {{dict:i:0394.word}} cold/harsh · {{dict:i:0495.word}} weather/climate · {{dict:i:0587.word}} sun/solar · {{dict:i:0626.word}} gas/gaseous",
+          "title": "Nature words — suffix 𐑛",
+          "body": "The 𐑛 suffix family covers natural elements and phenomena.\n\n{{dict:i:0172.word}} fire/flame · {{dict:i:0173.word}} earth/ground · {{dict:i:0326.word}} float/fluid · {{dict:i:0394.word}} cold/harsh · {{dict:i:0495.word}} weather/climate · {{dict:i:0587.word}} sun/solar · {{dict:i:0626.word}} gas/gaseous",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:0495.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0109.word}}",
@@ -3160,36 +3196,36 @@
           "type": "multipleChoice",
           "prompt": "What suffix marks the nature/elements family?",
           "options": [
-            "𐑥𐑐",
-            "𐑥𐑐𐑑",
+            "𐑜",
+            "𐑛",
             "𐑯𐑔",
             "𐑖𐑑"
           ],
           "correctIndex": 1,
-          "explanation": "𐑥𐑐𐑑 is the Nature & Elements suffix family."
+          "explanation": "𐑛 is the Nature & Elements suffix family."
         },
         {
           "id": "l22-p5",
           "type": "multipleChoice",
-          "prompt": "How would you say 'the sun is hot' (using {{dict:i:0047.word}} wow/delight as 'intense')?",
+          "prompt": "How would you say 'the sun is hot'?",
           "options": [
-            "{{prefix:noun-subject-base-symbol}}{{dict:i:0587.word}} {{prefix:modifier-base-symbol}}{{dict:i:0047.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0001.word}}",
-            "{{prefix:verb-present-base-symbol}}{{dict:i:0587.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0047.word}}",
-            "{{prefix:noun-subject-base-symbol}}{{dict:i:0587.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0001.word}} {{prefix:modifier-base-symbol}}{{dict:i:0047.word}}",
-            "{{prefix:modifier-base-symbol}}{{dict:i:0587.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0047.word}}"
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0587.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0172.word}}",
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0587.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0172.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0587.word}} {{prefix:modifier-base-symbol}}{{dict:i:0172.word}}",
+            "{{prefix:modifier-base-symbol}}{{dict:i:0587.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0172.word}}"
           ],
-          "correctIndex": 2,
-          "explanation": "Modifiers go adjacent to what they modify. Sun as subject, is alive/active as verb, intense as modifier on the verb — adjacent to the verb."
+          "correctIndex": 0,
+          "explanation": "A root used as a verb means 'be X': {{prefix:verb-present-base-symbol}}{{dict:i:0172.word}} = is hot (fire/heat). The sun is the subject."
         }
       ]
     },
     "l23": {
       "id": "l23",
       "unit": "unit-4",
-      "order": 26,
+      "order": 27,
       "title": "Can, should, would",
       "subtitle": "Modal prefixes {{prefix:modal-ability-base-symbol}} {{prefix:modal-obligation-base-symbol}} {{prefix:modal-conditional-base-symbol}}",
-      "description": "Modals express ability, obligation, and conditionality. They use voiced obstruents — acoustically verb-adjacent but distinct.",
+      "description": "Modals express ability, obligation, and conditionality. They get their own prefixes, separate from the tenses.",
       "estimatedMinutes": 8,
       "xp": 100,
       "badge": null,
@@ -3204,7 +3240,7 @@
         {
           "id": "g-modals",
           "title": "Modal prefixes: {{prefix:modal-ability-base-symbol}} {{prefix:modal-obligation-base-symbol}} {{prefix:modal-conditional-base-symbol}}",
-          "body": "Three modal prefixes:\n\n{{prefix:modal-ability-base-symbol}} — can / could (ability)\n{{prefix:modal-obligation-base-symbol}} — should / must (obligation)\n{{prefix:modal-conditional-base-symbol}} — would / conditional\n\nNegating ability ({{prefix:modal-ability-base-symbol}}) and obligation ({{prefix:modal-obligation-base-symbol}}) uses a negative modifier word before the modal, not a stacked {{prefix:operator-negation-symbol}} prefix. Only conditional ({{prefix:modal-conditional-base-symbol}}) takes a stacked {{prefix:operator-plural-symbol}}: {{prefix:modal-conditional-negated-symbol}} = would not.",
+          "body": "Three modal prefixes:\n\n{{prefix:modal-ability-base-symbol}} — can / could (ability)\n{{prefix:modal-obligation-base-symbol}} — should / must (obligation)\n{{prefix:modal-conditional-base-symbol}} — would / conditional\n\nNegating ability ({{prefix:modal-ability-base-symbol}}) and obligation ({{prefix:modal-obligation-base-symbol}}) has no negated prefix: put {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} (not) right after the modal verb — {{prefix:modal-ability-base-symbol}}{{dict:sv:𐑩.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} = can't go. Only conditional ({{prefix:modal-conditional-base-symbol}}) takes a stacked {{prefix:operator-plural-symbol}}: {{prefix:modal-conditional-negated-symbol}} = would not.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-ability-base-symbol}}{{dict:i:0014.word}}",
@@ -3279,7 +3315,7 @@
           "options": [
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:operator-negation-symbol}}{{prefix:modal-conditional-base-symbol}}{{dict:i:0014.word}}",
             "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-conditional-negated-symbol}}{{dict:i:0014.word}}",
-            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-conditional-base-symbol}}{{invalid:𐑧𐑯𐑟𐑩𐑒𐑑}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-conditional-base-symbol}}𐑧𐑯𐑟𐑩𐑒𐑑",
             "{{prefix:noun-subject-negated-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-conditional-base-symbol}}{{dict:i:0014.word}}"
           ],
           "correctIndex": 1,
@@ -3291,12 +3327,12 @@
           "prompt": "To say 'I cannot speak', you use...",
           "options": [
             "{{prefix:operator-negation-symbol}}{{prefix:modal-ability-base-symbol}} + root",
-            "A negative modifier word before {{prefix:modal-ability-base-symbol}} + root",
+            "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}} right after {{prefix:modal-ability-base-symbol}} + root",
             "{{prefix:modal-ability-base-symbol}}{{prefix:operator-plural-symbol}} + root",
             "{{dict:i:0013.word}} + {{prefix:modal-ability-base-symbol}} + root, always"
           ],
           "correctIndex": 1,
-          "explanation": "Ability ({{prefix:modal-ability-base-symbol}}) and obligation ({{prefix:modal-obligation-base-symbol}}) negate with a modifier word before them, not a stacked prefix. {{prefix:modal-conditional-base-symbol}} is the only modal that takes a stacked negation ({{prefix:modal-conditional-negated-symbol}})."
+          "explanation": "Ability ({{prefix:modal-ability-base-symbol}}) and obligation ({{prefix:modal-obligation-base-symbol}}) have no negated prefix, so {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} follows the modal verb. {{prefix:modal-conditional-base-symbol}} is the only modal with a negated prefix ({{prefix:modal-conditional-negated-symbol}})."
         },
         {
           "id": "l23-p4",
@@ -3325,22 +3361,22 @@
         {
           "id": "l23-p5",
           "type": "multipleChoice",
-          "prompt": "What acoustic quality do modal prefixes {{prefix:modal-ability-base-symbol}} {{prefix:modal-obligation-base-symbol}} {{prefix:modal-conditional-base-symbol}} share?",
+          "prompt": "How do you say 'I can't speak'?",
           "options": [
-            "They are all plosive stops",
-            "They are all voiced obstruents",
-            "They are all nasal sounds",
-            "They are all vowels"
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:operator-negation-symbol}}{{prefix:modal-ability-base-symbol}}{{dict:i:0040.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-ability-base-symbol}}{{dict:i:0040.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} {{prefix:modal-ability-base-symbol}}{{dict:i:0040.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-ability-base-symbol}}{{prefix:operator-plural-symbol}}{{dict:i:0040.word}}"
           ],
           "correctIndex": 1,
-          "explanation": "Modal prefixes use voiced obstruents — acoustically verb-adjacent but distinct enough to be recognizable as modals."
+          "explanation": "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}} modifies the word right before it. After the modal verb it means can't; after {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} it would mean 'not I'."
         }
       ]
     },
     "l24": {
       "id": "l24",
       "unit": "unit-4",
-      "order": 27,
+      "order": 28,
       "title": "Commands",
       "subtitle": "Do! and Do not! — prefixes {{prefix:verb-command-do-symbol}} and {{prefix:verb-command-do-not-symbol}}",
       "description": "The imperative — telling someone to do or not do something. Phonetically distinct from all other verb prefixes.",
@@ -3393,7 +3429,7 @@
               ]
             },
             {
-              "shavian": "{{prefix:verb-command-do-symbol}}{{dict:i:0040.word}} {{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
+              "shavian": "{{prefix:verb-command-do-symbol}}{{dict:i:0040.word}} {{prefix:noun-indirect-base-symbol}}{{dict:sv:𐑰.word}}",
               "gloss": "Talk to me!",
               "breakdown": [
                 {
@@ -3407,9 +3443,9 @@
                   "meaning": "speak/say"
                 },
                 {
-                  "part": "{{prefix:noun-object-base-symbol}}",
+                  "part": "{{prefix:noun-indirect-base-symbol}}",
                   "role": "prefix",
-                  "meaning": "object"
+                  "meaning": "indirect object (to)"
                 },
                 {
                   "part": "{{dict:sv:𐑰.word}}",
@@ -3503,7 +3539,7 @@
     "l25": {
       "id": "l25",
       "unit": "unit-4",
-      "order": 28,
+      "order": 29,
       "title": "Subordinate clauses",
       "subtitle": "I know that you like food",
       "description": "How to embed one clause inside another — 'I know that you want...'",
@@ -3521,7 +3557,7 @@
         {
           "id": "g-clause-opener",
           "title": "Clause opener: {{dict:i:1933.word}}",
-          "body": "The word {{dict:i:1933.word}} (that/which) opens a subordinate clause — a phrase like 'that she went' or 'which I found'. Everything inside the clause follows {{dict:i:1933.word}} and stays grouped together.\n\nInside the clause, verbs use whichever tense prefix makes the most sense for the contex. Nouns use their normal prefixes ({{prefix:noun-subject-base-symbol}}, {{prefix:noun-object-base-symbol}}, etc.).",
+          "body": "The word {{dict:i:1933.word}} (that/which) opens a subordinate clause — a phrase like 'that she went' or 'which I found'. Everything inside the clause follows {{dict:i:1933.word}} and stays grouped together.\n\nInside the clause, verbs use whichever tense prefix makes the most sense for the context. Nouns use their normal prefixes ({{prefix:noun-subject-base-symbol}}, {{prefix:noun-object-base-symbol}}, etc.).",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:1933.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0109.word}}",
@@ -3636,7 +3672,7 @@
     "l26": {
       "id": "l26",
       "unit": "unit-4",
-      "order": 29,
+      "order": 30,
       "title": "Reported speech",
       "subtitle": "The evidential {{prefix:evidential-reportative-base-symbol}}",
       "description": "Marking whether you witnessed something directly or are reporting what you heard.",
@@ -3773,7 +3809,7 @@
     "l27": {
       "id": "l27",
       "unit": "unit-4",
-      "order": 30,
+      "order": 31,
       "title": "Was doing, will be doing",
       "subtitle": "Ticked progressive: {{prefix:verb-progressive-past-ticked-symbol}} {{prefix:verb-progressive-future-ticked-symbol}} {{prefix:verb-progressive-emphatic-ticked-symbol}}",
       "description": "Extending the progressive to past and future tenses using ticked consonants.",
@@ -3791,7 +3827,7 @@
         {
           "id": "g-ticked-progressive",
           "title": "Past and future progressive with ticked sounds",
-          "body": "The regular progressive {{prefix:verb-progressive-base-symbol}} covers ongoing present ('I am doing'). For ongoing past and future, ticked sounds take over — they're rare, so they're saved for these low-frequency forms.\n\n{{prefix:verb-progressive-past-ticked-symbol}} = was doing (ongoing past)\n{{prefix:verb-progressive-future-ticked-symbol}} = will be doing (ongoing future)\n{{prefix:verb-progressive-emphatic-ticked-symbol}} = am doing right now (emphatic present)\n\nNegation follows the same pattern as the base progressive: stack {{prefix:operator-negation-symbol}} before.",
+          "body": "The regular progressive {{prefix:verb-progressive-base-symbol}} covers ongoing present ('I am doing'). For ongoing past and future, ticked sounds take over — they're rare, so they're saved for these low-frequency forms.\n\n{{prefix:verb-progressive-past-ticked-symbol}} = was doing (ongoing past)\n{{prefix:verb-progressive-future-ticked-symbol}} = will be doing (ongoing future)\n{{prefix:verb-progressive-emphatic-ticked-symbol}} = am doing right now (emphatic present)\n\nThese have no negated prefixes: add {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} right after the verb.",
           "examples": [
             {
               "shavian": "{{prefix:verb-progressive-past-ticked-symbol}}{{dict:i:0040.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}",
@@ -3920,7 +3956,7 @@
     "l28": {
       "id": "l28",
       "unit": "unit-4",
-      "order": 31,
+      "order": 32,
       "title": "Advanced numbers",
       "subtitle": "Fractions, measurement, and the number system in context",
       "description": "Building on the basics from the numbers lesson — fractions, physical measurement, and how numbers combine with other words to express precise quantities.",
@@ -3966,7 +4002,7 @@
         {
           "id": "g-measurement",
           "title": "Physical measurement",
-          "body": "Each physical dimension has its own root word in the 𐑐𐑑𐑕 family. The base value is always a standard metric unit. Scale with {{dict:sv:𐑶.word}} and {{dict:sv:𐑬.word}}:\n\n{{dict:i:0812.word}} = length (meter) · {{dict:i:0291.word}} = mass (gram) · {{dict:i:1913.word}} = temperature (°C)",
+          "body": "Each physical dimension has its own root word in the 𐑜 family. The base value is always a standard metric unit. Scale with {{dict:sv:𐑶.word}} and {{dict:sv:𐑬.word}}:\n\n{{dict:i:0812.word}} = length (meter) · {{dict:i:0291.word}} = mass (gram) · {{dict:i:1913.word}} = temperature (°C)",
           "examples": [
             {
               "shavian": "{{dict:i:0812.word}} {{dict:sv:𐑶.word}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
@@ -3995,7 +4031,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
+              "shavian": "{{dict:i:1913.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
               "gloss": "20°C",
               "breakdown": [
                 {
@@ -4004,24 +4040,19 @@
                   "meaning": "temperature"
                 },
                 {
-                  "part": "{{prefix:number-integer-end-base-symbol}}",
-                  "role": "prefix",
-                  "meaning": "end"
-                },
-                {
                   "part": "{{dict:i:d2.word}}",
                   "role": "root",
-                  "meaning": "2"
+                  "meaning": "2 (bare)"
                 },
                 {
                   "part": "{{prefix:number-integer-end-base-symbol}}",
                   "role": "prefix",
-                  "meaning": "end"
+                  "meaning": "end of number"
                 },
                 {
                   "part": "{{dict:i:0083.word}}",
                   "role": "root",
-                  "meaning": "0"
+                  "meaning": "0 — last digit"
                 }
               ]
             }
@@ -4097,20 +4128,20 @@
           "type": "multipleChoice",
           "prompt": "How do you say '20°C'?",
           "options": [
-            "{{dict:i:1913.word}} {{dict:i:d2.word}} {{dict:i:0083.word}}",
+            "{{dict:i:1913.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
             "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}}",
             "{{dict:i:d2.word}} {{dict:i:0083.word}} {{dict:i:1913.word}}",
-            "{{dict:i:1913.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}}{{dict:i:0083.word}}"
+            "{{dict:i:1913.word}} {{dict:i:d2.word}} {{dict:i:0083.word}}"
           ],
-          "correctIndex": 1,
-          "explanation": "Temperature word + digits with end markers. 20 = two digits: {{prefix:number-integer-end-base-symbol}}{{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} (each marked in a multi-digit sequence)."
+          "correctIndex": 0,
+          "explanation": "20 is one number, so only its last digit takes {{prefix:number-integer-end-base-symbol}}. Marking both digits would read as two numbers, 2 and 0."
         }
       ]
     },
     "l29": {
       "id": "l29",
       "unit": "unit-5",
-      "order": 32,
+      "order": 33,
       "title": "Complex sentences",
       "subtitle": "Putting it all together",
       "description": "Combining everything — free word order, modifier adjacency, multiple clauses, all tenses.",
@@ -4130,7 +4161,7 @@
         {
           "id": "g-complex",
           "title": "Combining what you know",
-          "body": "Complex sentences in thints are built from the same small set of rules — there are no new mechanisms, just combinations.\n\nFree word order means the same meaning can be expressed in many arrangements. Only modifier adjacency is strict — a modifier must sit right next to what it modifies. If the modifier is taking the place of an adjective or adverb, it follows immediately after the verb or noun. There can be one or many. If it is signifiying a quantity or possession, it goes in front of what it's modifying.\n\nSentences can stack:\n• A main clause + a subordinate clause ({{dict:i:1933.word}} + {{prefix:verb-present-base-symbol}})\n• A statement + an evidential ({{prefix:evidential-reportative-base-symbol}})\n• Multiple noun phrases in any order",
+          "body": "Complex sentences in thints are built from the same small set of rules — there are no new mechanisms, just combinations.\n\nFree word order means the same meaning can be expressed in many arrangements. Only modifier adjacency is strict — a modifier must sit right next to what it modifies. If the modifier is taking the place of an adjective or adverb, it follows immediately after the verb or noun. There can be one or many. If it is signifying a quantity or possession, it goes in front of what it's modifying.\n\nSentences can stack:\n• A main clause + a subordinate clause ({{dict:i:1933.word}} + {{prefix:verb-present-base-symbol}})\n• A statement + an evidential ({{prefix:evidential-reportative-base-symbol}})\n• Multiple noun phrases in any order",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:1933.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
@@ -4267,7 +4298,7 @@
     "l30": {
       "id": "l30",
       "unit": "unit-5",
-      "order": 33,
+      "order": 34,
       "title": "Borrowed words",
       "subtitle": "Alias roots and {{prefix:noun-generic-base-symbol}}",
       "description": "How to bring words from other languages into thints — alias roots, the generic noun prefix, and conversation handles.",
@@ -4284,7 +4315,7 @@
         {
           "id": "g-borrow",
           "title": "Borrowing words: {{dict:fw:𐑽.word}} and aliases",
-          "body": "When you need a word thints doesn't have, use the borrow marker {{dict:fw:𐑽.word}} to introduce it. The borrowed span closes when you assign it an alias word — a short one-syllable handle that works like any regular word.\n\nFive alias words are available: alias:1 · alias:2 · alias:3 · alias:4 · alias:5\n\nOnce assigned, an alias takes any prefix:\n{{prefix:noun-subject-base-symbol}}[alias] · {{prefix:verb-present-base-symbol}}[alias] · {{prefix:modifier-base-symbol}}[alias]",
+          "body": "When you need a word thints doesn't have, use the borrow marker {{dict:fw:𐑽.word}} to introduce it. The borrowed span closes when you assign it an alias word — a short one-syllable handle that works like any regular word.\n\nFive alias words are available: {{dict:alias:1.word}} · {{dict:alias:2.word}} · {{dict:alias:3.word}} · {{dict:alias:4.word}} · {{dict:alias:5.word}}\n\nOnce assigned, an alias takes any prefix:\n{{prefix:noun-subject-base-symbol}}[alias] · {{prefix:verb-present-base-symbol}}[alias] · {{prefix:modifier-base-symbol}}[alias]",
           "examples": [
             {
               "shavian": "{{dict:fw:𐑽.word}} schadenfreude {{dict:alias:3.word}}",
@@ -4540,7 +4571,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:d1.word}} {{dict:i:0083.word}} {{dict:i:d3.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d2.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
+              "shavian": "{{dict:i:d1.word}} {{dict:i:0083.word}} {{prefix:number-integer-end-decimal-follows-symbol}}{{dict:i:d3.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d2.word}} {{dict:i:d2.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d5.word}}",
               "gloss": "103.225",
               "breakdown": [
                 {
@@ -4552,6 +4583,11 @@
                   "part": "{{dict:i:0083.word}}",
                   "role": "root",
                   "meaning": "0"
+                },
+                {
+                  "part": "{{prefix:number-integer-end-decimal-follows-symbol}}",
+                  "role": "prefix",
+                  "meaning": "integer ends, decimal follows"
                 },
                 {
                   "part": "{{dict:i:d3.word}}",
@@ -4810,7 +4846,7 @@
     "l-color": {
       "id": "l-color",
       "unit": "unit-3",
-      "order": 16,
+      "order": 17,
       "title": "Color",
       "subtitle": "The numeric color system — {{dict:i:0279.word}}",
       "description": "Color in thints is fully numeric. Three numbers specify any color: hue (0–9), lightness (0–4), and saturation (5–9). No separate words for blue, red, or green — just numbers.",
@@ -4892,7 +4928,7 @@
               ]
             },
             {
-              "shavian": "{{dict:i:0279.word}} {{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d7.word}}",
+              "shavian": "{{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:0083.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d7.word}}",
               "gloss": "brown — orange hue (1), very dark (0), moderate saturation (7)",
               "breakdown": [
                 {
@@ -4901,9 +4937,14 @@
                   "meaning": "color"
                 },
                 {
+                  "part": "{{prefix:number-integer-end-base-symbol}}",
+                  "role": "prefix",
+                  "meaning": "digit end"
+                },
+                {
                   "part": "{{dict:i:d1.word}}",
                   "role": "root",
-                  "meaning": "1 — orange hue (bare)"
+                  "meaning": "1 — orange hue"
                 },
                 {
                   "part": "{{prefix:number-integer-end-base-symbol}}",
@@ -5074,7 +5115,7 @@
           "prompt": "You want to say 'baby blue' — hue 6, very light (4), dull saturation (6). Which is correct?",
           "options": [
             "{{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}}",
-            "{{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}}",
+            "{{dict:i:0279.word}} {{dict:i:d6.word}} {{dict:i:d4.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}}",
             "{{dict:i:0279.word}} {{dict:i:d6.word}} {{dict:i:d4.word}} {{dict:i:d6.word}}",
             "{{dict:i:0279.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d4.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d6.word}}"
           ],
@@ -5086,7 +5127,7 @@
     "l-directions": {
       "id": "l-directions",
       "unit": "unit-3",
-      "order": 17,
+      "order": 18,
       "title": "Directions and space",
       "subtitle": "Egocentric axes and cardinal directions",
       "description": "The language uses a 3D coordinate system centered on the speaker. Learn the three axes, how up/down double as scale operators, and how cardinal directions work as numbers.",
@@ -5274,7 +5315,7 @@
     "l-time-cycles": {
       "id": "l-time-cycles",
       "unit": "unit-3",
-      "order": 18,
+      "order": 19,
       "title": "Time and cycles",
       "subtitle": "Units, numbered days, months and dates, time of day",
       "description": "Time units are regular vocabulary words. Weekdays, months and dates are positions inside a larger cycle — numbers, not names. Time of day is a decimal on the day and night words.",
@@ -5298,19 +5339,9 @@
           "body": "The 𐑯𐑔 suffix family covers time measurement. All eight time units:\n\n{{dict:i:0311.word}} second · {{dict:i:1897.word}} minute · {{dict:i:0577.word}} hour · {{dict:i:0338.word}} day · {{dict:i:0325.word}} night · {{dict:i:1855.word}} week · {{dict:i:1907.word}} month · {{dict:i:1431.word}} year\n\nThese take prefixes like any root word.",
           "examples": [
             {
-              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0577.word}} {{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
-              "gloss": "3 hours (as modifier)",
+              "shavian": "{{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}} {{dict:i:0577.word}}",
+              "gloss": "3 hours",
               "breakdown": [
-                {
-                  "part": "{{prefix:modifier-base-symbol}}",
-                  "role": "prefix",
-                  "meaning": "modifier"
-                },
-                {
-                  "part": "{{dict:i:0577.word}}",
-                  "role": "root",
-                  "meaning": "hour"
-                },
                 {
                   "part": "{{prefix:quantity-base-symbol}}",
                   "role": "prefix",
@@ -5325,6 +5356,11 @@
                   "part": "{{dict:i:d3.word}}",
                   "role": "root",
                   "meaning": "three"
+                },
+                {
+                  "part": "{{dict:i:0577.word}}",
+                  "role": "root",
+                  "meaning": "hour"
                 }
               ]
             }
