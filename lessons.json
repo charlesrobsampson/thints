@@ -2,7 +2,7 @@
   "_comment": "lessons.json — thints language curriculum. Word data is pulled from dictionary.json at runtime using the IDs in wordIds. Only sentences, prompts, and structural metadata are hardcoded here.",
   "meta": {
     "version": 1,
-    "totalLessons": 34,
+    "totalLessons": 36,
     "xpPerLesson": 100,
     "xpPerPracticeCorrect": 20,
     "streakUnit": "day"
@@ -20,7 +20,8 @@
         "l04",
         "l05",
         "l06",
-        "l-numbers"
+        "l-numbers",
+        "l-plurals"
       ]
     },
     {
@@ -34,7 +35,8 @@
         "l09",
         "l10",
         "l11",
-        "l12"
+        "l12",
+        "l-questions"
       ]
     },
     {
@@ -89,7 +91,7 @@
       "unit": "unit-1",
       "order": 1,
       "title": "How words are built",
-      "subtitle": "Suffixes, vowels, and the {{dict:i:0001.suffix}} family",
+      "subtitle": "Suffixes, vowels, and the 𐑯𐑑 family",
       "description": "Every word in thints is built from a suffix (the topic family) and a vowel (which specific idea). Learn to read any word before you know it.",
       "estimatedMinutes": 7,
       "xp": 100,
@@ -698,6 +700,24 @@
           ],
           "correctIndex": 2,
           "explanation": "Word order is mostly free in thints. Because prefixes mark each word's grammatical role, position doesn't carry that information."
+        },
+        {
+          "id": "l04-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"The dog wants.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0356.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0015.word}}"
+          ],
+          "explanation": "The dog is the subject ({{prefix:noun-subject-base-symbol}}), wanting is the verb ({{prefix:verb-present-base-symbol}}). Word order is free, so either order is right."
         }
       ]
     },
@@ -877,6 +897,30 @@
           ],
           "correctIndex": 2,
           "explanation": "{{prefix:noun-indirect-base-symbol}} marks the indirect object — you, the one the description is for."
+        },
+        {
+          "id": "l05-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"You describe this to me.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0022.word}}"
+            ],
+            [
+              "{{prefix:noun-indirect-base-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
+            "{{prefix:noun-indirect-base-symbol}}{{dict:i:0004.word}}"
+          ],
+          "explanation": "You is the subject ({{prefix:noun-subject-base-symbol}}), this is what gets described ({{prefix:noun-object-base-symbol}}), and me receives it ({{prefix:noun-indirect-base-symbol}}). The prefixes carry the roles, so the nouns can go in any order."
         }
       ]
     },
@@ -1044,13 +1088,34 @@
           ],
           "correctIndex": 1,
           "explanation": "Both say 'not someone'. The negated prefix is the shortcut; {{dict:i:0013.word}} after the word is for emphasis or where no negated prefix exists."
+        },
+        {
+          "id": "l06-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"I don't want this.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:verb-present-negated-symbol}}{{dict:i:0015.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+            "{{prefix:noun-subject-negated-symbol}}{{dict:sv:𐑰.word}}"
+          ],
+          "explanation": "Negate the verb with its own prefix: {{prefix:verb-present-negated-symbol}} = does not. {{prefix:noun-subject-negated-symbol}}{{dict:sv:𐑰.word}} would mean \"not me\" — someone else wants it."
         }
       ]
     },
     "l07": {
       "id": "l07",
       "unit": "unit-2",
-      "order": 8,
+      "order": 9,
       "title": "Past and future",
       "subtitle": "Prefixes {{prefix:verb-past-base-symbol}} and {{prefix:verb-future-base-symbol}}",
       "description": "Tense is marked entirely by the verb prefix. The root word never changes — only the prefix does.",
@@ -1058,11 +1123,11 @@
       "xp": 100,
       "badge": null,
       "wordIds": [
-        "i:0014",
-        "i:0015",
-        "i:0040",
-        "i:0022",
-        "i:0047"
+        "i:0105",
+        "i:0549",
+        "i:0261",
+        "i:0029",
+        "i:0317"
       ],
       "grammar": [
         {
@@ -1115,6 +1180,22 @@
                   "part": "{{prefix:verb-future-base-symbol}}{{dict:i:0014.word}}",
                   "role": "verb-future",
                   "meaning": "will know (future)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0317.word}}",
+              "gloss": "she walked",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}",
+                  "role": "subject",
+                  "meaning": "she"
+                },
+                {
+                  "part": "{{prefix:verb-past-base-symbol}}{{dict:i:0317.word}}",
+                  "role": "verb-past",
+                  "meaning": "walked"
                 }
               ]
             }
@@ -1238,13 +1319,55 @@
           ],
           "correctIndex": 1,
           "explanation": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} = you (subject). {{prefix:verb-past-base-symbol}}{{dict:i:0015.word}} = wanted ({{prefix:verb-past-base-symbol}} past + {{dict:i:0015.word}} want). So: you wanted."
+        },
+        {
+          "id": "l07-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"I saw the dog.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:verb-past-base-symbol}}{{dict:i:0105.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0356.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0105.word}}",
+            "{{prefix:verb-future-base-symbol}}{{dict:i:0105.word}}"
+          ],
+          "explanation": "Past tense is {{prefix:verb-past-base-symbol}}. The root {{dict:i:0105.word}} (see) never changes — only the prefix does."
+        },
+        {
+          "id": "l07-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"You will not eat this.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:verb-future-negated-symbol}}{{dict:i:0549.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-future-base-symbol}}{{dict:i:0549.word}}",
+            "{{prefix:verb-past-negated-symbol}}{{dict:i:0549.word}}"
+          ],
+          "explanation": "{{prefix:verb-future-negated-symbol}} is the negated future: will not. {{prefix:verb-past-negated-symbol}} would be did not."
         }
       ]
     },
     "l08": {
       "id": "l08",
       "unit": "unit-2",
-      "order": 9,
+      "order": 10,
       "title": "Time words",
       "subtitle": "The 𐑯𐑛 suffix family",
       "description": "The 𐑯𐑛 suffix family covers time — when things happen, how long they last, and their sequence.",
@@ -1373,7 +1496,7 @@
     "l09": {
       "id": "l09",
       "unit": "unit-2",
-      "order": 10,
+      "order": 11,
       "title": "Logic and connectives",
       "subtitle": "The 𐑯𐑟 suffix family",
       "description": "The 𐑯𐑟 family handles logical relationships — of, not, because, condition, and more.",
@@ -1501,7 +1624,7 @@
     "l10": {
       "id": "l10",
       "unit": "unit-2",
-      "order": 11,
+      "order": 12,
       "title": "Modifiers",
       "subtitle": "Prefix {{prefix:modifier-base-symbol}} — adjectives and adverbs",
       "description": "The prefix {{prefix:modifier-base-symbol}} turns any root into a modifier. Whether it reads as an adjective or adverb depends entirely on what it sits next to.",
@@ -1645,13 +1768,54 @@
           ],
           "correctIndex": 1,
           "explanation": "Because thints word order is otherwise free, the only way to know what a modifier modifies is its physical position next to the target."
+        },
+        {
+          "id": "l10-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"The big dog sees a small cat.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}",
+              "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0105.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0539.word}}",
+              "{{prefix:modifier-base-symbol}}{{dict:i:0052.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0027.word}}",
+            "{{prefix:noun-object-base-symbol}}{{dict:i:0052.word}}"
+          ],
+          "explanation": "Each modifier goes right after the word it modifies: {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}} {{prefix:modifier-base-symbol}}{{dict:i:0027.word}} = big dog. The nouns can move, but each one takes its modifier with it."
+        },
+        {
+          "id": "l10-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"I speak well.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0040.word}}",
+              "{{prefix:modifier-base-symbol}}{{dict:i:0018.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0018.word}}"
+          ],
+          "explanation": "Adverbs are modifiers too: {{prefix:modifier-base-symbol}}{{dict:i:0018.word}} right after the verb turns good into well."
         }
       ]
     },
     "l11": {
       "id": "l11",
       "unit": "unit-2",
-      "order": 12,
+      "order": 13,
       "title": "Ongoing action",
       "subtitle": "Progressive aspect — prefix {{prefix:verb-progressive-base-symbol}}",
       "description": "{{prefix:verb-progressive-base-symbol}} marks ongoing or continuous action. It covers the present progressive and is the most common aspect marker.",
@@ -1659,11 +1823,11 @@
       "xp": 100,
       "badge": null,
       "wordIds": [
-        "i:0014",
-        "i:0015",
-        "i:0040",
-        "i:0022",
-        "i:0047"
+        "i:1471",
+        "i:0218",
+        "i:0229",
+        "i:0092",
+        "i:0249"
       ],
       "grammar": [
         {
@@ -1700,6 +1864,22 @@
                   "part": "{{prefix:verb-progressive-base-symbol}}{{dict:i:0040.word}}",
                   "role": "verb-progressive",
                   "meaning": "speaking (ongoing)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:0539.word}} {{prefix:verb-progressive-base-symbol}}{{dict:i:1471.word}}",
+              "gloss": "the cat is sleeping",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:i:0539.word}}",
+                  "role": "subject",
+                  "meaning": "cat"
+                },
+                {
+                  "part": "{{prefix:verb-progressive-base-symbol}}{{dict:i:1471.word}}",
+                  "role": "verb-progressive",
+                  "meaning": "is sleeping"
                 }
               ]
             }
@@ -1772,13 +1952,52 @@
           ],
           "correctIndex": 2,
           "explanation": "{{prefix:verb-progressive-base-symbol}}{{dict:i:0015.word}} = is wanting (ongoing present progressive). With {{prefix:noun-subject-base-symbol}}{{dict:i:0002.word}} (someone, subject): someone is wanting."
+        },
+        {
+          "id": "l11-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"The cat is sleeping.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:i:0539.word}}"
+            ],
+            [
+              "{{prefix:verb-progressive-base-symbol}}{{dict:i:1471.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-present-base-symbol}}{{dict:i:1471.word}}",
+            "{{prefix:verb-progressive-negated-symbol}}{{dict:i:1471.word}}"
+          ],
+          "explanation": "{{prefix:verb-progressive-base-symbol}} marks something happening right now and still going. {{prefix:verb-present-base-symbol}} would be \"sleeps\" (in general)."
+        },
+        {
+          "id": "l11-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"I am not working now.\"",
+          "answer": [
+            [
+              "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}"
+            ],
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:verb-progressive-negated-symbol}}{{dict:i:0229.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-progressive-base-symbol}}{{dict:i:0229.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0054.word}}"
+          ],
+          "explanation": "A time word sets the scene as a generic noun ({{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}). {{prefix:verb-progressive-negated-symbol}} is the negated ongoing form: is not doing."
         }
       ]
     },
     "l12": {
       "id": "l12",
       "unit": "unit-2",
-      "order": 13,
+      "order": 14,
       "title": "Quantity and possession",
       "subtitle": "Prefix {{prefix:quantity-base-symbol}}",
       "description": "{{prefix:quantity-base-symbol}} marks quantity (how many) when placed before a number, and possession (belonging to) when placed before a pronoun.",
@@ -1894,13 +2113,32 @@
           ],
           "correctIndex": 1,
           "explanation": "{{prefix:quantity-base-symbol}} is context-sensitive: before a digit it means quantity, before a pronoun it means possession."
+        },
+        {
+          "id": "l12-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"My dog is eating.\"",
+          "answer": [
+            [
+              "{{prefix:quantity-base-symbol}}{{dict:sv:𐑰.word}}",
+              "{{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}"
+            ],
+            [
+              "{{prefix:verb-progressive-base-symbol}}{{dict:i:0549.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+            "{{prefix:quantity-base-symbol}}{{dict:i:0356.word}}"
+          ],
+          "explanation": "Possession goes before the noun: {{prefix:quantity-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}} = my dog. The dog keeps its own role prefix."
         }
       ]
     },
     "l13": {
       "id": "l13",
       "unit": "unit-3",
-      "order": 14,
+      "order": 16,
       "title": "Relating things",
       "subtitle": "Relation & Causation — the 𐑥𐑐 family",
       "description": "Words about how things relate to each other — belonging, similarity, cause, and result.",
@@ -2022,7 +2260,7 @@
     "l14": {
       "id": "l14",
       "unit": "unit-3",
-      "order": 15,
+      "order": 17,
       "title": "Quality and value",
       "subtitle": "Evaluation & Morality — the 𐑑𐑕 family",
       "description": "Words about quality, standards, and judgment — from ok to outstanding, from value to wrongness.",
@@ -2129,7 +2367,7 @@
     "l15": {
       "id": "l15",
       "unit": "unit-3",
-      "order": 16,
+      "order": 18,
       "title": "Positive emotions",
       "subtitle": "The 𐑛𐑟 family",
       "description": "All positive emotions end in 𐑛𐑟. From delight to love to happiness — recognizing this suffix means you always know you're in emotional territory.",
@@ -2272,7 +2510,7 @@
     "l16": {
       "id": "l16",
       "unit": "unit-3",
-      "order": 20,
+      "order": 22,
       "title": "Negative emotions",
       "subtitle": "Negative emotion words",
       "description": "The counterparts to L15 — negative emotions and their vocabulary.",
@@ -2405,7 +2643,7 @@
     "l17": {
       "id": "l17",
       "unit": "unit-3",
-      "order": 21,
+      "order": 23,
       "title": "Motion",
       "subtitle": "Motion & Movement — the 𐑖𐑑 family",
       "description": "Words about how things move — direction, speed, travel.",
@@ -2537,7 +2775,7 @@
     "l18": {
       "id": "l18",
       "unit": "unit-3",
-      "order": 22,
+      "order": 24,
       "title": "Place and space",
       "subtitle": "Place & Dwelling + Axes & Dimensions",
       "description": "Spatial language — where things are and how they relate in space.",
@@ -2680,7 +2918,7 @@
     "l19": {
       "id": "l19",
       "unit": "unit-3",
-      "order": 23,
+      "order": 25,
       "title": "The body",
       "subtitle": "Body — Basic Parts",
       "description": "Core vocabulary for the human body.",
@@ -2813,7 +3051,7 @@
     "l20": {
       "id": "l20",
       "unit": "unit-3",
-      "order": 24,
+      "order": 26,
       "title": "Social interaction",
       "subtitle": "Social Interaction vocabulary",
       "description": "Greetings, farewells, and the words that make social exchange work.",
@@ -2956,7 +3194,7 @@
     "l21": {
       "id": "l21",
       "unit": "unit-3",
-      "order": 25,
+      "order": 27,
       "title": "Work and effort",
       "subtitle": "Work, Effort & Outcome vocabulary",
       "description": "Doing things, trying, succeeding, and failing.",
@@ -3089,7 +3327,7 @@
     "l22": {
       "id": "l22",
       "unit": "unit-3",
-      "order": 26,
+      "order": 28,
       "title": "Nature",
       "subtitle": "Nature & Elements vocabulary",
       "description": "The natural world — elements, living things, and natural phenomena.",
@@ -3222,7 +3460,7 @@
     "l23": {
       "id": "l23",
       "unit": "unit-4",
-      "order": 27,
+      "order": 29,
       "title": "Can, should, would",
       "subtitle": "Modal prefixes {{prefix:modal-ability-base-symbol}} {{prefix:modal-obligation-base-symbol}} {{prefix:modal-conditional-base-symbol}}",
       "description": "Modals express ability, obligation, and conditionality. They get their own prefixes, separate from the tenses.",
@@ -3230,11 +3468,11 @@
       "xp": 100,
       "badge": null,
       "wordIds": [
-        "i:0014",
-        "i:0015",
-        "i:0040",
-        "i:0022",
-        "i:0047"
+        "i:0272",
+        "i:0215",
+        "i:0550",
+        "i:0199",
+        "i:0583"
       ],
       "grammar": [
         {
@@ -3287,6 +3525,27 @@
                   "part": "{{prefix:modal-conditional-base-symbol}}{{dict:i:0014.word}}",
                   "role": "modal-conditional",
                   "meaning": "would know"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:modal-ability-base-symbol}}{{dict:i:0272.word}} {{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
+              "gloss": "you can help me",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:modal-ability-base-symbol}}{{dict:i:0272.word}}",
+                  "role": "modal-ability",
+                  "meaning": "can help"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "object",
+                  "meaning": "me"
                 }
               ]
             }
@@ -3370,13 +3629,83 @@
           ],
           "correctIndex": 1,
           "explanation": "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}} modifies the word right before it. After the modal verb it means can't; after {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} it would mean 'not I'."
+        },
+        {
+          "id": "l23-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"I can help you.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:modal-ability-base-symbol}}{{dict:i:0272.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:sv:𐑴.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:modal-obligation-base-symbol}}{{dict:i:0272.word}}",
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0272.word}}"
+          ],
+          "explanation": "{{prefix:modal-ability-base-symbol}} = can / could. The modal takes the place of the tense prefix."
+        },
+        {
+          "id": "l23-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"You must not buy this.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:modal-obligation-base-symbol}}{{dict:i:0215.word}}",
+              "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-present-negated-symbol}}{{dict:i:0215.word}}",
+            "{{dict:i:0013.word}}"
+          ],
+          "explanation": "Must has no negated prefix, so {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} goes right after the modal verb: {{prefix:modal-obligation-base-symbol}}{{dict:i:0215.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}} = must not buy."
+        },
+        {
+          "id": "l23-b3",
+          "type": "buildSentence",
+          "prompt": "Build: \"Would you drink water?\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:modal-conditional-base-symbol}}{{dict:i:0550.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0583.word}}"
+            ],
+            [
+              "{{dict:sv:𐑨.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:modal-ability-base-symbol}}{{dict:i:0550.word}}",
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0583.word}}"
+          ],
+          "explanation": "{{prefix:modal-conditional-base-symbol}} = would. Ending with {{dict:sv:𐑨.word}} (or?) makes it a yes/no question, so {{dict:sv:𐑨.word}} stays at the end.",
+          "fixed": [
+            3
+          ]
         }
       ]
     },
     "l24": {
       "id": "l24",
       "unit": "unit-4",
-      "order": 28,
+      "order": 30,
       "title": "Commands",
       "subtitle": "Do! and Do not! — prefixes {{prefix:verb-command-do-symbol}} and {{prefix:verb-command-do-not-symbol}}",
       "description": "The imperative — telling someone to do or not do something. Phonetically distinct from all other verb prefixes.",
@@ -3384,11 +3713,11 @@
       "xp": 100,
       "badge": null,
       "wordIds": [
-        "i:0040",
-        "i:0015",
-        "i:0014",
-        "i:0022",
-        "i:0047"
+        "i:0249",
+        "i:0178",
+        "i:0176",
+        "sv:𐑩",
+        "i:0317"
       ],
       "grammar": [
         {
@@ -3533,13 +3862,49 @@
           ],
           "correctIndex": 1,
           "explanation": "Commands are addressed to 'you' by default — the command prefix itself implies the subject. Adding an explicit subject is optional for emphasis."
+        },
+        {
+          "id": "l24-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"Listen to me!\"",
+          "answer": [
+            [
+              "{{prefix:verb-command-do-symbol}}{{dict:i:0249.word}}"
+            ],
+            [
+              "{{prefix:noun-indirect-base-symbol}}{{dict:sv:𐑰.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0249.word}}"
+          ],
+          "explanation": "{{prefix:verb-command-do-symbol}} makes a command. Me is the one being listened to, so it takes the indirect prefix {{prefix:noun-indirect-base-symbol}} — the same as \"talk to me\"."
+        },
+        {
+          "id": "l24-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"Don't take this!\"",
+          "answer": [
+            [
+              "{{prefix:verb-command-do-not-symbol}}{{dict:i:0178.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-command-do-symbol}}{{dict:i:0178.word}}",
+            "{{prefix:verb-present-negated-symbol}}{{dict:i:0178.word}}"
+          ],
+          "explanation": "{{prefix:verb-command-do-not-symbol}} = do not. {{prefix:verb-present-negated-symbol}} would be a statement (\"does not take\"), not a command."
         }
       ]
     },
     "l25": {
       "id": "l25",
       "unit": "unit-4",
-      "order": 29,
+      "order": 31,
       "title": "Subordinate clauses",
       "subtitle": "I know that you like food",
       "description": "How to embed one clause inside another — 'I know that you want...'",
@@ -3639,7 +4004,7 @@
             "{{prefix:verb-future-base-symbol}}"
           ],
           "correctIndex": 2,
-          "explanation": "The clause verb should match the tense of the clause. If the clause is explaining something that has already happend, it could use {{prefix:verb-past-base}}. If the clause is explaining something that will be ongoing in the future, it could use {{prefix:verb-progressive-future-ticked}}"
+          "explanation": "The clause verb takes whatever tense fits the clause. If the clause describes something that already happened, it uses {{prefix:verb-past-base-symbol}}. If it describes something that will be ongoing in the future, it uses {{prefix:verb-progressive-future-ticked-symbol}}."
         },
         {
           "id": "l25-p3",
@@ -3672,7 +4037,7 @@
     "l26": {
       "id": "l26",
       "unit": "unit-4",
-      "order": 30,
+      "order": 32,
       "title": "Reported speech",
       "subtitle": "The evidential {{prefix:evidential-reportative-base-symbol}}",
       "description": "Marking whether you witnessed something directly or are reporting what you heard.",
@@ -3809,7 +4174,7 @@
     "l27": {
       "id": "l27",
       "unit": "unit-4",
-      "order": 31,
+      "order": 33,
       "title": "Was doing, will be doing",
       "subtitle": "Ticked progressive: {{prefix:verb-progressive-past-ticked-symbol}} {{prefix:verb-progressive-future-ticked-symbol}} {{prefix:verb-progressive-emphatic-ticked-symbol}}",
       "description": "Extending the progressive to past and future tenses using ticked consonants.",
@@ -3817,11 +4182,11 @@
       "xp": 100,
       "badge": null,
       "wordIds": [
-        "i:0040",
-        "i:0014",
-        "i:0015",
-        "i:0022",
-        "i:0047"
+        "i:0590",
+        "i:0109",
+        "i:0263",
+        "i:0332",
+        "i:1471"
       ],
       "grammar": [
         {
@@ -3868,6 +4233,22 @@
                   "part": "{{prefix:noun-subject-base-symbol}}",
                   "role": "subject",
                   "meaning": "I (subject)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-progressive-future-ticked-symbol}}{{dict:i:0109.word}}",
+              "gloss": "I will be travelling",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:verb-progressive-future-ticked-symbol}}{{dict:i:0109.word}}",
+                  "role": "verb-progressive",
+                  "meaning": "will be moving"
                 }
               ]
             }
@@ -3950,13 +4331,52 @@
           ],
           "correctIndex": 2,
           "explanation": "{{prefix:verb-progressive-emphatic-ticked-symbol}} = ongoing present emphatic — 'am doing right now, at this very moment'. Used for stress and immediacy."
+        },
+        {
+          "id": "l27-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"She was singing.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}"
+            ],
+            [
+              "{{prefix:verb-progressive-past-ticked-symbol}}{{dict:i:0590.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:verb-progressive-base-symbol}}{{dict:i:0590.word}}",
+            "{{prefix:verb-past-base-symbol}}{{dict:i:0590.word}}"
+          ],
+          "explanation": "{{prefix:verb-progressive-past-ticked-symbol}} = was doing. {{prefix:verb-past-base-symbol}} would be the simple past \"sang\"."
+        },
+        {
+          "id": "l27-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"We will be eating dinner.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:verb-progressive-future-ticked-symbol}}{{dict:i:0549.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0332.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+            "{{prefix:verb-future-base-symbol}}{{dict:i:0549.word}}"
+          ],
+          "explanation": "{{prefix:verb-progressive-future-ticked-symbol}} = will be doing. We is plural I: {{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}}."
         }
       ]
     },
     "l28": {
       "id": "l28",
       "unit": "unit-4",
-      "order": 32,
+      "order": 34,
       "title": "Advanced numbers",
       "subtitle": "Fractions, measurement, and the number system in context",
       "description": "Building on the basics from the numbers lesson — fractions, physical measurement, and how numbers combine with other words to express precise quantities.",
@@ -4141,7 +4561,7 @@
     "l29": {
       "id": "l29",
       "unit": "unit-5",
-      "order": 33,
+      "order": 35,
       "title": "Complex sentences",
       "subtitle": "Putting it all together",
       "description": "Combining everything — free word order, modifier adjacency, multiple clauses, all tenses.",
@@ -4298,7 +4718,7 @@
     "l30": {
       "id": "l30",
       "unit": "unit-5",
-      "order": 34,
+      "order": 36,
       "title": "Borrowed words",
       "subtitle": "Alias roots and {{prefix:noun-generic-base-symbol}}",
       "description": "How to bring words from other languages into thints — alias roots, the generic noun prefix, and conversation handles.",
@@ -4846,7 +5266,7 @@
     "l-color": {
       "id": "l-color",
       "unit": "unit-3",
-      "order": 17,
+      "order": 19,
       "title": "Color",
       "subtitle": "The numeric color system — {{dict:i:0279.word}}",
       "description": "Color in thints is fully numeric. Three numbers specify any color: hue (0–9), lightness (0–4), and saturation (5–9). No separate words for blue, red, or green — just numbers.",
@@ -5127,7 +5547,7 @@
     "l-directions": {
       "id": "l-directions",
       "unit": "unit-3",
-      "order": 18,
+      "order": 20,
       "title": "Directions and space",
       "subtitle": "Egocentric axes and cardinal directions",
       "description": "The language uses a 3D coordinate system centered on the speaker. Learn the three axes, how up/down double as scale operators, and how cardinal directions work as numbers.",
@@ -5315,7 +5735,7 @@
     "l-time-cycles": {
       "id": "l-time-cycles",
       "unit": "unit-3",
-      "order": 19,
+      "order": 21,
       "title": "Time and cycles",
       "subtitle": "Units, numbered days, months and dates, time of day",
       "description": "Time units are regular vocabulary words. Weekdays, months and dates are positions inside a larger cycle — numbers, not names. Time of day is a decimal on the day and night words.",
@@ -5621,6 +6041,586 @@
           ],
           "correctIndex": 1,
           "explanation": "Months are positions 1–12 in the year, written after the year word: {{dict:i:1431.word}} {{prefix:number-integer-end-base-symbol}}{{dict:i:d1.word}} = January. There are no month names in thints — just numbers."
+        }
+      ]
+    },
+    "l-plurals": {
+      "id": "l-plurals",
+      "unit": "unit-1",
+      "order": 8,
+      "title": "More than one",
+      "subtitle": "Plural nouns with {{prefix:operator-plural-symbol}}",
+      "description": "Add {{prefix:operator-plural-symbol}} to a noun prefix to make it plural. Verbs never change for number.",
+      "estimatedMinutes": 6,
+      "xp": 100,
+      "badge": null,
+      "wordIds": [
+        "i:0356",
+        "i:0539",
+        "i:0368",
+        "i:0087",
+        "i:0162",
+        "i:0105"
+      ],
+      "grammar": [
+        {
+          "id": "g-plural",
+          "title": "Plural: {{prefix:operator-plural-symbol}} goes last",
+          "body": "{{prefix:operator-plural-symbol}} is the plural sound. It stacks onto the noun prefix and always goes last, after the role sound:\n\n{{prefix:noun-subject-base-symbol}} → {{prefix:noun-subject-plural-symbol}} · {{prefix:noun-object-base-symbol}} → {{prefix:noun-object-plural-symbol}} · {{prefix:noun-indirect-base-symbol}} → {{prefix:noun-indirect-plural-symbol}} · {{prefix:noun-generic-base-symbol}} → {{prefix:noun-generic-plural-symbol}}\n\nThe root stays the same: {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}} = the dog, {{prefix:noun-subject-plural-symbol}}{{dict:i:0356.word}} = the dogs.\n\nNegation still goes first, so a full stack reads negation + role + plural: {{prefix:noun-subject-negated-plural-symbol}}{{dict:i:0356.word}} = not the dogs.",
+          "examples": [
+            {
+              "shavian": "{{prefix:noun-subject-plural-symbol}}{{dict:i:0356.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0105.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0539.word}}",
+              "gloss": "the dogs see the cat",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-plural-symbol}}{{dict:i:0356.word}}",
+                  "role": "subject",
+                  "meaning": "dogs"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0105.word}}",
+                  "role": "verb-present",
+                  "meaning": "see"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0539.word}}",
+                  "role": "object",
+                  "meaning": "cat"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{prefix:noun-object-plural-symbol}}{{dict:i:0368.word}}",
+              "gloss": "I know the children",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}",
+                  "role": "verb-present",
+                  "meaning": "know"
+                },
+                {
+                  "part": "{{prefix:noun-object-plural-symbol}}{{dict:i:0368.word}}",
+                  "role": "object",
+                  "meaning": "children"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "prefixes-nouns"
+        },
+        {
+          "id": "g-plural-pronouns",
+          "title": "Plural pronouns",
+          "body": "Pronouns take {{prefix:operator-plural-symbol}} the same way:\n\n{{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}} = we · {{prefix:noun-object-plural-symbol}}{{dict:sv:𐑰.word}} = us\n{{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑱.word}} = they · {{prefix:noun-object-plural-symbol}}{{dict:sv:𐑱.word}} = them\n\n{{dict:sv:𐑵.word}} is a separate word meaning strictly you and me. Use it when the \"we\" is just the two of you.",
+          "examples": [
+            {
+              "shavian": "{{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{prefix:noun-object-plural-symbol}}{{dict:sv:𐑱.word}}",
+              "gloss": "we know them",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "we"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}",
+                  "role": "verb-present",
+                  "meaning": "know"
+                },
+                {
+                  "part": "{{prefix:noun-object-plural-symbol}}{{dict:sv:𐑱.word}}",
+                  "role": "object",
+                  "meaning": "them"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑵.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+              "gloss": "you and I want",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑵.word}}",
+                  "role": "subject",
+                  "meaning": "you and me"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+                  "role": "verb-present",
+                  "meaning": "want"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "special-reserved"
+        },
+        {
+          "id": "g-plural-verbs",
+          "title": "Verbs and numbers",
+          "body": "{{prefix:operator-plural-symbol}} only stacks on nouns. Verbs never change for number: {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0105.word}} and {{prefix:noun-subject-plural-symbol}}{{dict:i:0356.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0105.word}} use the same verb.\n\nA counted noun uses the number instead of {{prefix:operator-plural-symbol}}. The number takes {{prefix:quantity-base-symbol}} and the noun follows bare, with no role prefix: {{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}} {{dict:i:0356.word}} = 3 dogs.\n\nWatch out for {{prefix:verb-present-base-symbol}} (present tense). It has a {{prefix:operator-plural-symbol}} in it, but it is its own verb prefix — not a plural.",
+          "examples": [
+            {
+              "shavian": "{{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}} {{dict:i:0356.word}}",
+              "gloss": "3 dogs",
+              "breakdown": [
+                {
+                  "part": "{{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}}",
+                  "role": "quantity",
+                  "meaning": "three"
+                },
+                {
+                  "part": "{{dict:i:0356.word}}",
+                  "role": "root",
+                  "meaning": "dog"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "prefixes-quantity"
+        }
+      ],
+      "practice": [
+        {
+          "id": "lpl-p1",
+          "type": "multipleChoice",
+          "prompt": "Where does the plural sound {{prefix:operator-plural-symbol}} go?",
+          "options": [
+            "First, before the role sound",
+            "Last, after the role sound",
+            "At the end of the root",
+            "On the verb"
+          ],
+          "correctIndex": 1,
+          "explanation": "{{prefix:operator-plural-symbol}} always goes last in the noun prefix: {{prefix:noun-subject-base-symbol}} → {{prefix:noun-subject-plural-symbol}}. Negation goes first: {{prefix:noun-subject-negated-plural-symbol}}."
+        },
+        {
+          "id": "lpl-p2",
+          "type": "multipleChoice",
+          "prompt": "How do you say \"the cats\" as an object?",
+          "options": [
+            "{{prefix:noun-object-base-symbol}}{{prefix:operator-plural-symbol}}{{dict:i:0539.word}}",
+            "{{prefix:operator-plural-symbol}}{{prefix:noun-object-base-symbol}}{{dict:i:0539.word}}",
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0539.word}}",
+            "{{prefix:noun-object-base-symbol}}{{dict:i:0539.word}}"
+          ],
+          "correctIndex": 0,
+          "explanation": "Object {{prefix:noun-object-base-symbol}} + plural {{prefix:operator-plural-symbol}} = {{prefix:noun-object-plural-symbol}}. {{prefix:verb-present-base-symbol}}{{dict:i:0539.word}} looks close, but {{prefix:verb-present-base-symbol}} is the present-tense verb prefix."
+        },
+        {
+          "id": "lpl-p3",
+          "type": "multipleChoice",
+          "prompt": "What does {{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}} mean?",
+          "options": [
+            "I",
+            "we",
+            "you and me only",
+            "they"
+          ],
+          "correctIndex": 1,
+          "explanation": "{{dict:sv:𐑰.word}} with the plural sound is we. {{dict:sv:𐑵.word}} is the word for strictly you and me."
+        },
+        {
+          "id": "lpl-p4",
+          "type": "wordMatch",
+          "prompt": "Match each form to its meaning",
+          "pairs": [
+            {
+              "shavian": "{{prefix:noun-subject-plural-symbol}}{{dict:i:0356.word}}",
+              "english": "dogs (subject)"
+            },
+            {
+              "shavian": "{{prefix:noun-object-plural-symbol}}{{dict:i:0356.word}}",
+              "english": "dogs (object)"
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}",
+              "english": "dog (subject)"
+            },
+            {
+              "shavian": "{{prefix:noun-subject-negated-plural-symbol}}{{dict:i:0356.word}}",
+              "english": "not the dogs (subject)"
+            }
+          ],
+          "options": []
+        },
+        {
+          "id": "lpl-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"The children see the dog.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-plural-symbol}}{{dict:i:0368.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0105.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0356.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-subject-base-symbol}}{{dict:i:0368.word}}",
+            "{{prefix:noun-object-plural-symbol}}{{dict:i:0356.word}}"
+          ],
+          "explanation": "Only the children are plural: {{prefix:noun-subject-plural-symbol}}{{dict:i:0368.word}}. The dog is one, so it keeps plain {{prefix:noun-object-base-symbol}}."
+        },
+        {
+          "id": "lpl-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"We know them.\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}"
+            ],
+            [
+              "{{prefix:noun-object-plural-symbol}}{{dict:sv:𐑱.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+            "{{prefix:noun-object-base-symbol}}{{dict:sv:𐑱.word}}"
+          ],
+          "explanation": "We = {{prefix:noun-subject-plural-symbol}}{{dict:sv:𐑰.word}}, them = {{prefix:noun-object-plural-symbol}}{{dict:sv:𐑱.word}}. The verb stays {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} — verbs never change for number."
+        }
+      ]
+    },
+    "l-questions": {
+      "id": "l-questions",
+      "unit": "unit-2",
+      "order": 15,
+      "title": "Asking questions",
+      "subtitle": "Question words, {{dict:sv:𐑨.word}}, and how many",
+      "description": "Question words open the sentence; {{dict:sv:𐑨.word}} at the end turns any statement into a yes/no question.",
+      "estimatedMinutes": 7,
+      "xp": 100,
+      "badge": null,
+      "wordIds": [
+        "i:1934",
+        "i:1923",
+        "i:1922",
+        "i:1935",
+        "i:1924",
+        "i:1936"
+      ],
+      "grammar": [
+        {
+          "id": "g-q-words",
+          "title": "Question words",
+          "body": "Question words are used bare, with no prefix, and usually open the sentence:\n\n{{dict:i:1934.word}} = what · {{dict:i:1923.word}} = where · {{dict:i:1922.word}} = when · {{dict:i:1935.word}} = why · {{dict:i:1924.word}} = how\n\nThe rest is an ordinary statement — no change in word order.\n\nTo ask which or what kind, put {{dict:i:1934.word}} after a noun as a modifier: {{prefix:noun-object-base-symbol}}{{dict:i:0549.word}} {{prefix:modifier-base-symbol}}{{dict:i:1934.word}} = what food.",
+          "examples": [
+            {
+              "shavian": "{{dict:i:1923.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-progressive-base-symbol}}{{dict:sv:𐑩.word}}",
+              "gloss": "Where are you going?",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:1923.word}}",
+                  "role": "word",
+                  "meaning": "where"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-progressive-base-symbol}}{{dict:sv:𐑩.word}}",
+                  "role": "verb-progressive",
+                  "meaning": "going (to)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0549.word}} {{prefix:modifier-base-symbol}}{{dict:i:1934.word}}",
+              "gloss": "What do you want to eat today?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}",
+                  "role": "root",
+                  "meaning": "today"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+                  "role": "verb-present",
+                  "meaning": "want"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0549.word}}",
+                  "role": "object",
+                  "meaning": "eating"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:1934.word}}",
+                  "role": "modifier",
+                  "meaning": "what"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "questions-words"
+        },
+        {
+          "id": "g-q-yesno",
+          "title": "Yes/no questions: end with {{dict:sv:𐑨.word}}",
+          "body": "Turn any statement into a yes/no question by ending it with {{dict:sv:𐑨.word}} (or) — like saying \"you know this, or?\"\n\nIt always goes last.",
+          "examples": [
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0002.word}} {{prefix:modifier-base-symbol}}{{dict:i:0182.word}} {{dict:sv:𐑨.word}}",
+              "gloss": "Do you want something else?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+                  "role": "verb-present",
+                  "meaning": "want"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0002.word}}",
+                  "role": "object",
+                  "meaning": "something"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0182.word}}",
+                  "role": "modifier",
+                  "meaning": "else"
+                },
+                {
+                  "part": "{{dict:sv:𐑨.word}}",
+                  "role": "word",
+                  "meaning": "or? (question)"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "questions-yesno"
+        },
+        {
+          "id": "g-q-howmany",
+          "title": "How many",
+          "body": "{{dict:i:1924.word}} {{dict:i:1936.word}} (how many / how much) asks for a number, and it takes the place a number would. Like {{prefix:quantity-base-symbol}}{{prefix:number-integer-end-base-symbol}}{{dict:i:d3.word}} {{dict:i:0356.word}}, the noun after it has no role prefix.\n\nDon't use {{prefix:quantity-base-symbol}}{{dict:i:1934.word}} for this: {{prefix:quantity-base-symbol}} before a question word is possession, so {{prefix:quantity-base-symbol}}{{dict:i:1934.word}} means whose.",
+          "examples": [
+            {
+              "shavian": "{{prefix:quantity-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0256.word}} {{prefix:verb-present-base-symbol}}{{dict:i:1929.word}} {{dict:i:1924.word}} {{dict:i:1936.word}} {{dict:i:0087.word}}",
+              "gloss": "How many people are in your family?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:quantity-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "possession",
+                  "meaning": "your"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:i:0256.word}}",
+                  "role": "subject",
+                  "meaning": "family"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:1929.word}}",
+                  "role": "verb-present",
+                  "meaning": "is"
+                },
+                {
+                  "part": "{{dict:i:1924.word}}",
+                  "role": "word",
+                  "meaning": "how"
+                },
+                {
+                  "part": "{{dict:i:1936.word}}",
+                  "role": "word",
+                  "meaning": "many"
+                },
+                {
+                  "part": "{{dict:i:0087.word}}",
+                  "role": "word",
+                  "meaning": "people"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0744.word}} {{dict:i:1924.word}} {{dict:i:1936.word}}",
+              "gloss": "How much is it?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}",
+                  "role": "subject",
+                  "meaning": "it"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0744.word}}",
+                  "role": "verb-present",
+                  "meaning": "costs"
+                },
+                {
+                  "part": "{{dict:i:1924.word}}",
+                  "role": "word",
+                  "meaning": "how"
+                },
+                {
+                  "part": "{{dict:i:1936.word}}",
+                  "role": "word",
+                  "meaning": "much"
+                }
+              ]
+            }
+          ],
+          "textbookRef": "questions-howmany"
+        }
+      ],
+      "practice": [
+        {
+          "id": "lq-p1",
+          "type": "multipleChoice",
+          "prompt": "How do you turn a statement into a yes/no question?",
+          "options": [
+            "End it with {{dict:sv:𐑨.word}}",
+            "Start it with {{dict:i:1934.word}}",
+            "Change the word order",
+            "Add {{prefix:operator-plural-symbol}} to the verb"
+          ],
+          "correctIndex": 0,
+          "explanation": "{{dict:sv:𐑨.word}} (or) at the end makes any statement a yes/no question. Nothing else changes."
+        },
+        {
+          "id": "lq-p2",
+          "type": "multipleChoice",
+          "prompt": "What does {{dict:i:1923.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-progressive-base-symbol}}{{dict:sv:𐑩.word}} mean?",
+          "options": [
+            "Where are you going?",
+            "When are you coming?",
+            "Where did you go?",
+            "Why are you going?"
+          ],
+          "correctIndex": 0,
+          "explanation": "{{dict:i:1923.word}} = where, {{prefix:verb-progressive-base-symbol}}{{dict:sv:𐑩.word}} = going (ongoing). Past tense would be {{prefix:verb-past-base-symbol}}{{dict:sv:𐑩.word}}."
+        },
+        {
+          "id": "lq-p3",
+          "type": "multipleChoice",
+          "prompt": "How do you ask \"how many\"?",
+          "options": [
+            "{{dict:i:1924.word}} {{dict:i:1936.word}}",
+            "{{prefix:quantity-base-symbol}}{{dict:i:1934.word}}",
+            "{{dict:i:1934.word}} {{dict:i:1936.word}}",
+            "{{dict:i:1936.word}} {{dict:sv:𐑨.word}}"
+          ],
+          "correctIndex": 0,
+          "explanation": "{{dict:i:1924.word}} {{dict:i:1936.word}} takes the place of a number. {{prefix:quantity-base-symbol}}{{dict:i:1934.word}} means whose."
+        },
+        {
+          "id": "lq-p4",
+          "type": "wordMatch",
+          "prompt": "Match each question word to its meaning",
+          "pairs": [
+            {
+              "shavian": "{{dict:i:1934.word}}",
+              "english": "what"
+            },
+            {
+              "shavian": "{{dict:i:1923.word}}",
+              "english": "where"
+            },
+            {
+              "shavian": "{{dict:i:1922.word}}",
+              "english": "when"
+            },
+            {
+              "shavian": "{{dict:i:1935.word}}",
+              "english": "why"
+            },
+            {
+              "shavian": "{{dict:i:1924.word}}",
+              "english": "how"
+            }
+          ],
+          "options": []
+        },
+        {
+          "id": "lq-b1",
+          "type": "buildSentence",
+          "prompt": "Build: \"Do you know this?\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0014.word}}"
+            ],
+            [
+              "{{prefix:noun-object-base-symbol}}{{dict:i:0004.word}}"
+            ],
+            [
+              "{{dict:sv:𐑨.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{dict:i:1934.word}}",
+            "{{prefix:verb-present-negated-symbol}}{{dict:i:0014.word}}"
+          ],
+          "explanation": "A statement (you know this) plus {{dict:sv:𐑨.word}} at the end. {{dict:sv:𐑨.word}} stays last.",
+          "fixed": [
+            3
+          ]
+        },
+        {
+          "id": "lq-b2",
+          "type": "buildSentence",
+          "prompt": "Build: \"Where did you walk?\"",
+          "answer": [
+            [
+              "{{dict:i:1923.word}}"
+            ],
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:verb-past-base-symbol}}{{dict:i:0317.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{dict:i:1922.word}}",
+            "{{prefix:verb-present-base-symbol}}{{dict:i:0317.word}}"
+          ],
+          "explanation": "The question word opens the sentence, then an ordinary statement: you walked.",
+          "fixed": [
+            0
+          ]
+        },
+        {
+          "id": "lq-b3",
+          "type": "buildSentence",
+          "prompt": "Build: \"How many cats do you see?\"",
+          "answer": [
+            [
+              "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}"
+            ],
+            [
+              "{{prefix:verb-present-base-symbol}}{{dict:i:0105.word}}"
+            ],
+            [
+              "{{dict:i:1924.word}}",
+              "{{dict:i:1936.word}}",
+              "{{dict:i:0539.word}}"
+            ]
+          ],
+          "distractors": [
+            "{{prefix:noun-object-base-symbol}}{{dict:i:0539.word}}",
+            "{{prefix:quantity-base-symbol}}{{dict:i:1934.word}}"
+          ],
+          "explanation": "{{dict:i:1924.word}} {{dict:i:1936.word}} stands where a number would, and the cat after it has no role prefix."
         }
       ]
     }
