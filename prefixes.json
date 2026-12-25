@@ -469,7 +469,7 @@
     {
       "id": "modifier",
       "label": "Modifier",
-      "description": "Adjective or adverb. Position before the modified word determines which reading applies.",
+      "description": "Adjective or adverb. A modifier comes right after the word it modifies: after a noun it reads as an adjective, after a verb as an adverb.",
       "phonetic_class": "fricative",
       "mnemonic": "𐑖 and 𐑠 are fricatives — distinct from all noun and verb prefix families. 𐑠 is the dedicated negated-modifier sound, not 𐑕 stacked onto 𐑖.",
       "lesson_order": 5,

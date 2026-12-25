@@ -145,7 +145,7 @@
         {
           "id": "prefixes-modals",
           "title": "Modals",
-          "body": "Modals express ability, obligation, and conditionality. They use a different sound family — clearly verb-like but unmistakably distinct:\n\n`{{prefix:modal-ability-base-symbol}}` = can / could (ability) — negate with a modifier word\n`{{prefix:modal-obligation-base-symbol}}` = should / must (obligation) — negate with a modifier word\n`{{prefix:modal-conditional-base-symbol}}` = would / conditional\n`{{prefix:modal-conditional-negated-symbol}}` = would not",
+          "body": "Modals express ability, obligation, and conditionality. They use a different sound family — clearly verb-like but unmistakably distinct:\n\n`{{prefix:modal-ability-base-symbol}}` = can / could (ability) — negate with a modifier word\n`{{prefix:modal-obligation-base-symbol}}` = should / must (obligation) — negate with a modifier word\n`{{prefix:modal-conditional-base-symbol}}` = would / conditional\n`{{prefix:modal-conditional-negated-symbol}}` = would not\n\nA negated prefix is a shortcut: use it when one exists (verbs, conditional). Where there is none — can and must — put {{dict:i:0013.word}} (not) right after the modal verb. The full word also works anywhere as emphasis.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-conditional-base-symbol}}{{dict:i:0109.word}} {{dict:sv:𐑦.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0018.word}}",
@@ -183,21 +183,21 @@
         {
           "id": "prefixes-modifiers",
           "title": "Modifiers",
-          "body": "One prefix covers both adjectives and adverbs:\n\n`{{prefix:modifier-base-symbol}}` = modifier (adjective or adverb — depends on position)\n`{{prefix:modifier-negated-symbol}}` = negated modifier (not big / un-)\n\n**The one hard word-order rule:** modifiers must sit directly adjacent to what they modify. Everything else is flexible, but a modifier's target is determined entirely by physical proximity.",
+          "body": "One prefix covers both adjectives and adverbs:\n\n`{{prefix:modifier-base-symbol}}` = modifier (adjective or adverb — depends on position)\n`{{prefix:modifier-negated-symbol}}` = negated modifier (not big / un-)\n\n**The one hard word-order rule:** a modifier comes right after the word it modifies. After a noun it is an adjective; after a verb it is an adverb. Everything else is flexible, but a modifier always attaches to the word right before it. Quantity and possession ({{prefix:quantity-base-symbol}}) are the exception: they go in front.",
           "examples": [
             {
-              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:0356.word}}",
-              "gloss": "a big dog (modifier before noun = adjective)",
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0356.word}} {{prefix:modifier-base-symbol}}{{dict:i:0027.word}}",
+              "gloss": "a big dog (modifier after noun = adjective)",
               "breakdown": [
-                {
-                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}}",
-                  "role": "modifier",
-                  "meaning": "big (adjective)"
-                },
                 {
                   "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0356.word}}",
                   "role": "root",
                   "meaning": "dog"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}}",
+                  "role": "modifier",
+                  "meaning": "big (adjective)"
                 }
               ]
             },
@@ -297,48 +297,48 @@
         {
           "id": "compounds-pattern",
           "title": "Compounds",
-          "body": "Thints keeps its root list small, so most everyday objects and places are built from roots you already know. A compound is a head word that says what kind of thing it is, with one or more modifiers before it that say what it is for. Modifiers sit directly before the head, like any modifier.\n\n**X + place** ({{dict:i:0088.word}}): work place = office · meal place = restaurant · sleep place = hotel · money place = bank\n**X + tool** ({{dict:i:1664.word}}): far-speak tool = phone · mind tool = computer\n**Degree + base:** {{dict:i:0027.word}} {{dict:i:0233.word}} (big car) = bus · {{dict:i:0602.word}} {{dict:i:0372.word}} (sound art) = music\n\nPick the parts a listener would guess. If a thing has no clear parts — a food, a drink, a brand, a currency — borrow it instead.",
+          "body": "Thints keeps its root list small, so most everyday objects and places are built from roots you already know. A compound is a head word that says what kind of thing it is, followed by one or more modifiers that say what it is for. Modifiers sit directly after the head, like any modifier.\n\n**Place + X** ({{dict:i:0088.word}}): place work = office · place meal = restaurant · place sleep = hotel · place money = bank\n**Tool + X** ({{dict:i:1664.word}}): tool speak far = phone · tool mind = computer\n**Base + degree or kind:** {{dict:i:0233.word}} {{dict:i:0027.word}} (car big) = bus · {{dict:i:0372.word}} {{dict:i:0602.word}} (art sound) = music\n\nPick the parts a listener would guess. If a thing has no clear parts — a food, a drink, a brand, a currency — borrow it instead.",
           "examples": [
             {
-              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0229.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
-              "gloss": "office (work place)",
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}} {{prefix:modifier-base-symbol}}{{dict:i:0229.word}}",
+              "gloss": "office (place for work)",
               "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
+                  "role": "root",
+                  "meaning": "place"
+                },
                 {
                   "part": "{{prefix:modifier-base-symbol}}{{dict:i:0229.word}}",
                   "role": "modifier",
                   "meaning": "work"
-                },
-                {
-                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
-                  "role": "root",
-                  "meaning": "place"
                 }
               ]
             },
             {
-              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0332.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
-              "gloss": "restaurant (meal place)",
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}} {{prefix:modifier-base-symbol}}{{dict:i:0332.word}}",
+              "gloss": "restaurant (place for meals)",
               "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
+                  "role": "root",
+                  "meaning": "place"
+                },
                 {
                   "part": "{{prefix:modifier-base-symbol}}{{dict:i:0332.word}}",
                   "role": "modifier",
                   "meaning": "meal"
-                },
-                {
-                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0088.word}}",
-                  "role": "root",
-                  "meaning": "place"
                 }
               ]
             },
             {
-              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0346.word}} {{prefix:modifier-base-symbol}}{{dict:i:0040.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
-              "gloss": "phone (far-speak tool)",
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}} {{prefix:modifier-base-symbol}}{{dict:i:0040.word}} {{prefix:modifier-base-symbol}}{{dict:i:0346.word}}",
+              "gloss": "phone (tool for speaking far)",
               "breakdown": [
                 {
-                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0346.word}}",
-                  "role": "modifier",
-                  "meaning": "far"
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
+                  "role": "root",
+                  "meaning": "tool"
                 },
                 {
                   "part": "{{prefix:modifier-base-symbol}}{{dict:i:0040.word}}",
@@ -346,25 +346,25 @@
                   "meaning": "speak"
                 },
                 {
-                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
-                  "role": "root",
-                  "meaning": "tool"
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0346.word}}",
+                  "role": "modifier",
+                  "meaning": "far"
                 }
               ]
             },
             {
-              "shavian": "{{prefix:modifier-base-symbol}}{{dict:i:0152.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
-              "gloss": "computer (mind tool)",
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}} {{prefix:modifier-base-symbol}}{{dict:i:0152.word}}",
+              "gloss": "computer (tool for the mind)",
               "breakdown": [
-                {
-                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0152.word}}",
-                  "role": "modifier",
-                  "meaning": "mind"
-                },
                 {
                   "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:1664.word}}",
                   "role": "root",
                   "meaning": "tool"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0152.word}}",
+                  "role": "modifier",
+                  "meaning": "mind"
                 }
               ]
             }
@@ -596,7 +596,7 @@
         {
           "id": "time-of-day",
           "title": "Time of day",
-          "body": "For a point in daylight or darkness, put a decimal after the day or night word. Whole numbers on {{dict:i:0338.word}} are clock hours, so the decimal keeps the two apart:\n\n{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}0 = dawn/sunrise · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}5 = noon · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}9 = dusk\n{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}0 = just after sunset · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}5 = midnight · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}9 = just before dawn\n\nMore digits give finer points: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 {{prefix:number-integer-end-base-symbol}}5 = mid-morning.\n\nNamed parts of the day: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 = morning · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}7 = afternoon · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}1 = evening.\nRelative days are compounds: {{dict:i:0007.word}} {{dict:i:0338.word}} (next day) = tomorrow · {{dict:i:0158.word}} {{dict:i:0338.word}} (previous day) = yesterday · {{dict:i:0004.word}} {{dict:i:0325.word}} (this night) = tonight.",
+          "body": "For a point in daylight or darkness, put a decimal after the day or night word. Whole numbers on {{dict:i:0338.word}} are clock hours, so the decimal keeps the two apart:\n\n{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}0 = dawn/sunrise · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}5 = noon · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}9 = dusk\n{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}0 = just after sunset · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}5 = midnight · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}9 = just before dawn\n\nMore digits give finer points: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 {{prefix:number-integer-end-base-symbol}}5 = mid-morning.\n\nNamed parts of the day: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 = morning · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}7 = afternoon · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}1 = evening.\nRelative days are compounds: {{dict:i:0338.word}} {{dict:i:0007.word}} (day next) = tomorrow · {{dict:i:0338.word}} {{dict:i:0158.word}} (day previous) = yesterday · {{dict:i:0325.word}} {{dict:i:0004.word}} (night this) = tonight.",
           "examples": [
             {
               "shavian": "{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
@@ -676,6 +676,477 @@
           "id": "clauses-aliases",
           "title": "Aliases",
           "body": "Five one-syllable alias words can be assigned to anything and reused for a conversation:\n\nA1 = {{dict:alias:1.word}} · A2 = {{dict:alias:2.word}} · A3 = {{dict:alias:3.word}} · A4 = {{dict:alias:4.word}} · A5 = {{dict:alias:5.word}}\n\nAssign with 𐑽 (borrowed word) or 𐑸 (native phrase), close with the alias word. Once assigned, aliases take any prefix like a regular root."
+        }
+      ]
+    },
+    {
+      "id": "ch-questions",
+      "title": "Questions",
+      "summary": "Question words, yes/no questions, and how many / how much.",
+      "sections": [
+        {
+          "id": "questions-words",
+          "title": "Question words",
+          "body": "Question words are used bare, with no prefix, and usually open the sentence:\n\n{{dict:i:1934.word}} = what · {{dict:i:1923.word}} = where · {{dict:i:1922.word}} = when · {{dict:i:1935.word}} = why · {{dict:i:1924.word}} = how\n\nTo ask *which* or *what kind*, put the question word after a noun as a modifier: {{prefix:noun-object-base-symbol}}{{dict:i:0549.word}} {{prefix:modifier-base-symbol}}{{dict:i:1934.word}} = what food (eating what).\n\nThe rest of the sentence is an ordinary statement — no change in word order is needed.",
+          "examples": [
+            {
+              "shavian": "{{dict:i:1923.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-progressive-base-symbol}}{{dict:sv:𐑩.word}}",
+              "gloss": "Where are you going?",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:1923.word}}",
+                  "role": "word",
+                  "meaning": "where"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-progressive-base-symbol}}{{dict:sv:𐑩.word}}",
+                  "role": "verb-progressive",
+                  "meaning": "going (to)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{dict:i:1922.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-future-base-symbol}}{{dict:sv:𐑩.word}}",
+              "gloss": "When will he be back?",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:1922.word}}",
+                  "role": "word",
+                  "meaning": "when"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}",
+                  "role": "subject",
+                  "meaning": "he"
+                },
+                {
+                  "part": "{{prefix:verb-future-base-symbol}}{{dict:sv:𐑩.word}}",
+                  "role": "verb-future",
+                  "meaning": "will come"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0549.word}} {{prefix:modifier-base-symbol}}{{dict:i:1934.word}}",
+              "gloss": "What do you want to eat today?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}",
+                  "role": "root",
+                  "meaning": "today"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+                  "role": "verb-present",
+                  "meaning": "want"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0549.word}}",
+                  "role": "object",
+                  "meaning": "eating"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:1934.word}}",
+                  "role": "modifier",
+                  "meaning": "what"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "questions-yesno",
+          "title": "Yes/no questions",
+          "body": "Turn any statement into a yes/no question by ending it with {{dict:sv:𐑨.word}} (or): \"you need something else, or?\". It costs one syllable and uses a word everyone already knows.",
+          "examples": [
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-present-base-symbol}}{{dict:sv:𐑦.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0002.word}} {{prefix:modifier-base-symbol}}{{dict:i:0182.word}} {{dict:sv:𐑨.word}}",
+              "gloss": "Do you need anything else?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:sv:𐑦.word}}",
+                  "role": "verb-present",
+                  "meaning": "need"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0002.word}}",
+                  "role": "object",
+                  "meaning": "thing"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0182.word}}",
+                  "role": "modifier",
+                  "meaning": "other"
+                },
+                {
+                  "part": "{{dict:sv:𐑨.word}}",
+                  "role": "word",
+                  "meaning": "or? (question)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{dict:i:0244.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-ability-base-symbol}}{{dict:i:0272.word}} {{prefix:noun-object-base-symbol}}{{dict:sv:𐑴.word}} {{dict:sv:𐑨.word}}",
+              "gloss": "Good morning! Can I help you?",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:0244.word}}",
+                  "role": "word",
+                  "meaning": "hello"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:modal-ability-base-symbol}}{{dict:i:0272.word}}",
+                  "role": "modal-ability",
+                  "meaning": "can help"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "object",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{dict:sv:𐑨.word}}",
+                  "role": "word",
+                  "meaning": "or? (question)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "questions-howmany",
+          "title": "How many / how much",
+          "body": "{{dict:i:1924.word}} {{dict:i:1936.word}} (how many) asks for a number, and it takes the place a number would. Like {{prefix:quantity-base-symbol}}3 {{dict:i:0356.word}}, the noun after it carries no role prefix.\n\nDon't use {{prefix:quantity-base-symbol}} + {{dict:i:1934.word}} for this: {{prefix:quantity-base-symbol}} before a pronoun or question word is possession, so {{prefix:quantity-base-symbol}}{{dict:i:1934.word}} reads as \"whose\".",
+          "examples": [
+            {
+              "shavian": "{{prefix:quantity-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0256.word}} {{prefix:verb-present-base-symbol}}{{dict:i:1929.word}} {{dict:i:1924.word}} {{dict:i:1936.word}} {{dict:i:0087.word}}",
+              "gloss": "How many people are in your family?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:quantity-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "possession",
+                  "meaning": "your"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:i:0256.word}}",
+                  "role": "subject",
+                  "meaning": "family"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:1929.word}}",
+                  "role": "verb-present",
+                  "meaning": "is"
+                },
+                {
+                  "part": "{{dict:i:1924.word}}",
+                  "role": "word",
+                  "meaning": "how"
+                },
+                {
+                  "part": "{{dict:i:1936.word}}",
+                  "role": "word",
+                  "meaning": "many"
+                },
+                {
+                  "part": "{{dict:i:0087.word}}",
+                  "role": "word",
+                  "meaning": "people"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0744.word}} {{dict:i:1924.word}} {{dict:i:1936.word}}",
+              "gloss": "How much is it?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}}",
+                  "role": "subject",
+                  "meaning": "it"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0744.word}}",
+                  "role": "verb-present",
+                  "meaning": "costs"
+                },
+                {
+                  "part": "{{dict:i:1924.word}}",
+                  "role": "word",
+                  "meaning": "how"
+                },
+                {
+                  "part": "{{dict:i:1936.word}}",
+                  "role": "word",
+                  "meaning": "much"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-examples",
+      "title": "Example Translations",
+      "summary": "Everyday sentences translated start to finish.",
+      "sections": [
+        {
+          "id": "examples-everyday",
+          "title": "Everyday sentences",
+          "body": "Everyday sentences, translated in full. Some patterns to notice:\n\n• **Time first.** A time word like today or tomorrow opens the sentence as a generic noun ({{prefix:noun-generic-base-symbol}}) and sets the time for everything after it.\n• **Want to / need to.** A second verb can be an object noun (want eating), or a clause after {{dict:i:1933.word}} (want that we will do). Both work.\n• **Negation.** Use the negated prefix as a shortcut when there is one; can and must take {{dict:i:0013.word}} after the modal instead.\n• **Modifiers follow.** Painting that, day next, give back — every modifier comes right after the word it modifies.\n• **Say the idea, not the words.** \"Good morning\" is a greeting, so it becomes hello; \"be back\" is come; \"return\" is give back.",
+          "examples": [
+            {
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0549.word}} {{prefix:modifier-base-symbol}}{{dict:i:1934.word}}",
+              "gloss": "What do you want to eat today?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}",
+                  "role": "root",
+                  "meaning": "today"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+                  "role": "verb-present",
+                  "meaning": "want"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0549.word}}",
+                  "role": "object",
+                  "meaning": "eating"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:1934.word}}",
+                  "role": "modifier",
+                  "meaning": "what"
+                }
+              ]
+            },
+            {
+              "shavian": "{{dict:i:0086.word}} {{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-ability-base-symbol}}{{dict:sv:𐑩.word}} {{prefix:modifier-base-symbol}}{{dict:i:0013.word}}",
+              "gloss": "Sorry, I can't go today.",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:0086.word}}",
+                  "role": "word",
+                  "meaning": "sorry"
+                },
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0054.word}}",
+                  "role": "root",
+                  "meaning": "today"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:modal-ability-base-symbol}}{{dict:sv:𐑩.word}}",
+                  "role": "modal-ability",
+                  "meaning": "can go"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0013.word}}",
+                  "role": "modifier",
+                  "meaning": "not"
+                }
+              ]
+            },
+            {
+              "shavian": "{{dict:i:1935.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0215.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0430.word}} {{prefix:modifier-base-symbol}}{{dict:i:0004.word}}",
+              "gloss": "Why did you buy that painting?",
+              "breakdown": [
+                {
+                  "part": "{{dict:i:1935.word}}",
+                  "role": "word",
+                  "meaning": "why"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-past-base-symbol}}{{dict:i:0215.word}}",
+                  "role": "verb-past",
+                  "meaning": "bought"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0430.word}}",
+                  "role": "object",
+                  "meaning": "painting"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0004.word}}",
+                  "role": "modifier",
+                  "meaning": "that"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-generic-base-symbol}}{{dict:i:0338.word}} {{prefix:modifier-base-symbol}}{{dict:i:0007.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{dict:i:1933.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑵.word}} {{prefix:verb-future-base-symbol}}{{dict:i:0091.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0002.word}}",
+              "gloss": "I want to do something with you tomorrow.",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-generic-base-symbol}}{{dict:i:0338.word}}",
+                  "role": "root",
+                  "meaning": "day"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0007.word}}",
+                  "role": "modifier",
+                  "meaning": "next"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:verb-present-base-symbol}}{{dict:i:0015.word}}",
+                  "role": "verb-present",
+                  "meaning": "want"
+                },
+                {
+                  "part": "{{dict:i:1933.word}}",
+                  "role": "word",
+                  "meaning": "that"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑵.word}}",
+                  "role": "subject",
+                  "meaning": "we"
+                },
+                {
+                  "part": "{{prefix:verb-future-base-symbol}}{{dict:i:0091.word}}",
+                  "role": "verb-future",
+                  "meaning": "will do"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0002.word}}",
+                  "role": "object",
+                  "meaning": "something"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0152.word}} {{dict:i:1933.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0495.word}} {{prefix:modifier-base-symbol}}{{dict:i:0004.word}} {{prefix:verb-future-base-symbol}}{{dict:i:0263.word}}",
+              "gloss": "I don't think this weather will last.",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:verb-present-negated-symbol}}{{dict:i:0152.word}}",
+                  "role": "verb-present",
+                  "meaning": "don't think"
+                },
+                {
+                  "part": "{{dict:i:1933.word}}",
+                  "role": "word",
+                  "meaning": "that"
+                },
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:i:0495.word}}",
+                  "role": "subject",
+                  "meaning": "weather"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0004.word}}",
+                  "role": "modifier",
+                  "meaning": "this"
+                },
+                {
+                  "part": "{{prefix:verb-future-base-symbol}}{{dict:i:0263.word}}",
+                  "role": "verb-future",
+                  "meaning": "will last"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}} {{prefix:verb-present-negated-symbol}}{{dict:i:0014.word}} {{dict:i:1934.word}} {{prefix:verb-past-base-symbol}}{{dict:i:0891.word}} {{dict:sv:𐑨.word}}",
+              "gloss": "You don't know what happened?",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑴.word}}",
+                  "role": "subject",
+                  "meaning": "you"
+                },
+                {
+                  "part": "{{prefix:verb-present-negated-symbol}}{{dict:i:0014.word}}",
+                  "role": "verb-present",
+                  "meaning": "don't know"
+                },
+                {
+                  "part": "{{dict:i:1934.word}}",
+                  "role": "word",
+                  "meaning": "what"
+                },
+                {
+                  "part": "{{prefix:verb-past-base-symbol}}{{dict:i:0891.word}}",
+                  "role": "verb-past",
+                  "meaning": "happened"
+                },
+                {
+                  "part": "{{dict:sv:𐑨.word}}",
+                  "role": "word",
+                  "meaning": "or? (question)"
+                }
+              ]
+            },
+            {
+              "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:modal-obligation-base-symbol}}{{dict:i:0261.word}} {{prefix:modifier-base-symbol}}{{dict:i:0186.word}} {{prefix:noun-object-base-symbol}}{{dict:i:0218.word}}",
+              "gloss": "I need to return a book.",
+              "breakdown": [
+                {
+                  "part": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}}",
+                  "role": "subject",
+                  "meaning": "I"
+                },
+                {
+                  "part": "{{prefix:modal-obligation-base-symbol}}{{dict:i:0261.word}}",
+                  "role": "modal-obligation",
+                  "meaning": "must give"
+                },
+                {
+                  "part": "{{prefix:modifier-base-symbol}}{{dict:i:0186.word}}",
+                  "role": "modifier",
+                  "meaning": "back"
+                },
+                {
+                  "part": "{{prefix:noun-object-base-symbol}}{{dict:i:0218.word}}",
+                  "role": "object",
+                  "meaning": "book"
+                }
+              ]
+            }
+          ]
         }
       ]
     }

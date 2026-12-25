@@ -1478,7 +1478,7 @@
         {
           "id": "g-modifier-prefix",
           "title": "The modifier prefix {{prefix:modifier-base-symbol}}",
-          "body": "{{prefix:modifier-base-symbol}} is the only modifier prefix. One prefix covers both adjectives and adverbs — position determines which reading applies.\n\n{{prefix:modifier-base-symbol}} before a noun = adjective ('big dog')\n{{prefix:modifier-base-symbol}} before a verb = adverb ('runs quickly')\n\nThe negated form is {{prefix:modifier-negated-symbol}}, not {{prefix:operator-negation-symbol}}{{prefix:modifier-base-symbol}} — {{prefix:modifier-negated-symbol}} is its own dedicated sound for negated modifiers.",
+          "body": "{{prefix:modifier-base-symbol}} is the only modifier prefix. One prefix covers both adjectives and adverbs — position determines which reading applies.\n\n{{prefix:modifier-base-symbol}} after a noun = adjective ('dog big' = a big dog)\n{{prefix:modifier-base-symbol}} after a verb = adverb ('runs quickly')\n\nA modifier always attaches to the word right before it, so its target is never ambiguous. Quantity and possession ({{prefix:quantity-base-symbol}}) are the exception: they go in front.\n\nThe negated form is {{prefix:modifier-negated-symbol}}, not {{prefix:operator-negation-symbol}}{{prefix:modifier-base-symbol}} — {{prefix:modifier-negated-symbol}} is its own dedicated sound for negated modifiers.",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:i:0027.word}} {{dict:i:0002.word}}",
@@ -1550,7 +1550,7 @@
         {
           "id": "l10-p2",
           "type": "multipleChoice",
-          "prompt": "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}} placed before a noun reads as...",
+          "prompt": "{{prefix:modifier-base-symbol}}{{dict:i:0027.word}} placed right after a noun reads as...",
           "options": [
             "an adverb",
             "a verb",
@@ -1558,7 +1558,7 @@
             "a subject"
           ],
           "correctIndex": 2,
-          "explanation": "{{prefix:modifier-base-symbol}} before a noun = adjective. {{prefix:modifier-base-symbol}} before a verb = adverb. Same word, position decides."
+          "explanation": "{{prefix:modifier-base-symbol}} after a noun = adjective. {{prefix:modifier-base-symbol}} after a verb = adverb. Same word, position decides."
         },
         {
           "id": "l10-p3",
@@ -4130,7 +4130,7 @@
         {
           "id": "g-complex",
           "title": "Combining what you know",
-          "body": "Complex sentences in thints are built from the same small set of rules — there are no new mechanisms, just combinations.\n\nFree word order means the same meaning can be expressed in many arrangements. Only modifier adjacency is strict — a modifier must sit right next to what it modifies. If the modifier is taking the place of an adjective or adverb, it follows immediately after the verb or now. There can be one or many. If it is signifiying a quantity or possession, it goes in front of what it's modifying.\n\nSentences can stack:\n• A main clause + a subordinate clause ({{dict:i:1933.word}} + {{prefix:verb-present-base-symbol}})\n• A statement + an evidential ({{prefix:evidential-reportative-base-symbol}})\n• Multiple noun phrases in any order",
+          "body": "Complex sentences in thints are built from the same small set of rules — there are no new mechanisms, just combinations.\n\nFree word order means the same meaning can be expressed in many arrangements. Only modifier adjacency is strict — a modifier must sit right next to what it modifies. If the modifier is taking the place of an adjective or adverb, it follows immediately after the verb or noun. There can be one or many. If it is signifiying a quantity or possession, it goes in front of what it's modifying.\n\nSentences can stack:\n• A main clause + a subordinate clause ({{dict:i:1933.word}} + {{prefix:verb-present-base-symbol}})\n• A statement + an evidential ({{prefix:evidential-reportative-base-symbol}})\n• Multiple noun phrases in any order",
           "examples": [
             {
               "shavian": "{{prefix:noun-subject-base-symbol}}{{dict:sv:𐑰.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0014.word}} {{dict:i:1933.word}} {{prefix:noun-subject-base-symbol}}{{dict:sv:𐑱.word}} {{prefix:verb-present-base-symbol}}{{dict:i:0015.word}} {{prefix:noun-object-base-symbol}}{{dict:sv:𐑰.word}}",
@@ -4259,8 +4259,8 @@
             "{{prefix:verb-progressive-past-ticked-symbol}}{{dict:i:0040.word}} {{prefix:modifier-base-symbol}}{{dict:i:0027.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}",
             "{{prefix:evidential-reportative-base-symbol}}{{dict:i:0040.word}} {{prefix:modifier-base-symbol}}{{dict:i:0027.word}} {{prefix:noun-subject-base-symbol}}{{dict:i:0356.word}}"
           ],
-          "correctIndex": 3,
-          "explanation": "Evidential on the verb (apparently was speaking). Modifier {{dict:i:0027.word}} must be adjacent to the noun {{dict:i:0356.word}}. Word order is otherwise free — option D has both correct."
+          "correctIndex": 0,
+          "explanation": "Evidential on the verb (apparently was speaking). Modifier {{dict:i:0027.word}} must come right after the noun {{dict:i:0356.word}} — in option D it follows the verb, so it would mean \"spoke greatly\". Word order is otherwise free — option A has both correct."
         }
       ]
     },
@@ -5462,7 +5462,7 @@
         {
           "id": "g-time-of-day",
           "title": "Time of day: decimals on day and night",
-          "body": "For a point in daylight or darkness, put a decimal after the day or night word. Whole numbers on {{dict:i:0338.word}} are clock hours, so the decimal keeps the two apart:\n\n{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}0 = dawn/sunrise · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}5 = noon · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}9 = dusk\n{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}0 = just after sunset · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}5 = midnight · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}9 = just before dawn\n\nMore digits give finer points: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 {{prefix:number-integer-end-base-symbol}}5 = mid-morning.\n\nNamed parts of the day: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 = morning · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}7 = afternoon · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}1 = evening.\nRelative days are compounds: {{dict:i:0007.word}} {{dict:i:0338.word}} (next day) = tomorrow · {{dict:i:0158.word}} {{dict:i:0338.word}} (previous day) = yesterday · {{dict:i:0004.word}} {{dict:i:0325.word}} (this night) = tonight.",
+          "body": "For a point in daylight or darkness, put a decimal after the day or night word. Whole numbers on {{dict:i:0338.word}} are clock hours, so the decimal keeps the two apart:\n\n{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}0 = dawn/sunrise · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}5 = noon · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}9 = dusk\n{{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}0 = just after sunset · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}5 = midnight · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}9 = just before dawn\n\nMore digits give finer points: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 {{prefix:number-integer-end-base-symbol}}5 = mid-morning.\n\nNamed parts of the day: {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}2 = morning · {{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}7 = afternoon · {{dict:i:0325.word}} {{prefix:number-decimal-start-base-symbol}}1 = evening.\nRelative days are compounds: {{dict:i:0338.word}} {{dict:i:0007.word}} (day next) = tomorrow · {{dict:i:0338.word}} {{dict:i:0158.word}} (day previous) = yesterday · {{dict:i:0325.word}} {{dict:i:0004.word}} (night this) = tonight.",
           "examples": [
             {
               "shavian": "{{dict:i:0338.word}} {{prefix:number-decimal-start-base-symbol}}{{dict:i:d5.word}}",
